@@ -1,0 +1,47 @@
+name: collect
+
+# Collects broker-call and insider headlines, NSE bulk/block deals and SAST filings
+# into output/latest.json for the weekday 8:30 AM IST "Top 5 Swing Picks" task.
+# Times are UTC on odd minutes (top-of-hour runs are delayed most):
+#   01:01 UTC = 6:31 AM IST, 02:07 UTC = 7:37 AM IST (refresh before 8:30 AM),
+#   14:43 UTC = 8:13 PM IST (evening calls, Sun-Thu).
+on:
+  schedule:
+    - cron: "1 1 * * 1-5"
+    - cron: "7 2 * * 1-5"
+    - cron: "43 14 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Collect headlines and NSE disclosures
+        run: python3 -I collector.py --out output
+
+      - name: Commit output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Collect $(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M IST')"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep $((i * 10))
+          done
+          echo "Push failed after 5 tries"; exit 1
