@@ -102,7 +102,7 @@ def fetch(url, headers=None, opener=None, timeout=25, tries=2):
             return data
         except Exception as e:  # noqa: BLE001
             err = e
-            time.sleep(2 + 3 * i)
+            time.sleep((10 if "429" in str(e) else 2) + 5 * i)
     raise RuntimeError(str(err))
 
 
@@ -193,13 +193,13 @@ def collect_news(now, status):
         url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(f"{q} when:{days}d")
                + "&hl=en-IN&gl=IN&ceid=IN:en")
         try:
-            rows = parse_rss(fetch(url))
+            rows = parse_rss(fetch(url, tries=3))
             for title, link, pub, outlet, summary in rows:
                 add(fid, group, title, link, pub, outlet, "", days)
             status["feeds"][fid] = {"ok": True, "items": len(rows)}
         except Exception as e:  # noqa: BLE001
             status["feeds"][fid] = {"ok": False, "error": str(e)[:200]}
-        time.sleep(1.0)
+        time.sleep(2.5)
 
     for fid, outlet, url, group in OUTLET_FEEDS:
         try:
