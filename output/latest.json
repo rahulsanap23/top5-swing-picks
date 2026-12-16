@@ -1,28 +1,28 @@
 {
- "generated_ist": "2026-12-16 12:40",
+ "generated_ist": "2026-12-16 17:29",
  "about": "Headlines and NSE disclosures for the Top 5 Swing Picks task. Headlines are pointers: open the link for the actual levels. Deals are the latest NSE trading day.",
  "status": {
-  "run_ist": "2026-12-16 12:40",
+  "run_ist": "2026-12-16 17:29",
   "feeds": {
    "gn_stocks_to_buy": {
     "ok": true,
-    "items": 92
+    "items": 99
    },
    "gn_stocks_week": {
     "ok": true,
-    "items": 49
+    "items": 48
    },
    "gn_technical": {
     "ok": true,
-    "items": 24
+    "items": 26
    },
    "gn_short_term": {
     "ok": true,
-    "items": 44
+    "items": 42
    },
    "gn_buy_target_sl": {
     "ok": true,
-    "items": 32
+    "items": 33
    },
    "gn_brokerage_radar": {
     "ok": true,
@@ -30,15 +30,15 @@
    },
    "gn_brokerages": {
     "ok": true,
-    "items": 47
+    "items": 48
    },
    "gn_upgrade": {
     "ok": true,
-    "items": 31
+    "items": 40
    },
    "gn_initiates": {
     "ok": true,
-    "items": 49
+    "items": 53
    },
    "gn_raises_target": {
     "ok": true,
@@ -46,23 +46,23 @@
    },
    "gn_motilal": {
     "ok": true,
-    "items": 37
+    "items": 32
    },
    "gn_jefferies": {
     "ok": true,
-    "items": 49
+    "items": 43
    },
    "gn_morgan_stanley": {
     "ok": true,
-    "items": 54
+    "items": 55
    },
    "gn_promoter_buy": {
     "ok": true,
-    "items": 65
+    "items": 64
    },
    "gn_promoter_stake": {
     "ok": true,
-    "items": 65
+    "items": 66
    },
    "gn_insider_buying": {
     "ok": true,
@@ -70,7 +70,7 @@
    },
    "gn_promoter_sell": {
     "ok": true,
-    "items": 60
+    "items": 62
    },
    "gn_pledge": {
     "ok": true,
@@ -98,17 +98,17 @@
    "et_markets": {
     "ok": true,
     "items": 50,
-    "relevant": 8
+    "relevant": 7
    },
    "bs_markets": {
     "ok": true,
     "items": 35,
-    "relevant": 4
+    "relevant": 3
    },
    "mint_markets": {
     "ok": true,
     "items": 35,
-    "relevant": 12
+    "relevant": 13
    },
    "cnbctv18_market": {
     "ok": true,
@@ -128,13 +128,835 @@
     "items": 3
    }
   },
-  "summary": "29/29 feeds ok; 470 headlines; 179 deals; 3 SAST filings"
+  "summary": "29/29 feeds ok; 486 headlines; 179 deals; 3 SAST filings"
  },
  "headlines": [
   {
+   "title": "Craftsman Automation discloses 4.27% promoter share transmission to Mrs. Chitra Murali",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM2k5aHc2X2dPZ3JpOURpQTZwYjF6YUxKOWtFdDhWMkgwZ1FJZElfTHV0NkhwWnVHRVVGUXFCZ2lNQXdtX2hpMzVTRDNPcGVwUlFETV8tVlI4VW5aalNiYTAzYnB4cy1GcXkyVlhUODFXWW5HS3NTWkRNanFINTM5X0J6ZGRvTW5EdllkVkw5ZVI1VEhydERVS3VVQ1RYNzVzNVhIT251eklLRDJtWlRzd0FxNlk0N0hseDVlLTBGYllPUQ?oc=5",
+   "published_ist": "2026-12-16 17:28",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_insider_buying"
+   ]
+  },
+  {
+   "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSk9PMTZNQ3dVNU5MTmx4S0l4MGNaa3Z5TGZScmNHcEFNXzljTHpBUmpVTW1waU02VXNUX1VQY3pCZ2tjUzlsX3k0U0ZnZlhreUVLUDFLUldQVW1UTWdoaXJOdWx3T0hUYk9sTnV1LU52d3p2NmdvZUZnUm9WdHVldGsyVmlTQUFDSmJGZHp1SndkMk1wakk3WFlnNndqZFJsc3BDRVd2YWNWVFpOQl9xNE9xNmFFZFdRaU1LVjdLMUd2MFlpRnU2LVQ3Z3BHbFdwbE16YmZjYi1JQllta3hBdlFRTXpLTWl3VEh1NFpQbndZNDZDZjZoajN5cUx2RW5YZHFlOUxaYlZhSHRPYlNFV2dR0gGXAkFVX3lxTE5iWUh4Ny1FWGVCRVlnNEtZdUtjY0FTUlNfd2UtMXIyZW43RmtuZGs3WEJ0YzI2WWpybFhWUEpEWUczUVZCbTNfWDEwQUZWYWRPNzBUM3FOX2NRWkVpeXVTNGNEZm1FRjRDZmtubzVyZm9SLVFsVlp2NEpsQjBUeVpnVnM2R2NLenl6QnJYaG95YldrOGlxb3U3MWhGaUpXajdkc2RtNENrazI0OVNTR0tCQ0xYMXU5cDh6dE9yZTlRekZNN3RWaElraUh3bVFsdlZQS3dyeVIyMkkxallrNDN4WXlIM0NCZ3p5YlJETXJ6a1NwSjFnUlVNTmRTRy1EaG9mNmNYRG9Wb0dUOUZVMGxTU0VxeGhKVQ?oc=5",
+   "published_ist": "2026-12-16 17:17",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_upgrade",
+    "gn_motilal",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Vedanta Demerger: How Group stocks performed in 6 months; 4 of 5 stocks fall - Which Anil Agarwal stock should you buy?",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/vedanta-demerger-how-group-stocks-performed-in-6-months-4-of-5-stocks-fall-which-anil-agarwal-stock-should-you-buy-11797406195780.html",
+   "published_ist": "2026-12-16 17:03",
+   "group": "calls",
+   "tags": [],
+   "summary": "Six months after Vedanta’s demerger, four of its five listed businesses trade below their listing prices, while Vedanta Iron &amp; Steel is up 16.1%. Aluminium remains the group’s most valuable and profitable business.&nbsp;",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Goldman Sachs initiates coverage on Anthropic, sees 21% upside",
+   "outlet": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDZKa2V6RE0tTWd4ZG5DNXh5R2YyUXZMaVVqbE9QQVVnREtjbm5FNXlDQWNGUUtyVW1PdVFOdERxWDJIMmkxamhuX0IxanozYmViNmlDcmsxNl9VbEpUR0djeVJCYlR0a2MyR3A3My0xeEczdHJtYnVzSnRCS1pwQjA1T0VQOVhOSVN5bmFVSGVfTE5xcVN5ZXJTSUVaRTdhemxFdHhJdGVkM3pXM3FPNFFDY0JMZjlWSS1uYm81eFVRb05GdGEtQWhFd9IB0gFBVV95cUxNaUxNTTBOTV9BemEtZkZyM1l1T29FYzE3MTV0R1d6T2YyVnIxZEJzNEpweEhEbDIwZkd3LW5rSTZkRkN5bDBXazBRQmRXSExzbzZraXlSU1hoMFM2TFdHR1hkY2pOZ3dlX0RmVGNJOEtlQ21iekI4QlYzdGpJSXEtU1Rsd3l2ZHVDdjZLZk9uWlRVV0NLSlJZb3RjbzNVZS1sUHIxdVZ3VE9yN2lOWmMzd3kxeThaNkNSamhtXzBsY0ptZE9rYm5xcVQwVTJMcHA2NEE?oc=5",
+   "published_ist": "2026-12-16 16:54",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
+   ]
+  },
+  {
+   "title": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives",
+   "outlet": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWFwbFlDQ0RCNEpNazI1QXNYLUtnV0ZPeFU4SFdNakZOeFhpc3BVWE84TlRnRUV4VVpBQzdIZ3Q1NHA4cmZQNW9aVjd1a3pQSUNrWFBEOWlNTFkwZHVaOHdMeEItWmd0b3BMQW1FYWdMcTVGMG5FeXkyMVBYempSTFFOVVFPbFFJSU1iMEQ0RGY4SGtCSlI1M3ZsVGtrWl9YRmR5MkoxclBWRlYwbXBJeDFNeXVmZTNoT1Azem1fWGd0b1BpNzBlb2hyRjNjZUFqdVhKSnRQQ2pUb3dBOGxxQmFPbGN4LU84LWxN?oc=5",
+   "published_ist": "2026-12-16 16:50",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_week"
+   ]
+  },
+  {
+   "title": "Why Marcellus sees a bottom-up stock picker's market taking shape in 2027",
+   "outlet": "CNBC-TV18",
+   "link": "https://www.cnbctv18.com/market/marcellus-bottom-up-stock-picking-market-outlook-2027-20055704.htm",
+   "published_ist": "2026-12-16 16:25",
+   "group": "calls",
+   "tags": [
+    "technical"
+   ],
+   "summary": "With earnings momentum varying across sectors and AI creating uncertainty for IT services, Marcellus believes investors need to be more selective. Pramod Gubbi identifies textiles, engineering goods and private-sector lenders as areas of interest, while cautioning that valuations and the pace of gro",
+   "feeds": [
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Hindalco, Rio Tinto sign MoU to explore JV for aluminium smelting expansion in Madhya Pradesh",
+   "outlet": "CNBC-TV18",
+   "link": "https://www.cnbctv18.com/market/stocks/hindalco-share-price-rio-tinto-sign-mou-to-explore-jv-for-aluminium-smelting-expansion-in-madhya-pradesh-20055684.htm",
+   "published_ist": "2026-12-16 16:16",
+   "group": "calls",
+   "tags": [],
+   "summary": "Hindalco and Rio Tinto have signed an MoU to explore a JV for expanding capacity at Hindalco's Mahan plant in Madhya Pradesh. The proposed project will add around 3.75 lakh tonnes per annum of primary aluminium smelting capacity, with Rio Tinto taking a minority stake and licensing its technology.",
+   "feeds": [
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Stock to buy: Over 50% wealth creation in 1 year, why should you still buy Lotus Developers | Target, stop-loss",
+   "outlet": "India IPO",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWdXc1hqMk9mSU5zbHppZDA5UjAtZ2phb3JIQkUzN0MtUXNWbEQ0NWVCWTVpSllhaGtwWXRsV0lJSTJOeThvUENXSFF2UGJmdlpQbnhEWlZjSWoyS2N3LTZhazBrN1FFNXRpNDl3Q3RrYm41MVBFMGJOeUZqM1p2STFuY1djYmh5R09QTEpzOUM1eE9Pb21RWXZ6dWtFVUF3enBGUjJCaWQzbmZvR0xKYXV5MENEMjRJWHNQUnZzRVJsSkpzcXc5N2xDODBNUW1saXpRcUVrclM?oc=5",
+   "published_ist": "2026-12-16 16:04",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "technical"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_technical",
+    "gn_short_term",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Alufluoride relatives buy shares worth ₹29.26 lakh in Nov-Dec 2026",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOW94NjB0LUJpakpLUS04bHE5Qkh3MVNkbzUwMmhTcm03cEI0alJkT3ZjcjZndmxMSi1fWk5qZjEwM0FMY3kyWlV5YXE3NEctYlBsWEdJYTl4cUxvTEhaZDYyd1Y5U1A4ekt1UmlzUlhCUjdQYmlMV00xZm1HNThaX2dSUFp6VC1Tbnp5Mkphb3FmcmxySGIzVFFWOXV4LXlFeTM1V1BEVlR3N21RTTVtd2pLMURlbkIyejg4aEVqZjV4dXRp?oc=5",
+   "published_ist": "2026-12-16 16:02",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_insider_buying"
+   ]
+  },
+  {
+   "title": "Gold, silver prices today: MCX gold rate in India at ₹1.26 lakh, silver near ₹1.49 lakh | Is it a right time to buy?",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/commodities/gold-silver-prices-today-mcx-gold-rate-in-india-at-rs-1-26-lakh-silver-near-rs-1-49-lakh-is-it-a-right-time-to-buy-11797392152058.html",
+   "published_ist": "2026-12-16 16:01",
+   "group": "calls",
+   "tags": [],
+   "summary": "Gold, silver rates today, 16 December: Gold and silver prices today opened with downside gap on MCX",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Why Jefferies is bullish on Max Healthcare's plan to double bed capacity, recommends 'Buy' rating - target price",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQU0FHUnFsaS1DcXB1VUlKZUxKWmlxbXB0WVJxT01jRTZOSVJvT0ZqMjVYRTJKQnYzclF4Y0pJNW83N2hNTjduLXBKX0p5ZWRJcmxKN1FDdExUN2hMaWVhUzB1elBUQUZTLTZQTkthUEJqTGk0eVEwZ084VGc5UDdZMFVZb05WMkxsMWR6dEt1MW10T3VHck5pZUVBU1djWjA2bHNEdjlndE02M0JOXy00UzRZbEJpYzVJMlBqeXIxN0dycWdnOS1xa096Z1NvQnlTXzhtN2FyeHRqZzk5VDExUmJkMjlYeHROeTNhdFc2MGpkYy1hNk41VW5XNWZ5dEJiUUdnYS1pd9IBjAJBVV95cUxQSTVnd00yaHQyZk9GUjRSQTRoSDBkOXpib2Z4S0pYQ1FuNlFhUHR0dlo2TnVYM2kxbG5uYlRTX1JjTXA5SmRUQlJ1Ti1LTDFIamJ5X2Y1VjRZbGplMDFtX0NMa0lxem85QjBmWGR0UWh4TjlSR2lqd3dwWlJLZy1RLURwRUJ4TEhnU0M4T2I1N2oxZEo2Nkx0VHpYSi1TVW1WN2FxUFJZdU52cjNzbDQyTnNOZ0p6LWliN1VQZV9MMGJjbmpIVFhmTGhRRjh1cDd6X2tuVEpqZ1dXZHhtMVFKS3hmMFBpWFZYUjBCNXZlWkhmWW1MMlJacHFDYWxnQmxTNFVxLWllcUxwWGkz?oc=5",
+   "published_ist": "2026-12-16 15:37",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages",
+    "gn_jefferies",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "ICICIBANK 29 Dec 26 Future Research Recommendation",
+   "outlet": "HDFC Sky",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNanBmNzBYYnBNUWp0N1J5WWNJM3U3WlJubGJGTnNNZ0FhYzk2Um9zNjMtRjQzZUFPVF85T1NVemRjWFR5cVQ5dW9JSV9rRUx2ZDU3OFpYckl2ZzIycXY2aEJXZTNISi1kcEl0Uk1BNVl6dEJyUnowS1ZBaGs3Y2s1cVoxenVEemxXVWJPa0V0M28zNmxBOUlSMUpR?oc=5",
+   "published_ist": "2026-12-16 15:27",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_buy_target_sl"
+   ]
+  },
+  {
+   "title": "GAIL Dividend 2026: Maharatna PSU stock declares interim dividend for FY27 - check amount, record date",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/gail-dividend-2026-maharatna-psu-stock-declares-interim-dividend-for-fy27-check-amount-record-date-11797412781429.html",
+   "published_ist": "2026-12-16 15:27",
+   "group": "calls",
+   "tags": [
+    "research",
+    "negative"
+   ],
+   "summary": "GAIL approved an interim dividend of ₹5 per share for FY27, with December 22, 2026, set as the record date. Its shares have gained 11.4% over one year, while JPMorgan downgraded the stock to Neutral, citing potential margin pressure in gas trading, petrochemicals and LPG.",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Best Growth Stocks to Buy for December 16th",
+   "outlet": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWtpTkRGMWdnRjdHZVlCUmFoNzRYYXlvdzdNcHhaNGlMaUl6Z1FGYzhYSndNYW56dEdjVUNCYURMbTVIWlVuekxVN0JBanBSRGJxVW9zWDlEaUZkS0xpQnNObk96RkZfUUNPMHZBMXlqaGp0MDgxdkpacWQ0WlhDRXRqV19FXzBSSWFCT1FYX3lKR01pbFl2U25jZ1o?oc=5",
+   "published_ist": "2026-12-16 15:20",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy"
+   ]
+  },
+  {
+   "title": "IndusInd Bank shares gain post analyst day - HSBC, Nomura see up to 22% upside",
+   "outlet": "CNBC-TV18",
+   "link": "https://www.cnbctv18.com/market/indusind-bank-share-price-analyst-day-fy30-priorities-growth-roa-asset-quality-hsbc-nomura-buy-macquarie-bearish-20055613.htm",
+   "published_ist": "2026-12-16 15:20",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "research"
+   ],
+   "summary": "Of the 43 analysts who have coverage on the IndusInd Bank stock, 19 have a \"buy\" rating, 15 have a \"hold\" rating and nine have a \"sell\" recommendation.",
+   "feeds": [
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Auto stocks: Buy, hold or sell? Kotak revises targets for TVS Motor, Hero MotoCorp and Bajaj Auto; what lies ahead now?",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNN2lZaE5vSkpURFVLT181RXZQcVJEb2R0M3FhU1ZjSEdMOVZmRDBDSXVYU00yMzFRN3pEVTdJdjZCQ2sxaGF1cWdxM0x0RGV6dFZ1ZWR4Q2U4X1JHeXp4Y2pXT29uOWZ2WnFQM0c1dWpuLV9NS0g2ZF9ZN3NOd1FBLS1mZ0c4QVZQTUJhN3JoUE0wMlBDa1BqelJteFN5bGhDSHNvUGQxRWRWTmZ3enhEX2F2TzU3eGw4TWFGam1hVDBOWGtnX1hEUDZDVXNnYnhFLU5wcll0UUNrbkRxYTNXMi05OVhNeks4T3JhUVRsbEFFTXQxR3hTSEZjeFd3MVR1TzlnQVZJbVFJMUd3eWh4etIBlgJBVV95cUxPZnA5bDBjQVlfVm5jOEN2M1U1N3A2NUNXWlh5ZU1lZ0dWV2NkZlA2YWNTUnpnUkpKZEF0UEJaXzl2WGljX2l3aHlBczBIZnM3akpfTkNxWWY5SWpfSWNGTUZyMHZyTXJzZklVdDU3Q29BaHpaUkxjcnpNOXQ5dzJLa1JGYko2cExPdDBteU9NMWUxcW1uWmVSNXJ2UlFLMVduOFlOOGkzWU83d1h4RDAxZVQ2WWpmM09YR0c0WlE4TVI2ZEtCV2o5RHNDTzNENC1HQ2xIOWx5SG1tVnVfTDJxbWVZTjRNdGxPTVF0TUJPVHlrOFNQZm10Mm50U3Z2bWFrTGZfbkhTLVBjSnhQX0hmc0FnU1dhZw?oc=5",
+   "published_ist": "2026-12-16 15:19",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_upgrade",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Agarwal Industrial promoter group member acquires 6,633 shares",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1JDNzZhdjBBQzFuMnpldFJoX1VkZS02YUFUN0FVUEpnSGN1azNibVdjdFR5U3dRS1M1ZExJRFpQcC1weFJfb3lRSnhZeFkzSUx4eTlVRlRjMlFSYzNCeF9wVUZDVEw5UC1wOWFwSGFseXphUW1ZTWEtLTNlYUNVM0Y2OFJaTTQycEYxdDRWYU1uYlZQRlp3UlV5Z0IyMmVueGZPS3BjaWZ1Qm9fOHo4dllOanRUc0c2dHRR?oc=5",
+   "published_ist": "2026-12-16 15:18",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "5 ‘Buy’ rated CRDMO stocks by Goldman Sachs with 6% to 22% upside potential",
+   "outlet": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWxwVEhkYU1UVTJMX2NIbHVNSmp0UGFCcFZZUmFtcHZlS0NiY0tuWFdFUDRWVTVQZEMyYkxPczN5UlBhWlZwR3VreTV6blVvejVBeWN4SXpQRFdVeUZqOWpBT0R2S3NITEZtR05JbkNXTEkwXzhNakNQUUZCakZLT3lfMEdZdktlbXRvby0wckZabWp4a0ZwUy1HNnZQMjlLOGEwWTNZcHlveFBEUGdMMXRPOVpIUllBd0h2dNIBwwFBVV95cUxPWDZOX3c4d3NGT0QtNTB1emJScnpYV3ZJcXhfZFl6S2ticURzVmFkb19xM3ZUYms5VUhyZkZ2bVg1LWU2V1VKOU02ZzNCa3c3MmZZUTFKdUZZdlhrNU5xVGNXTFA4amdicDVTNDE4amhNU3pDdkRUWnZ2dnR3RGlrTFEzNTFTR3J5Rk9vcENvejhSTG1yQzhTWWdTeV9NaGExdjc4eUFobmFuS24zSElrV1F1emZYa2ViSnpQbkUxdkdXeUk?oc=5",
+   "published_ist": "2026-12-16 15:00",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
+   ]
+  },
+  {
+   "title": "Vinati Organics, Adani Enterprises, NSE: What should investors do with these stocks now?",
+   "outlet": "CNBC-TV18",
+   "link": "https://www.cnbctv18.com/videos/market/adani-ent-nse-vinati-organics-vishal-mega-mart-stock-to-buy-sell-hold-20055642.htm",
+   "published_ist": "2026-12-16 15:00",
+   "group": "calls",
+   "tags": [],
+   "summary": "Should you hold, buy more or book profits? Market experts Somil Mehta and Sneha Poddar decode the outlook for stocks such as Adani Enterprises, NSE, Vinati Organics and GVT&D. From fresh buying opportunities to stocks facing valuation concerns, here is what investors should watch before making their",
+   "feeds": [
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Jefferies initiates Idorsia coverage with Buy rating. Here is the price target",
+   "outlet": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2dGQnZkU0l3bkJBZnZaXzgwcTVGUGMxTmJhX0NFV2lQVExSNkVWczBhZlFDWVh2LVU2RkRsQkF6U3lKZTRMT2h3NVdiVFBqS2dYV0ozbkVJdEpTZU1JNGxyWWtvbnM2eW1EX1l5YW1zdDVBdXhFb3d5RThtNzg3bm9VSUg5ZDdoVjBoRkd3RzlCaHdxb3l4c0VRUnNlZ0YtZWVHVUE4ZmtnTDFidmo2Q0FjbGgySDlxV2tmTElrQzFOZm1paTJBMHJ4Z2Y?oc=5",
+   "published_ist": "2026-12-16 14:54",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates",
+    "gn_jefferies"
+   ]
+  },
+  {
+   "title": "Megastar Foods promoter Vikas Gupta to acquire 2.68% stake via gift",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUQ4RmpSeDc2ZmFYSnNSeUFkeHZ1M1JRNENqaVk2Z2l1eE1MVjFyUE1sT01GSXhLY2VVY0xzM3VjTnczZ19YYkM3aVg5MkVwSmh0bTRZWkV3YnVzZW94ckNSOTBFNW1kUXlVRVNDeHdra0lpYW9GTjBfZEJjNDRXRzRSZEw4Yk5CVk5SeVVCUV9lVUNoT1NCYktGM1Fna1JOWmttdXQ1aDkxOV9WTnZ5S0d5bE9DV0lNd01nbQ?oc=5",
+   "published_ist": "2026-12-16 14:50",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule",
+   "outlet": "CNBC-TV18",
+   "link": "https://www.cnbctv18.com/market/tata-power-share-price-jm-financial-says-buy-projects-27-percent-upside-bhivpuri-site-commissioning-timeline-20055549.htm",
+   "published_ist": "2026-12-16 14:50",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "research"
+   ],
+   "summary": "Of the 26 analysts who have coverage on the Tata Power stock, 17 have a \"buy\" recommendation, five have a \"hold\" rating and four have a \"sell\" rating.",
+   "feeds": [
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Mrs Bectors Food shares: Up 20% in 6 months! FMCG stock jumps despite tepid trends on Dalal Street; should you buy?",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd0Q5SWNKS3lJMHZCdmFqYnZGU2NRWHMwc3NzSW4tMUJtWmd0QmZlUm1wb3pGYThDbVB2ajBORkpyZ29wOGRTRVVxTmUzTGo4b0p6MURpd3Y0RWNtOGtFRFpOc3Rjc2dNRExWVzBjSXJGby1yMGNGUG1UQjNuaWJWLVhaNGR2S2xoU3NCemxvQ2llck5Wd1RwSkloemVSTGNtNEtnNEowYzZFeVpfcnRqZ0pIcHBiOVBVZ3hFOU8yUFhEV01Wa1ZkQXc4T25FWVJoM1pyNDBCcVpldGVCd09ETE9McUJ4T3dkRHlwcE1tSkZSUTM5ZG42UXdLQjEzYW9uS0Vyamp3TnJCV2psUGc?oc=5",
+   "published_ist": "2026-12-16 14:37",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Kepler Cheuvreux initiates coverage of Incap with a buy rating and a target price of €12.50 - BN",
+   "outlet": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcklWSFlEZE51Z1MxY3JGTWxLakFlUDRIZUtfTWE4WG9JcHJueUFOSVNXbUk3VFZEdkVWTDlXRWNxeVVMeHd3akZrdV9BVDlDMXo5ZFlXQmlXYXdtYXhsLUdlQ3hVUEY0LTNVbUotREZNVU04ZjBFQTd1S1JtTmNneDFQMktSR1Rjd2xnQUNTQlN0M1NSZkZNR0YxekhyRC1UYjk3SlJiRlBpdGxxZlVtd0hqZEs3TU5ZQzhZRU9XNlR6X1VEOXpyZWFsQVZwNlUyeUJHZF8tbHZJX0xrM3JFTy1PSQ?oc=5",
+   "published_ist": "2026-12-16 14:37",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
+   ]
+  },
+  {
+   "title": "90% return in 2026: This smallcap defence stock rises 7.5% in weak market; Buy, Sell or Hold? Analyst strategy",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/90-return-in-2026-this-smallcap-defence-stock-rises-7-5-in-weak-market-buy-sell-or-hold-analyst-strategy-11797411120303.html",
+   "published_ist": "2026-12-16 14:28",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "Data Patterns share price today NSE: Data Patterns is a smallcap defence stock. Its shares have jumped 90 per cent in 2026 far. Analyst has recommended against fresh buying in the stock at current levels.&nbsp;",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Shalimar Paints promoter releases pledge on 32.6% stake after NCD repayment",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkxuQkhzaGEwbkhDeUpmTmZFdDNFSEdxUTRmaTNSLTVuUkxxT05kY1g0MWlHZXgyQXB5Y3BVMVFST0ZGQmowbEF6YkoxVDY0ekVEUHZ0TFpOMzJvXzN0a1ByZWNZcXZlR2JHa2pRUlRkUzJVTTc3OThDSk5uamRQLW1SNU8wTW54VFlGMzk4TVJVTEZ4Tl9VUU5MYzJZZjRKZWh6Sld5VlNnOHI5RXpycm44TXZPdEJkR3pR?oc=5",
+   "published_ist": "2026-12-16 14:27",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
+   "title": "Best Income Stocks to Buy for December 16th",
+   "outlet": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjlyVGdzTDNqMnIwUHl1V2F3NEktUmFSRmVNdXhlbWU2dUlZaGNtQlNSb1NOUXdVU2p0aEI4aC1sbGRuQzJNekxNdDUtR01HYTNmeVRmNlMtVnphV3ZNNGVOUERSdmxTcXlKajNwMGxnOWxTQjFwVGhEVS1idXZSWkpNdUdtNTdDaDhOemVFUkJhQW9JN3Zib0VHYWU?oc=5",
+   "published_ist": "2026-12-16 14:25",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy"
+   ]
+  },
+  {
+   "title": "Ujjivan SFB shares fall as CreditAccess Grameen's loan stress rattles microfinance sector stocks; Buy more or exit",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/ujjivan-sfb-shares-fall-as-creditaccess-grameens-loan-stress-rattles-microfinance-sector-stocks-buy-more-or-exit-11797408825317.html",
+   "published_ist": "2026-12-16 14:25",
+   "group": "calls",
+   "tags": [],
+   "summary": "Ujjivan Small Finance Bank shares tumbled nearly 7 per cent on Wednesday, hitting a fresh 52-week low as CreditAccess Grameen's Maharashtra loan stress triggered selling across microfinance stocks. Read on to know what analysts say and whether investors should buy more, hold or exit&nbsp;",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Shalimar promoter clears pledge on entire 32.61% holding",
+   "outlet": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0dWUjRMZ2hEYjViNF8tRXBvcjBPYmxNUmRxdmhJUXVMYWlUOHRtZVZnRUVCbjlhT3ppQm12Y3gxelhGeVlNNWJ1eUcwbW5FM1J0QXUycVZ1Ry1RaXhYQUlGWEpNWVpqMWdzN2wtOHpmM1ZrejBZUkJLa2lUX0NMT21hWVNzamhFSWNiUjVIUW9Dd3M4WC0ycTIyWGI4WnM?oc=5",
+   "published_ist": "2026-12-16 14:20",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_pledge"
+   ]
+  },
+  {
+   "title": "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&M | List",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb1NHaUNaekppR2tsX2xkd3FZNXh5WVZXQm9RWTZ2Tmt4X1FUd084OFBIYVdGbS04MDdaNXdjVGRxLUZUU3FqWmZFU0hCVXctOGFnOWxrNjF0bWh2YUVVbi1nU19DZzBqWlQ4bnF6VC1PNDc3UjI1dUloQjQ2RE1zdjByZjhSajhreS01MFJUVkZoVXNoTjBkVFJJSE9YMC0yZ3U4TWx3OWlGWk1DX3lxOUtYUExQbXRoOHpGVGZvb01JY0YxdlNfVEVRaXRSWUVzYS14QjZrNmdoTmtFdFpRR0VZa2JneERoU0dHdl9UaFh6MnZrUnBUdkM2TTZFcFVXZmlnOWhhV1F6SDDSAZACQVVfeXFMTy1XTXVCR1NrYnJaN2dQUjA4YXFJcjhmZDUyajdBMC1jY2d0cWJzRW1GUFdFSkZrY013ck95YVNzZm5Hc09pczdsMUVqYjk1cjNjYVZlM0FabWg0V0JRY3JwWHZqa1FRSVdqQmlkVVoyWVc5Z0tjTWpZd01OMV81emFTM2lWckxpNUNOZVJoR3RXQXJ0ZU9WRHZ4Wkx5Qk1mN1pmeTVHTGtRNVdLVlI4ZGxTSkE4c19LOTJwRjZxTlozeXg3Zm5GT3lnR3hHUHZZWnNQc09WUVdFb0QtYVRHUHl1ZG1PQzZJeTMxMVBkMmZiV2FOb09TbjM3UW9MYlVyVW9jRnhPZUw3UlljMFZjQ3k?oc=5",
+   "published_ist": "2026-12-16 14:17",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Bernstein upgrades Kotak, downgrades Axis, IndusInd; check top picks",
+   "outlet": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkttNFBuVzV6amZPZDZlY2tvZDQxd1RPZjFUZllpRFhub1p5S2VVX0dJc1dWTGVXNmpzeUZLVFJ3Z2NIZGJmRUpsVjhDT0NEbXhnYlV5ejkzXzlFVUxISjk1dFFOS0NCWFFON2ItY2w1VnhiVnl3dHNIMUhhajJNb3dLZnJsWDdORFpLc0ZSOHljSXNfZXJNUzVuaF9sT05GUjRPNFpIQmdPVzl6bGFv0gG0AUFVX3lxTE5ub1Y3VzZXTE5zNjlkOFJQQ3hSLUlxTnJtcjkwRGxUSkp4R1VFdlFsNnZseXJxdXZzNVhoaEotTHBmenpSUzh0NC1nT0tOY1cwVlFrTWtIdmh4WjNzY0ZXanBkMGYwMko2YzJSX216R2toeWRSeUZTTmxZeWVDVGo5R1RZdUFJc1FRM1kydDZDV3A5bHVZRTctT08wVVowb0JBTlVBcHpyT2lmQTFXMVlxWHBuMA?oc=5",
+   "published_ist": "2026-12-16 14:15",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "research",
+    "upgrade",
+    "negative"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_upgrade",
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "This stock rallied 33% in 3 days; Vijay Kedia buys nearly 3% stake - Do you own?",
+   "outlet": "ET Now",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHpjUWtSd0l3RkNTQmVmZnVzZkVKUjBBZlVGUkEwSGliTU5HRV9IY0Z6U2RQX3J1Mm5qRjdjV05TM21wRTI0ejRDaDQ1Q2llVXlwS1M0bGtyODVySmozS0xFX3RkejdiaTh6bHNRQzQzVnBtdHZfdTQzUXdraGY2a1htbzRoWjZOT2ZiOWFqMWdnZHk1bzg2MmNjSVR3dlhjUkYycTJlWGRGdjRsaE0yMnVYRm91TWRZQVc2Z1RXaEM1WGtS0gHKAUFVX3lxTE1udkhqb2dSdTl0VUJ4QmxYWkx4MzB1RWNDQlRDZXVlaDYxNkhraC10emVwZzVjbUhiTzBNbkFySmtrNkQ4eENZamtCWDBkQzBLUzY4SVNXSGR0bVJHMDd3bDVTc19CeHl5OEpZekNReV9KT01wdjdZWk1VZTU3MXptcUJGS2t0SlRxRkxaNWlZa1U2QTlOT0hFUlcwR0RtLVU1SEFWX1d4eU5Ec204M0t6VDYyeG9zanpHZDBBc1N1aGlSa0x5WTkyYXc?oc=5",
+   "published_ist": "2026-12-16 14:06",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_bulk_deal"
+   ]
+  },
+  {
+   "title": "Pareto raises price target for Beijer Alma to SEK 385, reiterates Buy",
+   "outlet": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQkh6Z2NmbmtsZ1dqRXB5bmtzaTdQWjIySFIyaEczQk93OXdlZW50UFhJSkJfUjRmZVd2TkxiWmItMUhfaWN6M05pcXFXdjlwWVlkTVF5WlBzU1VlY1V4bExGcmpsdkJKX3RPcjFVRXF6RTJJcnJjU3Z0STEzeW9WSFZKbU1WdWtKRWlESWlhQTIySWl5OTBwTk42eVV4bnc3UkNzdGtVUS1Nem9LWnc0cTdrWnFtbi1zY2dhWmNn?oc=5",
+   "published_ist": "2026-12-16 14:04",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
+   ]
+  },
+  {
+   "title": "Shalimar Paints shares rise nearly 14% in a week; brokerages see further upside",
+   "outlet": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1ZZUGhjeEZMX2ctdWlfLTJsVjVWVEJVdWJMUTZ2UXpYYklkTmxZUnFMZ1IyMUpLbmxyT2M1OEhrNjZ1RmRRV0NOYVdlZkJ3Rl9NX0Jqd2pYTllxSVpSbGd0T25WQnhWbGdvN1NJWEltUHRxMDVfcDFDS2FhU0FickhnbWRKZUVDUEJIVnZrSU90STZyOHJrVkNYOXd5WXd2RU5YSFdvOXVDN3BiaTlyalExTmhndUExeXFVaktvcVZ5RWR5T0hYUTNJeWRqcnBqczBXM3VzbVJyZ9IB3wFBVV95cUxOdWViQzBVaXNsNUJCRXJIWWYzc1FmUTFnU1lIYnZmalh6MVBtTWpVWTZCcHJlcUhzbmVCQS12bmw3dTRTS0RWRkRzYTROMW5jdEZ3N0xnVXN2MGFybkljVFBlMnNzVWlSR1M2eHJWQXJKdzhmZV9taDdWdV9SXzZnVlpmVDlvVnZZdmNyblRNVWhpUmxHQ2dNa0lfcDZRaS01REdiOFo5TmVDckI3VldJMVdVN285Y21zYmhNLUdZcVJzbHg5XzJucTM4ZlhReGFqSTVvZEtIazNsaTZpcU1v?oc=5",
+   "published_ist": "2026-12-16 14:01",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_technical",
+    "gn_short_term",
+    "gn_buy_target_sl"
+   ]
+  },
+  {
+   "title": "IndusInd Bank shares rise over 2% as brokerages see up to 30% upside on profitability improvement",
+   "outlet": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRkJnbEtXQ0g2S2NPbndiM2lTUURXN1pqQWxfUlVqbVlPVzAyNU1naGVicG9LcUplWF8zak9KLWxRTWsxa3dGZDd0dEtFRzBXR1prck84M0dtSDBTTElGZ3lKay0yR09BTjcybEZGczZVNjdNamF6LXA3SHdOWXdLdmtwcEZMeXk3UUlGSlhWYmpuTlpQZDQtNWU1MGZsMHdHcGtMMnNtUnVCOEswZWFuZVhQQy1Sek92blBvdDRsMGdna0NpYzc5ZldtTHBEWVdRbDBGTnJQREFYTFNGWFBlalpQb0dabzQzVmpsa3A0REt3cnM?oc=5",
+   "published_ist": "2026-12-16 14:00",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages",
+    "gn_upgrade"
+   ]
+  },
+  {
+   "title": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target...",
+   "outlet": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWVVwZDVRQ3kza0Y1VHJzRVppeVJBeXQwUEhRbl9Ua0xQRGxlOEh1SzhSM1UtaWNNMzBUbUNrcnNMNTlVRkNLaDE0a1lZbzVRS0hMOHkwREpHODJsZTFYZjJuQU9ZWE56NzV0d3Z2WTNqa2d3QS14bDB0dXdRZ0NJN3M4QVFIaVhGMHpSNkdjZEV6ejM0ZG9idGgybWh6X1hmZVpWa3Y3Z0tnS3IwVkRUd2Myb25JV0VhYnNHeW50VzgxR2N1VkE3TDEzSVdVcTdyS1RxeXBZQnNZTklQQjZ4YkFZUFI5MTBkNjVWWk01b1YtLVA5SjlBVmwyRTZCd9IBgwJBVV95cUxQOFR5T3QzOXNCdVE1TXRleDItRTh1N2pmbEVKR25aNE0wYkJhajE4T3RWZXEzemhjUlluLWVuNmI0c3BFMDJpNnNMcFdqUkp3aTR2bUJVOTB2OGFaRnB1SGlYa3NVeEZQUUROdEw2N3N1cjBiUEU3S2hDMmRQT09RR1pwbnJQTDBFYkVlU2xNcm5OVm1mVi1ncjZyWEZHdWJDbGtMWTYxeW4tNGlYbkNhclp3S0txZG9zUWhuUFVrRFNTdXo4QjBaSkFNeXh5SEpuT045a1RTWFlnYjNlQ21JVlppcm90QWZ4T1dIYlhMbERaWDBEd2VVanlaNEFqUmc5U1Iw?oc=5",
+   "published_ist": "2026-12-16 13:49",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages",
+    "gn_upgrade"
+   ]
+  },
+  {
+   "title": "Khushali Mehta becomes promoter of MRO-TEK Networks after gift acquisition",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFVPMTU1TDNxLXJaX2dDMXJPekVYMnNGMUZIWG1ndzd4SzdGT2JvMUEteXdyMUNzcmJWVkZYeG1ONmV3aGxsOVRwZU9xZGxybjd3ZW5pdjFFVHZ6UzgycFpTMlVsbmVDc3JtN05xOE9SWUNxeU9wei03bHVxT2JEZE11VVRWVFpkTWgybUZBQTVmZHJwdmE0LTZLUTM1TDQwc1hQQldDZURzb3BMVzZfeEh4RXNCNFAxRV9lRGs1Yw?oc=5",
+   "published_ist": "2026-12-16 13:45",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
+   "outlet": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanJ6WGsxYnhURUFVVVhaU2NfMHlUeGN6SmZKR1lWWmRVUnhNSXNKSDVDaUhtQkpNQ19mWHpNV3Vuc3FlWXNZOUg4RWRBbGJVTHV0QlVWLWZFTW9QTWtURUVKSXZkRkFNUE1YMUE2QnJ0YVZidkRTTXVXZFVpTEMzZnJ3Q3NHczF4SEl6bGVYcjQ2bFhLVmNhTUNqZGZBNXpCNkY0aHM1YmYwNkJBclo5VjhBSU5zYVZsSURzZzVmcWxzWGdxM1lPSTZmTHg5Qlk0eGF2NW55WVN2dGdmcU15TlMwdHgxZUNMWUxscjdldWE2NXNK?oc=5",
+   "published_ist": "2026-12-16 13:35",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_motilal",
+    "et_markets"
+   ]
+  },
+  {
+   "title": "IndusInd Bank shares jump 2%: Why brokerages see up to 28% upside on FY30 turnaround plan",
+   "outlet": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTBMXy1tUkVGRThBOHZTam9rZm03WC1SQWtacUJKNFZXU1d5eWRkSmZNbU83VUtBcUJhNGk1X183ZVJLWEpGR1NQN3RoemFsN0VGVk9yc3htUHg0cl9hYVdGc25PTWt1V3JfOTVWanBxVDRWVkxlNzhDbldGdDJzMzhqZzdyVjlrejlibDlLNVBiNlYxUWRyYjM5NnJvVldSMHk4RlBGZTlTUWFUWUdoanRsWncwbGZPMmo2aUNOc2EyVUF3M3FSQXp4a3dyR1NC0gHXAUFVX3lxTE9PVTdtWGR0TWs2TnNqbTBSajdYaWpyS3FIbXVRRHFQUVBFazdBN1V6T1JJVDBGd2RYczIybmx2a3JySzBZZV9MMV9WekhRYWgxemZLeDVhRWV3Q3BqZ0FuN1BLUmgzdHlVbktwb3lIU0JDbk9Wa0lZT1o2U3ZrdTZDLWdnd3RFanJQTHhOakJ0bTN0OHVtREg3QzM0ZEdGQzRaWGo2OENLcE5lTV9TWHpibUZZYktTRTZjMjlDRUNkQ1g0aFRGY0ZZMml5NkZXSG00ekdVbzlN?oc=5",
+   "published_ist": "2026-12-16 13:33",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages",
+    "gn_upgrade",
+    "gn_raises_target",
+    "gn_motilal",
+    "gn_jefferies"
+   ]
+  },
+  {
+   "title": "Pondy Oxides promoter Ashish Bansal buys 4,005 shares worth ₹13.53 lakh",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlA1UXhpX2lYZWtOajc2WUdGTmpfbXB6YU05My1nT01hVGFwdWVUeTZqNWl2SkVqSkxILWt6WHVMaFVlRlZVNkR0UVpzWE5SSldoOEFCR0lLNXVQLWJIQ095RllfVTY5VjJFRHp0ZDc3Vld2TThBZnRkYTgwem51RkNaTkd3aW5QZ1BxZ2dMQnZ0MnNjT2dqd2pHN0tFZG5QbVk4bGp5V0lmSXBkZ3NHUVFKUjJxZXRsN2YxOFBzNGEzRFRBQ2c?oc=5",
+   "published_ist": "2026-12-16 13:33",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_insider_buying"
+   ]
+  },
+  {
+   "title": "IPO Listings Today: Veritas Finance vs InCred Holdings - Check gains, discount vs share price band | Buy, sell or hold?",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-veritas-finance-vs-incred-holdings-check-gains-discount-vs-share-price-band-buy-sell-or-hold-11797406869125.html",
+   "published_ist": "2026-12-16 13:31",
+   "group": "calls",
+   "tags": [],
+   "summary": "Veritas Finance and InCred Holdings made muted stock market debuts, listing 7.40% and up to 0.76% below their IPO issue prices, respectively. Both shares later recovered, with InCred trading above its issue price. Their IPOs were subscribed 1.06 times and 4.41 times, respectively.",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Danske Bank initiates coverage of Mycronic with a buy rating and a price target of SEK 335",
+   "outlet": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVi1sTXN6NGRyd3J3Wmx5RFlvT3k5M2Z1X2MwY3NhUmIwelFzOS1NTTdJS1M4TjVSaHVjM1JnZjhwVXFpR0V4MFBUSjJJTllTd1lab1lnYnV4b2RhcEtUcS1UMzh1bVlEbzRkek9nY0liaVRqZm55Y3YycV9YY1BEMVlLb1NNTk13YXFEcU5TZlZTd3J1bE91Rjk2Y0NBUWt3MXYwQWZmb2d6VU9Edkp0V29wY2FJQmNUd3NOOVdNTkR1bnMxUFUwMEl1Z3hzcV9RZkoxSkNmZ1N6Y2M?oc=5",
+   "published_ist": "2026-12-16 13:30",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
+   ]
+  },
+  {
+   "title": "Trident Lifeline promoter group acquires 99,600 warrants via allotment",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGY2YjdSWHNDa1FJbVpaMzAySjRUNFpMaFNSNndWOFl5UXFHSEJoODVpQ0tHaDJlaTN6YUY1Y0hzbVFDTGNRSjROT2dybGtxUmhSUkVrT1ZuczJmN3FTUzVOcXF1Ml9DSjRscjdIS3I1SU96b3JIdHctcjlGaEtqa2ZSV2ZYU2c4SUY3NTBBSXkxRm5uZ2JtYV9xQ2N5am1yZEZlV016NUNHanJ6WUgwMDZ0eVJHOHZDZmlBQg?oc=5",
+   "published_ist": "2026-12-16 13:30",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Usha Martin promoter Umil acquires 5,000 shares on Dec 15",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd09XSTRabDBVenMwWjdhRWgyRlR6aFp2dEJ4YTlfblg4YVNqWEVlaW9DNFFnME9GSFFidmJJd0VWbFQ1NW5oTkVyYlNUV0VIMWpTc3o0UmE1SllvQzFxZ2FvekRQeVFPY0RhNEJhbW9DQnRmR1ZTZ0Z5WUoyemdZSVhaUmIyWGc1bnZ5aVBxcnpNUERVamhndWNtOVowZHB5LWJBX2NMZk5ZT3l6d0t2N1pHSWlsa2c?oc=5",
+   "published_ist": "2026-12-16 13:25",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Dhvija Finance promoter relative acquires 44,217 shares worth ₹5.03 lakh",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ1NLWkdKWDRxYW5PbnFSaWRWeEZjNGRmZ05Tajd3YWQzY1RKSE1aMzFOTVNXS2lfVldyb0xmejl6YWV4OVRGWFhTMk9aa1ptQTRhcnFxLWZqbW1mNXMzeDZuemJkcGNGWnB3NncwS096aXZtOFRhSUNqUHVMS3AycnVTdGllbVViZ0wxZWV1dTBTM0dxOFFqNWJQdlJVVDRCVUVMTm1JU3RqVHRIb3l3Ul9ac3NPUzI1dnZ2aVFESHQ?oc=5",
+   "published_ist": "2026-12-16 13:25",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "JK Paper increases stake in Borkar Packaging to 92.36% via share acquisition",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMEFxeVgwcUpPSTN6bTAtbXJXUTEzdlN2VTd6MkZWLUVtWUZSVnY0WTNmYlh0SExMTTB4NjB4NkVFejVzRjUycmljVDVtMDZicG1BLVVKWTBPeWd6UDF6d2JiS1lVcVoxMEJDazVLOHRxZ3ROVUVqeV9XUm1zZUhKYVBGSlJUVzdrOC1oZXdzN3dBZUhEUk94YmEweEV6WmxyZzhfRHJOdmxQamNsWGc3QVJQeFNaY05OZUlJU1RMSG9yQ1BQ?oc=5",
+   "published_ist": "2026-12-16 13:25",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "POCL Promoter Ashish Bansal Buys 4,005 Shares in Dec 2026",
+   "outlet": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRFpPMDFsZmIyRGZPQkRVRGlCRkU0Z1c3VEgzbjJQZ0ZRQlFiTjJocWczMjhGcjRQY0k2RVk4RmU4d2VCQnl4ckRGcW5xeXNSVEQwdi1oSWMtb0VTTXZrR29nMjdZVzZkbGRwVWVtN1ZPOC1lcXNsYnVkdnNzRzVLYUk5WVZjaG1kb2VCa1VGSVI3ZjhHejdOTUR5Um1UcUtpX3lydWprLXY2UEYyRkRrUzYwd2w0VElodHRiT3FYTUttS2c?oc=5",
+   "published_ist": "2026-12-16 13:25",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_insider_buying"
+   ]
+  },
+  {
+   "title": "Siemens Energy India Share Price Target at Rs 4,496: Ventura Securities",
+   "outlet": "TopNews",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEs3VnVUSGVmMVdiWEp1eEU5SGc0RlN2VW5GRmlZUFBHNDgxc1FMZ2hqTFdEb2htMTNUTUt3Z1NwTkR3N0p4TnFWZVY3emRqanRzcm9ZVjRnZWxBUEVRdmpBSml4Z1RfUmNrRjRKcS1tME5vVnN4Skp0cExFWC1JX25ucGVYTDAtTGdBN0NIUzZRV1ZOOEp0ZA?oc=5",
+   "published_ist": "2026-12-16 13:17",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_upgrade"
+   ]
+  },
+  {
+   "title": "Intesa Sanpaolo initiates coverage of Danske Bank with a buy rating and a target price of DKK 441 - BN",
+   "outlet": "marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVgzc3hGQ1kwN2RVQURIS2JWREFRRjBScmFqRjJTV1laU3BMYU4wbkdpTXJlSlZINFVjNk5jWU44eHZqQ1pwSmJGeC0xcTlqRXFOb0lLQ0lEdTZkTDFDaTVhWU1DYTFWR25tT0UwcHFMUmZmU0VNcW15LUloZkNENndkRHFQRkZqYjBHUGdVa0dIN3FzRFBqRnRtcGwwY3J1WWdfbE9kajZVdUw5VlNaYVJzRWp0UUg0eHRlYzkyMUIzX2Z5SmNVS3NrVEFfSFo5TXpBVEljZ1Y4RWwzNDVTcU9jZnVhZw?oc=5",
+   "published_ist": "2026-12-16 13:13",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
+   ]
+  },
+  {
+   "title": "Intesa Sanpaolo initiates coverage of SEB with a Buy rating and price target of SEK267 - BN",
+   "outlet": "marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU1FOeU84dU1hMHN0QmZRTXlJeHEwa08zN1U3MmZaVjBzQl9zSGNuT25xU3F5NHE4bllZc2J1TkZmdTMtd3Nqb2Z1NmZKSVoxa0tmMWdGUW5HbmtxZWxjNENIT1haNHppSmxFWlllZ2t5NERtZEZ3SzJCOXQ0c2FnRTFEbzN0a1hnTW5GTF9pdlJ2MTF3Ymg3S05wTm9HZldTV3FhaHRuQTBVekRGRW1GS2RZZmhobWg4TnpjQ2Q2NUUybWY0Vl8yQjNpMXdMTExUaEFXc3BoSE9idw?oc=5",
+   "published_ist": "2026-12-16 13:10",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
+   ]
+  },
+  {
+   "title": "Dhvija Finance Limited Filing Reports ₹1.45 Lakh Promoter Buy",
+   "outlet": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUtOY0h3VVBlencxY29veWpCN196MWgzeWtidVZXejNrcU1wTTJXaTVaS3VYaE0yQnMyejdjNHhxUGRfTlJqTklwWnZJbWtrWGVNeTZOOFVocWYxMDhzYVNuZkw4cm9YVVNmckFzbXY4QUIwbGh0Wk9QTkd4N1RPZHNFQWI3cjJleWlqbQ?oc=5",
+   "published_ist": "2026-12-16 13:10",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy"
+   ]
+  },
+  {
+   "title": "Voltas turned up the heat on competition amid margin pressures",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/mark-to-market/voltas-market-share-room-air-conditioners-india-11797400280739.html",
+   "published_ist": "2026-12-16 13:09",
+   "group": "calls",
+   "tags": [
+    "technical"
+   ],
+   "summary": "Premiumization offers support, but cost pressures will delay margin recovery until FY28, while a delayed Voltbek turnaround adds to the challenges.",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Madhusudan Jain raises stake in D&H India Ltd to 1.99% via open market buys",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQnhzMF9mckwwdHNrM0xMMFlVYWxsQl9BajdHakFTS19BQW0tYUI3czJ2NXU0MU1LUm1TUGY0a0V3bXhHVlNEckdoMzZSUWM0VzZtSlZMc1pvNFdYbkxQTWZFNE9rc2FubXVKaHJWcksyOEd0NkRWTmxVenNqY25La0lHZkdlWk5wNlB3VTBCM054S1ZQTGdsSm5LVmt3Sk1iS21iRlhta3VaM0hjWk5LMzVrbV80SEVJNWNkVmkxZXJrLVk?oc=5",
+   "published_ist": "2026-12-16 13:01",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "LIC increases UltraTech Cement stake to 5.005% via market purchase",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHM1VXY4Qk5ZOUNwLS1zZEh6Ym1ZMmRQbmF2Qi1kVnVYM1FtS2lNQzQ2YmljYmRza3l4RHR6dm5McG1BeHU2ZUt5dm5sdkduLTYxOTJDamhtdHJiSWE1VVdtVUVmZmJfMTFMRE5Zc3Nkb2loem9OTmVnMXRxbDJBSXp6WVV1OFpWaDFlZF9rOEwzanprM2pNYXZlMkJTVWFEYnNTTlY0RzEzVWdrallpWjF1RjdBYzVlWGhn?oc=5",
+   "published_ist": "2026-12-16 13:00",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Steel Strips Wheels promoter Sunena Garg acquires 81,017 shares",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcS1uaGpsckZLWmxJWDVvZmtPOXJlVlVnQ0xfZy1uZ0s1Y2lVSVUwU1hmdy1PSXphSWRWcVhkdm9VTHg1NWI3R0VaZjRTTmlfYW5aNUtEQ3ppclB3QVR3X095emhkdXQ3SGNiaEpIaGdwMmlZYWk5Vk5ud1prWTBmUXJXZ2hjTVpPemVTNExkRWM2MkZqZ3QtY2VQcmx6RzFoV1k3R0FpMXBMUnc5QTIzZEhWV09rdjBIRkRsQktJSlUtUQ?oc=5",
+   "published_ist": "2026-12-16 12:55",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy"
+   ]
+  },
+  {
+   "title": "Arman Holdings promoter group sells 116 shares in open market",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3ZnNlJ2VG4xbVhNb3ZqNGhiaWE2TTlqOEVzUnp5RHdSZ1NJWVEtdnF4WTUyT2gyZUJxTnJRdVg2T0t3TmRBc2pwOEpaWWlBRjBBRTF3WlkyQXBib1dLa2xHOXhJcE8tX25OaW9TMUt1V2hBMG9WcW41Mi1iZXQyZnZ5cWhMUG41WDNUcXhGc2JEQ3ZmYk9lUXZSTThCWkwyOU9mMFV2OEtYTFNURUJjM3g3bm96eEN0UEE?oc=5",
+   "published_ist": "2026-12-16 12:55",
+   "group": "insider",
+   "tags": [
+    "insider_sell"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
+   "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
+   "outlet": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQenNNNDRaSmJUb0VMczJucmlCaF90aU1MMExBQ2Q1SWpQMzhOSTRVaFZFclBVaUdSVTN3bEwtNnhLU1c4TkdGNWhMZERUVElJdXhFakJBVV9lYTgtRzFISTBIamgzdVRqaTRLNXpTaERqb0hMTk04MkhlaXJZYTZUcVhBbUxRX1puMDJLM1JrNnJ2b2dhcFVkZ0I3TzFYeF96a2hEOGJITzFtOGJXWTlVOFhHcDJFVFBvV0x1Vk1HY2JJUTRjTnpOQ1hJbGxOdnU3bzlSbVBSN2oxazhHQVVGX1FLTkZReExoVTN0Y2lHTXlkUQ?oc=5",
+   "published_ist": "2026-12-16 12:53",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_week"
+   ]
+  },
+  {
+   "title": "Up 48% in 5 days! Small-cap stock under ₹50 jumps 5% despite stock market crash | Do you own? Target price, stop-loss",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNc2dvX25xcVFYWWVwTjVKYjZhMHFKQjVDQlNORnhrdU1ydnNMYWllSXlnTzZRRElpMkoxZ3dNRl9qZzdfLVBlZmVGRGRpSHRhQTFQTk9rYWJCYTljbnRZM0g5M2Y3WUhkQjg5ck51VGxZNnYwbUd3ZV9FcU5TRDJuUHU3Z29SWk1xSnJ3UGNMTWdsQjZXRV85eF9faEJqSzJSNTh2c29SSVVHYlNmX1M3MkRSWXg5b296U01oZGdwNWw0UmVGTFNodGtVeTJhUmtISnhmR3Z5NV9KUEdxSlpKX3BwOTE0blE1eExXamFJa1BxV2FBQzVsN3FLb0d5MVJ4dlZyZkVXMVlNNkpwQkHSAZMCQVVfeXFMUGhBMlhlQktwVE9ScFpOcWh3UjlVYWlHLUdvNmNKVjI1TENYZVJSWGFNaWJNQ25hZllDcmx4RGNyQWVvaS1XNzJDNl9hQ1E2S3Q5UWdyU0RzT1g0WW1FWG5YcWtTa1ViYWFael84QjlJdE1OZlNWeGtDOVlROC15cldoVnBialJyQTJ0OExJSWRKYWV3Qk0wNDloRW1BTGhmeHZLNkNIZTExY1hDNXQ2N25uVWptR29rbF9LZXlrYmt0SmM3UXBOTklkWEtZLUVHenBMdm9EUU0xTnczNEhYMTJfMnFwc3hqTlAwUUtuSndCT0NXcG5vMnZQREN5NmlnVlVjT2E5bTJfUl94eFFDOGJOV0U?oc=5",
+   "published_ist": "2026-12-16 12:50",
+   "group": "calls",
+   "tags": [
+    "technical",
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_technical",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Inderes raises target price for HK Foods to €2 (€1.90), reiterates buy",
+   "outlet": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1p4cnY0VFNZcVJpWFQ2OXJ0VEltZEJEeFRXZUVGdmo2bnhHdjA0TzhuTmNfRFZqWmhfNHVtN05jem9HRTBoV1g5QkNCQUFjYVlnWjc3SU0ydmZGdkxyaDRQd3VJV1F6ZFdQQ3JJNFJYVVRSS3ZiVWh4WFNFbkdQblhIX1d5OElMUnFsZ2FGTW9ydEhWZHBSZ1FCbDVUX1VWa015ZUY4S2s3NTdQbHZRS0xtbGtYZkVRTWR5aVlXTmtTSV9i?oc=5",
+   "published_ist": "2026-12-16 12:48",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
+   ]
+  },
+  {
    "title": "Rentomojo, UltraTech Cement among 5 stocks on Motilal Oswal's radar. Check target price",
    "outlet": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUW1WWWY1d0hwcEVPRW1SZjFNa0I4Rk9ORTQwcmp5R1ZGVG9Ybm5jVkFtd0VFajFtZktHYlBCOTV3WVprUXYxZXZOUVRjLVFwS2RWLVhLdk1QTERjZmRrOWxlVTlIOGZnVDV6SzllcUZHYkpqcVk3a0RRRXl1SEtzSUtMWXBMSFBuQnBPaGFCZzZIN1E0SDZNREE1VUNoWWRKcEJqX05vMl82bWY4aC1OUkZ4STdWOGJXZ0dtSTl0N093QjctMHYySFkwb2xINEYzVzE3RFJKRi1EMzhSRkQwUXVSNEhjNzhjQWRiWg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU1hWempCbkpQOTl6SXptUW1nbWNrTzI1OXFMN2ZoeWRQWktnRzdoSklsMnJXVTVXVmNaRzh3eXJTUVY2QlFPZmpJR0pmZ2xJZkZuYjktZnB2VENqUzNYRkU1XzNMYlNWSDRoVV82Z0d1Rlo3QkJreTNseDFGeVBNXzQyVl9JZVBlZEVjRlRpVWZZSnJFa2RwUzg4X2wtTEZPTHdZQkRWUEM2aUVaM0ZlY2VkZlBibmRxcDNmM0lyV3VZcjFWbmwzU25BaUFETDFoWlZIczN2T2lRWG5RNlJQNXA3cUtVWFlrd3kzU2Y3RVQ0UlJqeUVWX1BzSWRaZw?oc=5",
    "published_ist": "2026-12-16 12:35",
    "group": "calls",
    "tags": [
@@ -186,6 +1008,7 @@
    "summary": "",
    "feeds": [
     "gn_stocks_to_buy",
+    "gn_brokerages",
     "gn_jefferies",
     "mint_markets"
    ]
@@ -297,18 +1120,6 @@
    ]
   },
   {
-   "title": "BYD's Brazil Contractor Cut Loose as Brokerages Trim Targets and Legal Clouds Gather",
-   "outlet": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRmVSbHZVVkRiMDdjOERLR1NxdUh3d1E1X1Y4LWVPZG9FbnR0WVo2TWFDdFFNSzEtNEVzTm93WWRIQjZIVmxlTjd3TVhQbG9tRklwZUNhRThOUlVJal9TdzZDUldhTmVTNlhvMXU1RXM5NElOZERBb2R2TktSaWRHSGlmXzNzVmlMMTUxaU1CRE9tRjlXcVNna1dPU0ZMYWdoZ1BWUXJFQ0hIckVPb01QeTI1Q3MycDhNUmxEMk56Z3BmMFVId1JuaXVma1NLTmc0Z0ZucGRYRVFhSC16eWRvNlVlR1Z1ZTZMa0FSWQ?oc=5",
-   "published_ist": "2026-12-16 12:02",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_brokerages"
-   ]
-  },
-  {
    "title": "Gold Financiers: Three key questions posed by Morgan Stanley and its top picks",
    "outlet": "CNBC-TV18",
    "link": "https://www.cnbctv18.com/market/gold-financiers-manappuram-muthoot-finance-morgan-stanley-three-key-questions-asset-quality-target-returns-20055426.htm",
@@ -339,6 +1150,21 @@
    ]
   },
   {
+   "title": "Cyient jumps 3% as JPMorgan stays Overweight and raises target to ₹1,650 after a 30% rally",
+   "outlet": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQODhZUjl0alJoVWkxODE4bVFRSHhfeU1ZQnRGbE9IRUdSZG5LM2k1eWVycHVzaFhEWTZDdEgxZl9YcUkweFZjV3F3MTNYQW5FR1YxNE53aF81WVpfMWloaTJvWlBPeWxsMTdmYmpQMlk0aGpFai1rZ0tjcEJhb1JGdXQ3QXJ5RVdQMk1sY0paMHpEbXJONXlNYnB1TnBIM0FraGZMWnh5cHZMVVFVLUpWVTBNYlU2eEptSUZRSVBudlpzM1Fsc3BjMDVwSUJFQ0ZpTFBQSQ?oc=5",
+   "published_ist": "2026-12-16 11:44",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
+   ]
+  },
+  {
    "title": "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
    "outlet": "Mint",
    "link": "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html",
@@ -347,7 +1173,7 @@
    "tags": [
     "picks"
    ],
-   "summary": "Steel stocks are rising amid expectations of improved earnings in Q3 and the coming quarters. Analysts said that the Street is expecting better margins following the recent price hikes. Analysts have recommended buying shares of Tata Steel, Jindal Steel and JSW Steel.&nbsp;",
+   "summary": "Steel stocks are rising amid expectations of improved earnings in Q3 and the coming quarters. Analysts say the Street is expecting better margins following recent price hikes. They have recommended buying shares of Tata Steel, Jindal Steel and JSW Steel.",
    "feeds": [
     "mint_markets"
    ]
@@ -409,18 +1235,6 @@
    ]
   },
   {
-   "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
-   "outlet": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN2o3UkxFcE1EMGNyZEFhYVViYURQNG9RSzRudUhVRmxuUWtEX0o5VnpSNFNmNlZJbDJLTGhlc21PT2NlUExXYnp1dWE0alhGcGN6UGQxVkV5NU1mWGt2OVVfVWxLWWdCZzd6MlZ6bUJsMUVBMWc1R1FUZ01fRms5czZESTVzaW0xOGxaRngwNGhhcDZoVXplcVZWNjRjOEJBaTFTbzEzMk40OEFGRWZXenZ3STdhTEIzQXpVV1plNU4ySkFWQVk1dElXTGxLT3JUOVQ0Q0UzOFVfMU1XMnJGTmRNUk5kWlpVRnBrczBTSGFCSTA0?oc=5",
-   "published_ist": "2026-12-16 11:33",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_week"
-   ]
-  },
-  {
    "title": "SEB initiates coverage of Napatech with a buy rating and a target price of NOK 65",
    "outlet": "www.marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUtSV0RXYWw1b2kwTjVha3lXV05Pa212RFBhaTJTUy0wX21RTmNWUHRpZThRSXE0bTJoN0dTekhodHZBNmliYlF1MGh6OU9QVUJUZnBiQ01UclFlMElHQnNjaE5qWHV6TDBuVUNaenR0Mkd1RUdubXlZN0hIdkFabHAtczZVaGdsY1NoUS1reUljX0JRM2xsd0VGU2xTMVczODJaeGRiSUsycmc3M3pfYWYtQlpBb2xMRjMxUThacVkybWgzbGRUanFVd01faHZDMDdLZlRrcHlvNEZ0RU5mdFMwbkdrREVsbS1tY2pXRFRWbUJ1amtxTUpXdWIxcmk0Q3o1Zl9uUUxVQU5MN2l2eDFQNTRPaVI1YzlUa2diZHV3VC1Ld2c3ai03ZG0zTkJUcC1Cb09fM3JTaExIWlU0OQ?oc=5",
@@ -460,20 +1274,6 @@
    "summary": "PC Jeweller shares rose 5% on Wednesday after falling 15.5% over five sessions, amid heavy trading. The company raised ₹520.29 crore through a QIP and reported higher quarterly profit, debt repayment and expansion plans.&nbsp;",
    "feeds": [
     "mint_markets"
-   ]
-  },
-  {
-   "title": "Inland Printers promoters acquire 69.83% stake via amalgamation",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRFVIRlR3UXdsUUsweC1JNkZ3eW5BZW5NRmdxQ0VncnI1bjRxZlc4SXZ0WC1SdmE4OWNwTFoyYU1QUi0tMi1LWUw3R3ItdjlTTWczSDZtNjI2c1RMZDYyZUJXZmRkVkFCUHBiWmRTRjhod09VQ29WSFVIX3pGZVJnbDV6UXlYeV9CWU0yNVNTSjh5WC1vOW5rSzhmS1Vlc0hNV2hoZjNNaF9uVVlGQ1U1Q296d1Y4WjUtNEF3?oc=5",
-   "published_ist": "2026-12-16 11:20",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake"
    ]
   },
   {
@@ -517,25 +1317,10 @@
    ]
   },
   {
-   "title": "Usha Martin promoter Umil acquires 8,500 shares on open market",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd09XSTRabDBVenMwWjdhRWgyRlR6aFp2dEJ4YTlfblg4YVNqWEVlaW9DNFFnME9GSFFidmJJd0VWbFQ1NW5oTkVyYlNUV0VIMWpTc3o0UmE1SllvQzFxZ2FvekRQeVFPY0RhNEJhbW9DQnRmR1ZTZ0Z5WUoyemdZSVhaUmIyWGc1bnZ5aVBxcnpNUERVamhndWNtOVowZHB5LWJBX2NMZk5ZT3l6d0t2N1pHSWlsa2c?oc=5",
-   "published_ist": "2026-12-16 10:58",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
-   ]
-  },
-  {
    "title": "Jindal Capital promoters raise stake to 74.83% via rights issue allotment",
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0xKRVd0Ullad19zb2c5OVB0WkpoN25Gd1VCS1plZ2FNc1hRbUFLOHkyTjdjM0d5TUx5N3RKMWp1Tm92M1h6WVNweDNSdVUyNmo1RGRKeGk3cHpXM3ZLUmdvLU5tNHlvUDZkOGR3Z0EyQ3dDOWdRMkpvd0NKcTZQNjZIQUFFZl9nTkx1dm9BSVYzOGE2ZGU2Ri1kMnNXalNCQ1FDamlEUzhRMlRxUzdtZjdnWFJuaXdNd2djQ09OUWIwMHdJ?oc=5",
-   "published_ist": "2026-12-16 10:58",
+   "published_ist": "2026-12-16 11:00",
    "group": "insider",
    "tags": [
     "insider_buy"
@@ -548,7 +1333,7 @@
   {
    "title": "JSW Infra Gets 'Buy' From Motilal Oswal, Sees Up To 26% Upside On Expansion Plans; Check Target Price",
    "outlet": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYjNlZFk5ZVVuMjNQZ3k1VnRDX3NTajViME80Rk9NeEZqWm1DRFNvTnFFVlZrcEh2N1V4RlJqclRQd3N0amNPZzR0bkFRYURERng0bkJEMW1hU1dqVW9jM2VXTEUxRE1vZ1hBWGpTY1lGWDdVYzZ1d01nR05FcTdaNzl1SkxlbGxqb0d0Rmk2aVJpcUJtQi1tbm5fZXFnYU5iR2g0b0dGcDVuNFRUdHRuX3lER0xQd01kc0YtbkJoV2VpNzZhZXpCaUloYXV4cTBFNU1mR20ydzZsdngxZUNJbVNlemh6SEw1eVgweDBB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcEs4MVlYU1NOY05OcUMzMGc2aGh3VDl4eXMxejZ5bHludGphTTVYRjJpSnlFaUh5cGFVRk1EYXdlMWh2VHVVOVVDbmwxM0Rma083LTJGUE9CM2R5VGkyRmlDS0Y3RTd0djBmRzg4T3ZvcXFWSmxHcFlxd0FRODBiYlAyYlVxM2dnM0dPaXdxdWd3VnhHRk9rOUVxaTlTbVZtcVk4NEhoVmNVeEV0V1NRdGNURlFuSDRTZHFUSDhYUmdVVzgxcG1SMmhoVDdnOHVoaTlRZkhwcHoxSWp3WHRDaDFrVQ?oc=5",
    "published_ist": "2026-12-16 10:46",
    "group": "calls",
    "tags": [
@@ -557,32 +1342,6 @@
    "summary": "",
    "feeds": [
     "gn_motilal"
-   ]
-  },
-  {
-   "title": "Maruti Suzuki - HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-   "outlet": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMkNnY3VlYWxjY2tRNXJTcVVLXzdmUjFJbkwxdS1kOUNVdjFwbWZobFlMRzN4WWZzWDhXdFRCQXpzcDhtQlVIYnpOd0dMMHprWFJ3ajFWS0hqUjlHcll6SDVUR1hjdlpucFRpaXFWQ3lZR21nc2JqQnVDWTFNV0hfTHJWN0JwWjFmWjcyamxmUEE4Z1hFZXlyUGtTV0xsdzA2aFNZeWVXMUxuS29lWGp5UXNzX3VNaVl2WHlQcEZiSllEX3dEYTR6Z2pCdUJzT1BWMEd0cld4cDlENDR4SGtIaHlQSHpxUUhRS1U0Sy1PdWkxa3VRQlQ4?oc=5",
-   "published_ist": "2026-12-16 10:46",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
-   "title": "SEB raises its target price for Swedbank to SEK 475 (470), reiterates buy",
-   "outlet": "marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUzNxalRWcHhvcEF6TE9rUHNoUWFJNXJUNWt2VGhXYlRxSS13V0dFQmJXZXdEbUFNTWlxZFI1MWJfZHJqYW83THRuYzNhRms4NFdadVZXNjRNZWxic0RrWG1jakpPTlZNM3JnOWdWMXpNN3NfTERvNnNYNmNhWThKelJWSFBQMHhVMDJHOENtTjEtU19zZTVJZ2FaN21WM3lRRTE2R2E1UTNFc2NUME5NdDRiTHV4bjR4T0hRWmxVbWo?oc=5",
-   "published_ist": "2026-12-16 10:42",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
    ]
   },
   {
@@ -613,20 +1372,6 @@
    ]
   },
   {
-   "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-   "outlet": "Economic Times",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-   "published_ist": "2026-12-16 10:30",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Co",
-   "feeds": [
-    "et_markets"
-   ]
-  },
-  {
    "title": "CreditAccess Grameen Shares Look Attractively Valued, Says Motilal Oswal; Check Target Price",
    "outlet": "شبكة تواصل الإخبارية",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Q25kbTEwNlVKUWgwLTZTYVpmaFRSNWVrR2htdnU5VEdEMmRKMVJ5a0I5YkhQRmNrd2NNemZlVng0T1VJTXJvcVpzeVc1X1laeEsw?oc=5",
@@ -654,31 +1399,17 @@
    ]
   },
   {
-   "title": "Rico Auto Industries stock in fast lane: Shares jump 7%, gain 17% in a week; what's driving momentum? | Check key levels",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/rico-auto-industries-stock-in-fast-lane-shares-jump-7-gain-17-in-a-week-whats-driving-momentum-check-key-levels-11797394842941.html",
-   "published_ist": "2026-12-16 10:15",
+   "title": "Stocks to Watch Today 16 Dec 2026: HDFC Bank, Maruti, Nykaa",
+   "outlet": "Univest",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1RfZkJGX2s4VFJOMTBjaW9ubFRUak1YbkNXTkVNcTBmZDFtM1J6OUtPMzVscHdrOWNjN2VrMFVJQmxURm5MbVlGU0R6RzJEd1dRMkFOdzl4MktyVkY4TkFtWnBXWlN2UjBoRG5HQlZGQkt2ZUlDQzY1VTY2R3hpTUxEaXNuRXY2dnVyY0FYRU90Z0tnS3NIYlFua2hBNDhURVFPOXlLNHhHLWhoQUNMcGRHTU00RGw5TjFn?oc=5",
+   "published_ist": "2026-12-16 10:11",
    "group": "calls",
    "tags": [
-    "technical"
-   ],
-   "summary": "Rico Auto Industries shares rose 7% on Wednesday, extending a weekly gain of 16.44%, amid optimism about orders, FY27 revenue targets and possible US tariff relief. Despite higher Q2 FY27 revenue, profit fell to a net loss as temporary air freight and other costs squeezed margins.",
-   "feeds": [
-    "mint_markets"
-   ]
-  },
-  {
-   "title": "Siemens Energy India Share Price Target at Rs 4,496: Ventura Securities",
-   "outlet": "topnews.in",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEs3VnVUSGVmMVdiWEp1eEU5SGc0RlN2VW5GRmlZUFBHNDgxc1FMZ2hqTFdEb2htMTNUTUt3Z1NwTkR3N0p4TnFWZVY3emRqanRzcm9ZVjRnZWxBUEVRdmpBSml4Z1RfUmNrRjRKcS1tME5vVnN4Skp0cExFWC1JX25ucGVYTDAtTGdBN0NIUzZRV1ZOOEp0ZA?oc=5",
-   "published_ist": "2026-12-16 10:13",
-   "group": "calls",
-   "tags": [
-    "research"
+    "picks"
    ],
    "summary": "",
    "feeds": [
-    "gn_upgrade"
+    "gn_stocks_to_buy"
    ]
   },
   {
@@ -712,7 +1443,7 @@
   {
    "title": "Brokerage calls today, December 16: four houses read the same IndusInd Bank analyst day and land ₹420 apart",
    "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQUJ4SUtyZTBWcHBDakJKLUFqZDVEMzhaRGgyS3RkdDBvRE5NWng5WVZrcWswQU5jT1RuaGVqX05vM0lYNG5UQ0JZdXhHZXZ5MVRvaTBDamVITU14Y0FYQ0RsQm9PYkJ3WnduYnlzWHQwM2lQWW42Um92VWxzc2pQeVlGYzlFMFJzMjFHOXZ0ZzRZOWxIR0M0eFVvMHBEa0lnbjVyTGhoeFROdE9HSzFuV3BkdEpPNWNoUkU0bTR3WlVLaDk1TG55R3JCVF8wSVhZdWxsTDk1VXZDLUE3QlktemtFajk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHA1dUpJSHZqZ3YzRTdLRUJHYU9jRHlJV0dhRnZ1ZWktZnIwV1pkY29ZeDEza0Y4MEhfMUdsUnJjaVNjekgwRmlSMTh6bmFEVEx0SFh4am9OUS01MERjM3d0a1VuWnJsYXQwSUxlSldoZFdpejZqYjZLdGl4VlJzakpMdXN2VEdLekdwNHNQMWhiSHc0ZDZhOVhOd3psVVVOYWh4LTBPMWJsLTNEUV9uLUZWZ3FENE9RQ20yNWZkT2I1RGsySUlQS1d2Z3JNX3dzdllGRmE1cHppc3A0X1c4?oc=5",
    "published_ist": "2026-12-16 10:05",
    "group": "calls",
    "tags": [],
@@ -731,6 +1462,20 @@
    "summary": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several ex",
    "feeds": [
     "et_markets"
+   ]
+  },
+  {
+   "title": "Sansera Engineering Block Deal: Shares Fall 4% Today",
+   "outlet": "Univest",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPei1YRDhPNzU2b0pFQ2ZtTWhqc052T2JEcnB4LVE1QU5TZktMLVdlNTIxdy1PNFVaeTdKblZDZVdteGVaVHVjOXNwOWZUWjMyb3E0Z2JZY0pleUtZbEhTUXJkTXlYbUlhaVRQUFFmb1dWM01haW1pclB5aTBlOXVQVkpOQ2pjM1Q1SjlTSnFJMHktXzFaYi1QcW81R3NyQ0xOREQzRGhaX0ZxU3pBY2w1ak5XZFU3NlBSVnNHZkdnNGZsS0k?oc=5",
+   "published_ist": "2026-12-16 10:03",
+   "group": "insider",
+   "tags": [
+    "deal"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
    ]
   },
   {
@@ -779,6 +1524,21 @@
    ]
   },
   {
+   "title": "Sansera Engineering in focus as promoters launch block deal to sell up to 5.57% stake",
+   "outlet": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPblZ6azVqekJnS2RUNGNTQ05yQlRsM3ZXbnA5eVJVVXFCcV9LMHJUTG01Z2daeUhPVTNPaVIwcFp0a0U0c1Zkai1LSUl4V0pvdGNSa28yeEhBWmR0ODY4Z2xLSlZjRldGcGNoejlySHk2OEMxTXZ6RzNteFhXUW1hSTJKN1RkeDlYZFNKbzBaT1hGU09qNGFEdFZERmNZVHYtMEVWQmY5SFdWQWFaZVFDMDhJdnVUMGZLY21YZXQ2RzJRdHZaa2xtWWZQaHkzQQ?oc=5",
+   "published_ist": "2026-12-16 09:35",
+   "group": "insider",
+   "tags": [
+    "insider_sell",
+    "deal"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
    "title": "IndusInd Bank Shares: Motilal Oswal Upgrades Rating, Sees Up To 30% Upside; Check Revised Target Price",
    "outlet": "NDTV Profit",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbktvSXdOSFlhOWQ1T1pvZk5hLUxmeXQ2R2NyQ1ZQQjI0VUx2aDl6TGEtczRodWlCVkZGc1U2bWpwczJXUFBpSzVIZzZ2c3ZobnBkaFUtOU9FbnRVaHZhemdOMkVEcGhyZWEyd29QRVJhRlYyNG9YbHd0b3p5ZnFNRUZFdGJ4V01PaVVwUWRLZzVhbmtlVjR4ZDF6QlpZQkVoMWFfTTNWNW42ckhPaUhOSm1oZ2FFaTJXUlZ6cnh6QzFpbHotbzhyTldFSGxrZE9RblE?oc=5",
@@ -804,21 +1564,6 @@
    "summary": "Deven Choksey of DRChoksey Finserv says the ongoing market correction offers an opportunity to accumulate quality financial and engineering IT stocks. He also expects FirstCry's profitability to take time despite revenue growth. Which sectors does he prefer? Watch the full video. Disclaimer: The vie",
    "feeds": [
     "cnbctv18_market"
-   ]
-  },
-  {
-   "title": "Cyient jumps 3% as JPMorgan stays Overweight and raises target to ₹1,650 after a 30% rally",
-   "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQODhZUjl0alJoVWkxODE4bVFRSHhfeU1ZQnRGbE9IRUdSZG5LM2k1eWVycHVzaFhEWTZDdEgxZl9YcUkweFZjV3F3MTNYQW5FR1YxNE53aF81WVpfMWloaTJvWlBPeWxsMTdmYmpQMlk0aGpFai1rZ0tjcEJhb1JGdXQ3QXJ5RVdQMk1sY0paMHpEbXJONXlNYnB1TnBIM0FraGZMWnh5cHZMVVFVLUpWVTBNYlU2eEptSUZRSVBudlpzM1Fsc3BjMDVwSUJFQ0ZpTFBQSQ?oc=5",
-   "published_ist": "2026-12-16 09:30",
-   "group": "calls",
-   "tags": [
-    "research",
-    "upgrade"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
    ]
   },
   {
@@ -861,34 +1606,8 @@
    "tags": [],
    "summary": "",
    "feeds": [
+    "gn_stocks_to_buy",
     "gn_stocks_week"
-   ]
-  },
-  {
-   "title": "Sansera Engineering in focus as promoters launch block deal to sell up to 5.57% stake",
-   "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYWkwME5yQUNFSXEteEdMRjhVYm1EX1hLdDNRQ0VKX1pBU1JuNGI5X2d2MWRJcVpraS1SaXZoSkJwckx2R0tLaXFIcnFXUDJvdVBHN2ZyUUhxN2YxbHlSb2V4QU1iWHFjWDN3NjV5Nm9SaWJLMU1iUHVXRWR4d3B0d0RnbHNCSEdDREU1Z2dIUzdYMXpDdFBpRGpqMURleTNubXZiZjdMTDh3SGlTdmhXUTBGUkhIT2gtZEZGcGlsQUVoTjY3bzNpbU5zdDhhR051UGJN?oc=5",
-   "published_ist": "2026-12-16 09:20",
-   "group": "insider",
-   "tags": [
-    "insider_sell",
-    "deal"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "IndusInd Bank targets 1.5%+ RoA by FY30, eyes capital raise in 6-12 months; Nomura retains 'Buy'",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVVlxRVFlNDA3Y3E5WERtMXJJYVpZek1BWTN2RTJrYkZmUGJsdFY1cmFZNVNaNHRkZERBYVpvMWhIWnpsNlR0U0hvWWZUbUVCRzV4NWQ4S0FYOGs1YlQ0YnVDQnlxQ2hSTTZoczhMbmVMN3RpSVN6bTEwaS1PQThlVy16eHBqWjRaMEV2ellDdlRTRXR5MVhiTlFyclZsLWNiNnZxQVZUS3pSaGNkTHlmQlNmaHVveHNidlVBc2EwdjZvX05tSFFMeVdvVnZBN0hRWXI5Z2oyVjJyZERRM0U1RkhlQUNSRXpfUEHSAe8BQVVfeXFMTkQ1S0ZyZVBUdk1VX3p1bHZfLWJqZ3J0ZzZFSHQyVExXWkJFb3JWVHNPaXlNYWpHQm1rU2xoaU93eFpfWUQ4RjkwandKN0VBOE5pUDFYenR1cmRVallacDA3TTVFbFBUNW5nektrUmxZeVF1eDRCb2hhSlJMaURpZEtqd2kyYUlFMFFNcUhrS08yZ1E2bXllQUtoMmFRRWp5Mlc0dU45MGkwMFpDd1I4T1B4T2hkTmVncjdramdXVmdpTGxjbUdiUHEwWWUtU2s1VDFaMktWVHBJaU1TemhlSVFuS3UwVzNvUUdxTDdnVFk?oc=5",
-   "published_ist": "2026-12-16 09:15",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
    ]
   },
   {
@@ -902,7 +1621,20 @@
    ],
    "summary": "",
    "feeds": [
+    "gn_upgrade",
     "gn_jefferies"
+   ]
+  },
+  {
+   "title": "IndusInd Bank targets 1.5%+ RoA by FY30, eyes capital raise in 6-12 months; Nomura retains 'Buy'",
+   "outlet": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVVlxRVFlNDA3Y3E5WERtMXJJYVpZek1BWTN2RTJrYkZmUGJsdFY1cmFZNVNaNHRkZERBYVpvMWhIWnpsNlR0U0hvWWZUbUVCRzV4NWQ4S0FYOGs1YlQ0YnVDQnlxQ2hSTTZoczhMbmVMN3RpSVN6bTEwaS1PQThlVy16eHBqWjRaMEV2ellDdlRTRXR5MVhiTlFyclZsLWNiNnZxQVZUS3pSaGNkTHlmQlNmaHVveHNidlVBc2EwdjZvX05tSFFMeVdvVnZBN0hRWXI5Z2oyVjJyZERRM0U1RkhlQUNSRXpfUEHSAe8BQVVfeXFMTkQ1S0ZyZVBUdk1VX3p1bHZfLWJqZ3J0ZzZFSHQyVExXWkJFb3JWVHNPaXlNYWpHQm1rU2xoaU93eFpfWUQ4RjkwandKN0VBOE5pUDFYenR1cmRVallacDA3TTVFbFBUNW5nektrUmxZeVF1eDRCb2hhSlJMaURpZEtqd2kyYUlFMFFNcUhrS08yZ1E2bXllQUtoMmFRRWp5Mlc0dU45MGkwMFpDd1I4T1B4T2hkTmVncjdramdXVmdpTGxjbUdiUHEwWWUtU2s1VDFaMktWVHBJaU1TemhlSVFuS3UwVzNvUUdxTDdnVFk?oc=5",
+   "published_ist": "2026-12-16 09:15",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
    ]
   },
   {
@@ -933,6 +1665,20 @@
    "feeds": [
     "gn_stocks_to_buy",
     "gn_stocks_week"
+   ]
+  },
+  {
+   "title": "Onix Renewable pledge invoked on 50 lakh shares by HUF",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG9DUDZyMFpvUDM0b2JKM2kyQk5FaW5qVks0cW04ay15ZGlHRXR3TU52NkhBNnZISzk2eUpJeWtNS0JPeDNKZ1FzQjFHS0VwODIzeUQ2XzQ3TTZDRFRxN2UyeUtuWFlIY2VOaWdPZzNGV25WNWg3ZC1nV3ZkVV95ZkRXQWt2bC1RUzJiS09SdEpoTzl6OW9iSkFkVjlpbTlSQVptaEJ6M3hBa3Bsd3pSejhKQnlfLVNXaHY5UlZn?oc=5",
+   "published_ist": "2026-12-16 09:07",
+   "group": "insider",
+   "tags": [
+    "insider_sell"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_pledge"
    ]
   },
   {
@@ -976,22 +1722,6 @@
    ]
   },
   {
-   "title": "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5",
-   "published_ist": "2026-12-16 08:54",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_short_term",
-    "gn_buy_target_sl",
-    "gn_motilal",
-    "gn_insider_buying",
-    "gn_bulk_deal"
-   ]
-  },
-  {
    "title": "Sillverton Industries IPO: Here's what analysts recommend on ₹425-cr offer",
    "outlet": "Business Standard",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1dKX1Z6MnlUSnlWQ2F4N1BmSk9hMm5uU2pCcW9kQzdibElFdGNNSy1CbC1QT2dpRy1KTC1QSjBmODFDUXgwNm1DSVJWRWo2b2hNbDdQTmdRd1pOQS05TEVBZ0o4Q2QzTE04dVczeXlzWElaWmpXZlRKMWtHOXJRUGxQb0FOdTVwcU9KdEpQZnFkbmpSWlpFc0I3anQwUUVBdFpQel9jZkdWa0otRUtpQ0RtUjAwdGtCRU9JWE1raW5ISUN4VzBfRzVoem45ZjBjM19taC1R0gHbAUFVX3lxTE9RbjktdW55SnJXOGNzcjBEVEhQU0R3dzhIc2JXTTI4ZTJSM0F1MjF4ODdyR0hHSVZDVFlTdWJ1VFB0amwtUnBnYkZYZVhfMHdtTlNwOTFIQlhSd0JlMm1ZeXZGRWlGRklHUXdGbm5Ja01PLTBlUWFGUV94MnlPR2gxRlFXbWlmc01JWjFFVzQyQTk0S3p6dDhPVXNVVmdFd1E0UlZncUpGQThmNU4ycmtwcEJHYy1neXNYX1ZaY2VKV0gzZnFna3hCNTZ2aXVVejFuLVhORWRWcG11bw?oc=5",
@@ -1004,20 +1734,6 @@
    "feeds": [
     "gn_stocks_to_buy",
     "bs_markets"
-   ]
-  },
-  {
-   "title": "Disney share price scales to 4-year high, hits 52-week high; BofA hikes stock target - Here's why",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/disney-share-price-scales-to-4-year-high-hits-52-week-high-bofa-hikes-stock-target-heres-why-11797390546850.html",
-   "published_ist": "2026-12-16 08:49",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "Disney share price: Disney stock price scaled to four-year high on Tuesday and also hit a 52-week high at $134.39. However, the stock pared the gains closed lower. Notably, BofA has hiked its Disney stock price target to $195.&nbsp;",
-   "feeds": [
-    "mint_markets"
    ]
   },
   {
@@ -1067,7 +1783,7 @@
   {
    "title": "Sansera Engineering block deal today: Promoters may sell up to 5.57% stake amid 207% rally in 2026",
    "outlet": "Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWmdJU0hzYXF5ZWJlT3Q4MDNBT0ZrVEhLSnJnVU1kUjFKZDVOMlBHMDVLazhoMExEclo1UzlneGRtLWVOT2EySFZZS3otYjhHZFQzbmxKTGY4alYtTEZXWGc2ZzJCcnZodW14WU1hbmhkTUVBUzQzVVhQUFdBWFE2ZG81MlctN2VyTGNvQmRDTXJvQXBXOG1LUEE0QVF5OGJZSE5FNUs5WG5qMUFZRFgzb3pqZWxFSmJILWhpMWF0dEtMdi1Tb19aQ1pWR2t5bENvZHBReDhqdmdOaFhaRWV1MUpVei1jbW5OTE5iU2RUZmFVNERxQnfSAfsBQVVfeXFMT2lUVmpBVTZHTk44Z21yYXFaYVdfRVFqaEpkM3lUdVdKbkFEOWdxV0s3cW16b09NR0RJUE5hWVd6QkdOLWEyc2ZLd3lwRHFKU1FodUhVZW1UR1JzZ0pYMTl6SFpFODAzdDNpWlRsNjZhNXQ4QmxDVG13RTBTQmhFbldVcF9tYkhtSVdReW4tWFRVNTU1N0p5dEZxNDhlYWctM2dtbWZVYUJVMXNiSE82WHVQRGJIYzBudUJOdVVNZzlRNWpOVzdTNHZoM2NwajJBREkyUFhIbnVpMUVCLXBEV091aXpUN0lnTlNfZGJNTXpwWG1lVjVONm5jVk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaVRWakFVNkdOTjhnbXJhcVphV19FUWpoSmQzeVR1V0puQUQ5Z3FXSzdxbXpvT01HRElQTmFZV3pCR04tYTJzZkt3eXBEcUpTUWh1SFVlbVRHUnNnSlgxOXpIWkU4MDN0M2laVGw2NmE1dDhCbENUbXdFMFNCaEVuV1VwX21iSG1JV1F5bi1YVFU1NTU3Snl0RnE0OGVhZy0zZ21tZlVhQlUxc2JITzZYdVBEYkhjMG51Qk51VU1nOVE1ak5XN1M0dmgzY3BqMkFESTJQWEhudWkxRUItcERXT3VpelQ3SWdOU19kYk1NenBYbWVWNU42bmNWTdIB-wFBVV95cUxPaVRWakFVNkdOTjhnbXJhcVphV19FUWpoSmQzeVR1V0puQUQ5Z3FXSzdxbXpvT01HRElQTmFZV3pCR04tYTJzZkt3eXBEcUpTUWh1SFVlbVRHUnNnSlgxOXpIWkU4MDN0M2laVGw2NmE1dDhCbENUbXdFMFNCaEVuV1VwX21iSG1JV1F5bi1YVFU1NTU3Snl0RnE0OGVhZy0zZ21tZlVhQlUxc2JITzZYdVBEYkhjMG51Qk51VU1nOVE1ak5XN1M0dmgzY3BqMkFESTJQWEhudWkxRUItcERXT3VpelQ3SWdOU19kYk1NenBYbWVWNU42bmNWTQ?oc=5",
    "published_ist": "2026-12-16 08:16",
    "group": "insider",
    "tags": [
@@ -1183,20 +1899,6 @@
    ]
   },
   {
-   "title": "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-groww-maruti-suzuki-shares-in-focus-on-wednesday-december-16-full-list-here-11797384943801.html",
-   "published_ist": "2026-12-16 07:29",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "Top stocks to watch today, Wednesday, 16 December 2026: HDFC Bank, Groww, Nykaa, Maruti Suzuki, Grasim Industries, Power Grid are among the shares that will remain in focus on Wednesday.",
-   "feeds": [
-    "mint_markets"
-   ]
-  },
-  {
    "title": "Sillverton Industries IPO opens for subscription: Check price band, lot size, brokerage view",
    "outlet": "CNBC-TV18",
    "link": "https://www.cnbctv18.com/market/sillverton-industries-ipo-opens-for-subscription-check-gmp-price-band-lot-size-brokerage-view-20055249.htm",
@@ -1238,20 +1940,6 @@
    ]
   },
   {
-   "title": "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzdYYlhmYjEyQXpjVXBUcUQ5WXd5aXhrbkxRRjg5ZHpfZzRyR0RXSzR3QjB3NzA2V25ENnFEcDFObWw4QXVzclN3dGxKdUp1ZFY5QmZScWl5Rl9fODJ1V0o1RnFMMGRwcHdjLWdMQ1lsdEJIeEVFWU5FdkRPd1dKMEtsX090T1hHT2dKa2N3?oc=5",
-   "published_ist": "2026-12-16 07:25",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_technical",
-    "gn_short_term",
-    "gn_buy_target_sl"
-   ]
-  },
-  {
    "title": "Top brokers name 3 ASX shares to buy (including WiseTech)",
    "outlet": "The Motley Fool Australia",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR3VBakstWUJvV0xwTmYwTzlqOEVaWnpDaWpZaTloaW9SSHV3WjJrMjgtQTNsUGJfVkZ0MnJKVWNLUHlsMnZMaXEyVm5oSlQxSDZIUVl0SHdVNW44M0YtaWpCbldzb05PVFVZcXY2dWx3RFVweC1Zc1NZSXJJcDJqNmxqNlhRaTBvbDBXTWpMeFppU0kzcWc?oc=5",
@@ -1273,21 +1961,6 @@
    "summary": "MSCI's Asia-Pacific index falls 1.3%, with South Korea's Kospi down nearly 2% and Japan's Nikkei 225 losing 1.79%. The sell-off follows losses on Wall Street as firm US inflation data stoke expectations of further Fed rate hikes and concerns over AI infrastructure spending.",
    "feeds": [
     "cnbctv18_market"
-   ]
-  },
-  {
-   "title": "Raja Venkatraman recommends three stocks for 16 December",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-16-december-11797383668250.html",
-   "published_ist": "2026-12-16 07:02",
-   "group": "calls",
-   "tags": [
-    "picks",
-    "technical"
-   ],
-   "summary": "Market expert Raja Venkatraman shares his top stock picks for 16 December. Here’s his technical outlook and trade strategy.",
-   "feeds": [
-    "mint_markets"
    ]
   },
   {
@@ -1362,20 +2035,6 @@
    ]
   },
   {
-   "title": "Stock recommendations for 16 December from MarketSmith India",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-16-december-from-marketsmith-india-11797382368730.html",
-   "published_ist": "2026-12-16 06:43",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "MarketSmith India reveals its top stock recommendations for today, 16 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
-   "feeds": [
-    "mint_markets"
-   ]
-  },
-  {
    "title": "Japan's trade deficit widens as rise in fuel import costs take a toll ahead of BoJ decision",
    "outlet": "CNBC-TV18",
    "link": "https://www.cnbctv18.com/economy/japans-trade-deficit-widens-as-rise-in-fuel-imports-take-a-toll-ahead-of-boj-decision-20055231.htm",
@@ -1414,20 +2073,6 @@
    "summary": "",
    "feeds": [
     "gn_brokerages"
-   ]
-  },
-  {
-   "title": "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5",
-   "published_ist": "2026-12-16 05:03",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_buy_target_sl",
-    "gn_raises_target",
-    "gn_bulk_deal"
    ]
   },
   {
@@ -1553,20 +2198,6 @@
    ]
   },
   {
-   "title": "Upcoming IPO: All about Anjali Labtech public issue launch, important dates, price band and other key details",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/ipo/upcoming-ipo-all-about-anjali-labtech-public-issue-launch-important-dates-price-band-and-other-key-details-11797356812624.html",
-   "published_ist": "2026-12-15 23:36",
-   "group": "calls",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "Surat-based lab-grown diamond manufacturer aims to raise ₹1,100 crore; fresh issue of ₹925 crore and OFS of ₹175 crore.",
-   "feeds": [
-    "mint_markets"
-   ]
-  },
-  {
    "title": "Why Is Amylyx (AMLX) Stock Up 6.5% Today? Morgan Stanley Initiates at Overweight",
    "outlet": "GuruFocus",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFhJSURON0FxRm9ZVkExLXZsSklZNUduTEp3TFRjME56NnIxSjBQMzhfY0NudE9yNllSSk9uVXV4R0pJM3VrVEVNUXNGVzI1RFhGVDZrcWF5R2hiZFdQWV9tcXYzV19Hd2dCbjl4RFBob3JfN2xMY0VuUVF4MkFwcV8tQkNxS0ppYklIdFZqUFNhZjZ0ZVoweWdsZ0tpbl9ua2tuVEdXT0RvQ09ySHBKamsycEI?oc=5",
@@ -1606,6 +2237,7 @@
    ],
    "summary": "",
    "feeds": [
+    "gn_stocks_to_buy",
     "gn_stocks_week"
    ]
   },
@@ -1767,20 +2399,6 @@
    ]
   },
   {
-   "title": "10 Best Affordable Growth Stocks to Buy for the Next 5 Years",
-   "outlet": "Insider Monkey",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2tyV0E4Z09aejg5dWk5X3BNTmJKQWo0MFlUVkJFU1N0UktocTY5SFc0SEx0NHg5bldIb3prYVU1N2NCczhzaTR2UndwSG5BOXlqd0tJVzdEbEM2dzdnTnpSeW13RV81STAyLW5LN2lweWZrQ2RaT21OQzNQVkp1WjF2MDBLMWYyWXBqeVV5Y2M5a3QzaW5mMW55cHEyZ0RrUzl2UjhJbXhEZ9IBsgFBVV95cUxPZGlQQnhTMF9LNVJIV1p6bUt1b0R6TUhiNnhGUXZVUVN5bGgyNThQNVZYNDBQc3dqamRQWnR3QzhFUkxiV1ljTklERlVTVllVVHZTaktPMXMtUk1wVkFJVzlFUWFSU1VjS21mYjN1T3k3QU16RkxVb0RqRmx2VnZxTURnXzdMelVDbFVSY2g1U0RxbVZwNXM2T3JkX1I4ekJPMkhCZEktM09tTFM1eDNVb0V3?oc=5",
-   "published_ist": "2026-12-15 19:52",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_to_buy"
-   ]
-  },
-  {
    "title": "10 AI Stocks to Buy on the Dip",
    "outlet": "Insider Monkey",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZQVoxMWZpSTNCUnoxNXp6TEJqWUUxUnNpZ2I0UFB1ZVplS1lqaGJnMlJKOWIyY2lUQ29WNnhlaXJFNXhhd1hUT0l6UjhGU0NMNzViTmNUdUdiaG45SXlyOVZHbDNkNV9rQm1YY3dyMFd4UjZrYUlOSXdsYWRXamPSAYcBQVVfeXFMTk4zblhsUm96YTVfX3hadXVKZDVsMVB5OUtBci1teUV0VzBxMlJZckZnN29sUTE2eVlIX3J0UXUwVkZBLVJjM1lCWS1RQ3dCdjNPUmFlMVNMS0dBeEZTb1JHaGNWdmh1dl9DamN5TklOU2t3Z0pyMC1PUGhoQ1dRSVE2cjhDZ3VZ?oc=5",
@@ -1889,6 +2507,18 @@
    "summary": "",
    "feeds": [
     "gn_promoter_buy"
+   ]
+  },
+  {
+   "title": "INNOVATIVE TYRE & TUBE LT (ITTL-SM.NS) recent insider transactions",
+   "outlet": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tOXVGbExWdXdsMkFtSWdGdGMzdUlOZjBTUkRwQ19wWXlMZlh3czF3MEJLV1VQZ29uZEtyUFBFT0dqV0NTZExzT2FKcHU2SUZ3bXRTakJCanBmNWtjVEt4cVppN2pzYVBLRFhKOHlINlRvTG5ZM1E?oc=5",
+   "published_ist": "2026-12-15 19:12",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_insider_buying"
    ]
   },
   {
@@ -2598,7 +3228,6 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_buy_target_sl",
     "gn_brokerages"
    ]
   },
@@ -2667,20 +3296,6 @@
    "feeds": [
     "gn_brokerages",
     "gn_jefferies"
-   ]
-  },
-  {
-   "title": "Vodafone Idea snaps 5-day losing run, jumps 5%; what's driving the stock?",
-   "outlet": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html",
-   "published_ist": "2026-12-15 12:49",
-   "group": "calls",
-   "tags": [
-    "technical"
-   ],
-   "summary": "Vodafone Idea is looking to raise ₹35,000 crore in funding to support a ₹45,000 crore capital expenditure (capex) programme over the next three years.",
-   "feeds": [
-    "bs_markets"
    ]
   },
   {
@@ -3024,36 +3639,6 @@
    ]
   },
   {
-   "title": "CIMB Securities initiates 'buy' call on ITMAX, sees 41% upside on recurring revenue",
-   "outlet": "The Edge Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QSThaTi1KV09fSVNkdTlUbHFiZjhKa2RIX1YxaU82S0piSkdUVm9XcGFHOEFzSlM0NTROVFJmQmZnWDRsTEl3NmV3cVo0eVdW?oc=5",
-   "published_ist": "2026-12-15 11:24",
-   "group": "calls",
-   "tags": [
-    "research",
-    "upgrade"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_initiates"
-   ]
-  },
-  {
-   "title": "ABG Sundal Collier raises target price for Securitas to SEK 178 (176), reiterates buy - BN",
-   "outlet": "www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUzRxeDBKX3Z0U0JGdERNc1dhYmU2d0g0TEFKM0NoaGRUeFpCeVl2dmZJVlhtX0lXTVFDbGxkMlBPRmZjb2s1cEdhUS0zMERMMlluNjQ0aGJyX011SVFkeEJzZk1idGFTekpnTWFwMWV3eGZubEcwNHdSakFVTXhfWGw0S0hjVzM0TnZtdmV6QjU3dEFET040VDg5SHc2S2hUSE4tXzFDckhEaGlQeFQ2cDR0b1J3a29MVXB1NVdjUXkxTWhmekxtR0hGU1ZRT0JLUy1KeA?oc=5",
-   "published_ist": "2026-12-15 11:21",
-   "group": "calls",
-   "tags": [
-    "research",
-    "upgrade"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
-   ]
-  },
-  {
    "title": "MCX 29 Dec 26 Options Research Recommendation",
    "outlet": "HDFC Sky",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNy05LXVUQjdPWGVSNVNyalFLRG9fM2V4aFN5NUloMjBsYXdPUDctRXA5SmZoaHdFOGNyWHVDLWpSVGZkYUF3RC1fczVsQjNhQURQRTZPUUZDR3hxTUE4ZDBFd1RVOTBLX3FDdi1zRzBwXzQwSjlEOFFYTXB0a3lXTjloM0FuNENFWWVRVG16XzdBNzdQRjRobA?oc=5",
@@ -3188,6 +3773,21 @@
    ]
   },
   {
+   "title": "Wedbush initiates Terrestrial Energy coverage with Neutral rating",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWDBhaUlxb0IwaHpFVVJ6ZXZhcS1wUy0wSl9scGFnRDA5eEx5MEQzbXlFSHQtZF9GcGNCTkVfV0YtUF8xUTh6SGdzR19YUWxJYU1MbTdUX3dJRmJ4WV9CWjNCNVRUbkVWaUEyYlplZkp4ZVVUQjVXcGczMjFrRnRfbzFjY2Ewd1lELXJHNzRlQ0NBV0dqOEl3R1Jwc3d6R05oNnN0OXBoTUgyMkYtNGMyQXcwVkh0MnA3?oc=5",
+   "published_ist": "2026-12-15 10:02",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
+   ]
+  },
+  {
    "title": "Stock Of The Day Buy HDFC Bank Futures: SL 865 Tgt 883, 890, 898 FIIs favourite stock Buy Bajaj Finance Futures: SL 1090 Tgt 1114, 1125, 1135 Another FIIs favourite stock Sell Muthoot Fin Futures: SL 2505 Tgt 2450, 2425, 2400 Sharp fall in gold prices #StockOfTheDay #HDFCBank #BajajFinance #MuthootFinance #FIIs #GoldPrices #TradingStrategy #StockMarket",
    "outlet": "Facebook",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNmh6YVNmblNtMnJGNE1laThMUHhkYnVYbVB1d2pidHZuZzNKeUpMYUotVnNHMXMwZXFhZVF4aGpsMGJoOHRrbEJRbHBfRkl1M1ZJWWF1aWhTTVd5bTkyTG5fMVg5aDZOaGFoY1V3VjZGRVY4Q3RkXzVDb3k4VTg0Z2swM0F4QWZPRE1maDJneU45N0ZYM1R1TEJWOWppS2xrTGxpci1Kc3ZaWHBKSWxpVGltejkwNW5Sb2pKTm9Nak0wOWZKcndsc1R3ZUsyUXJ2QU85ZmlabmwwS1EyLVZoNEl3?oc=5",
@@ -3229,21 +3829,6 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "UltraTech Cement Shares: Motilal Oswal Bullish On 30 MTPA Expansion; Check Target Price",
-   "outlet": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05cXJnS19xZzFnUDQ2NW1iNjM3SHhCdktTc3FIeVhLYnVxckZ6RUhmN1plOTJFLUlYQ0VUQTg5S1JONmEyVEtnZnVfVnNyUGFYUVdj?oc=5",
-   "published_ist": "2026-12-15 09:49",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_brokerages",
-    "gn_motilal"
    ]
   },
   {
@@ -3328,6 +3913,20 @@
    ]
   },
   {
+   "title": "UltraTech Cement Shares: Motilal Oswal Bullish On 30 MTPA Expansion; Check Target Price",
+   "outlet": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamJodHBaY1RGbHVQQmNtSUgyTFhDa3F3MkcwaUtyUGRMenlZb29GZ3RsX3FCeWJOcHd1MFFWRmJDeGhvdmxXUU9lQk9VSUpZVTZoQUlhVS1wYTNyMl80WkFQdU9GZm50WG1zbFE0TlM1bUEtQkNGSGEzaWp2MFBYM1JXSDBYdG42blp0bHFFWnJUQ1pXRW5ieC16ejhLZUtGYXBUcDB6QnlKcE5hclBSejYwQzdQaUFCN19XZGhMbTI0dmhpNVpvZw?oc=5",
+   "published_ist": "2026-12-15 09:26",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_motilal"
+   ]
+  },
+  {
    "title": "CDSL, Max Financial & Coromandel among top stocks to buy; check price targets",
    "outlet": "Business Today",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRHllY2dCQ2MyMXhaZGxkWnhHaURMWEkzS3d4RU5XcWQ0R1hDeUxxNGF0TV9WdS1zSGhjdUFnOGRrUkhOTmpjZk1vVmd0dV9EZlVuSW1VMlhqdld0U1VmNGFCMkxMdmttNzlRcHZOSWtDcFhkRmEtXzg4bFVTNC13QzJEVWxEcV9adW1aUHluaWdGaHduT05FalJ5UTZLelVMSWdLbnFFT0t4MVY4eXlnZVA0TmRoN2RsR0ZuNnF1RDRiLUZkVDE1UXpBYTU2VTY3Nml5NHFRQzhWcW50NWtxOE9PekXSAeoBQVVfeXFMUHdjd3p4Z2xYWUdwbGhPVmJsbFQyY2pjd2Q2VjFnM0NyUElWdTZyeHB6SlozUHlONjRTZ3dYR2hzY3dybENNQVg1R0gzRUxULWp5MmJqM203TVN3ajBuTF9qVlFUUVdKVmV6Si1pOUkyQXk4SnJ6cjdpOU04VHJNOGQyX1NXUllTM0tOa2cxVjltdUpCU3NSNmtJNzB0cDFUdWJ1cDVQSjRHUXhydjNiLUl1aDFYYlVCYnBBS1hKal9TVGdHaGlVSHdUbzR4aVBhVXo4YkpPbEF0ZS1IZ1NPeUhnVkw1T1N5LUln?oc=5",
@@ -3339,7 +3938,6 @@
    "summary": "",
    "feeds": [
     "gn_stocks_to_buy",
-    "gn_stocks_week",
     "gn_technical",
     "gn_short_term"
    ]
@@ -3458,22 +4056,6 @@
    ]
   },
   {
-   "title": "NCL Industries promoter group buys 20.9k shares, sells 50k in two days",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYXNFdFlIUXpRN0c2T3lKVWFXSXlEYlBlTWdpSW9wX2NZeDItY3M4X1dybEN0RzRTTVJxLW52SHdNS2tFVE45V3BLRkc5Y2IwLTNmSlRTX0tDbFB4bkVQU014WGpPd1lEZXdrUW1WVUszejRaV2daR25wc05kcUJFMzJMQUY2UlMyalNmRld3NnFYdGc2TU1qdjA5YlJzeF9pMXZtN2dFaDdPZGY3MGJfOG9Jbk9BWVFGM2VwYVV3?oc=5",
-   "published_ist": "2026-12-15 08:50",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake",
-    "gn_promoter_sell"
-   ]
-  },
-  {
    "title": "UltraTech Cement shares: HSBC keeps Buy with ₹14,200 target after the 30 million tonne expansion",
    "outlet": "Business Upturn",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdjdvdkhCS0sxaW1tdEtoOHpmR2tuOWR2RGNCenZzZHBWZ3RiVjBzM0dqeWlMUWkwT01OTWswVXJsZlJ1MGw4OE96aVR2ckZKdkpqQ0otUmRCeUlWVU4yMG12TW9ZSDFsdElENTM5aUZaclQtR1VVUUVEUTZUUExMYUZ6ZDVOWHhMbmt5dmhnYklBNm5zVzRGX3R2MWlFMVNzeUh1NHQ0QlVuRzVIYmlJMUxybndkOFJDWjAxWU1UQVEzRVBrcldEZ1NIS3A0R1Vt?oc=5",
@@ -3511,7 +4093,6 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_jefferies",
     "gn_morgan_stanley"
    ]
   },
@@ -3558,15 +4139,15 @@
    ]
   },
   {
-   "title": "Life insurance stocks: Goldman Sachs has Buys on all four, with SBI Life's ₹2,955 target 66.6% above the close",
-   "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUnBKemRmeS1aeTZyNVdTWUJacXhKT3ZWN2FycUZtc2JTTmM3OFJ5LUxRZTN5NGtELWFGMENzREZjQzhLNTNRcjVJYlZjYk5tX2w5X1hjMlBDR0dtMGpTN3Zfc2VDZTVlX0lCYXVwdGV3OHZZVWxQc2xXOWtGRE04NlFTTklnTHZ1anQzdGZVNzlaeGJKT0laUEF2eWxDMEs2Z3A2c3BVeGtoWEd0a0dmbXRHS0pqWG5GYXFXRENuS0FOdWRMbTh6cmFZeGFFcFVVTUxB?oc=5",
-   "published_ist": "2026-12-15 08:44",
-   "group": "calls",
+   "title": "Le Travenues to gain Yatra Online control with 62.66% stake",
+   "outlet": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZU1CYXJKUWNlcGlkZ2d1cmF5NzJraUl5RnA2TWtsUmhVTXZraFhBVncxRmNGUGhhUUlnaklkcVd2YkFHTzdNbUdheGpYRmxxWFZkSG96aThTSUJOODZHRXBvclY2TlBtTVk2ZldDVUYySEpvanFJQjltSzdNMUtOQXU2X1B0bFp2TXp3aTFaWkJFM0hjcElyUXhOOG9QZEFmdEdscFpB?oc=5",
+   "published_ist": "2026-12-15 08:41",
+   "group": "insider",
    "tags": [],
    "summary": "",
    "feeds": [
-    "gn_morgan_stanley"
+    "gn_promoter_sell"
    ]
   },
   {
@@ -3760,8 +4341,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_brokerage_radar",
-    "gn_jefferies"
+    "gn_brokerage_radar"
    ]
   },
   {
@@ -3856,7 +4436,20 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_promoter_buy"
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Global Education Limited to sell Rishiraj stake for Rs 7.11 crore",
+   "outlet": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWVNcC1YQ2dGTEx6d3ZxOVJ2R0ROSzQtNmdhbUx1elUyOTVCcGlqMThlTWhNV203eklfX09hQlBrTlNLaF9oVDlGcHg3QUxPMzdzLXdXcjY5ZkZUa2FJc1ZNTGpRRW1qdnV2WWlTd0VaZjFxZU9JMWllbFFFV2h5a1hlWGFfVGFjYmNiSDFKS1ctTGM5MVg4OEs4bVc?oc=5",
+   "published_ist": "2026-12-15 04:11",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
    ]
   },
   {
@@ -3985,6 +4578,20 @@
    ]
   },
   {
+   "title": "Video Game Stocks To Watch Today - December 14th",
+   "outlet": "MarketBeat",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXdMclhreXV3WFNsSFdPc1NDY0duNm1nWnNvVGFzNC1aSXAyek4xYmZYdUNqb0dUMVludGpoVWtURnk1WGJUTE55WV9oekJLNFR0TnhQa0NNMGJYX2ZJMDNGTV9KYzNGY1FLUHR6VHgwc1JBbFhRckMyOTVKZ1VmcEhFdHJGcHpHdmptNFBFOHU3MkdVOURvYnpnM1RmNlY3aVN2M2Qyajg?oc=5",
+   "published_ist": "2026-12-15 00:46",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy"
+   ]
+  },
+  {
    "title": "Yatra promoters sell up to 62.66% stake to ixigo at ₹110 per share",
    "outlet": "Multibagg AI",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDRlejFGVnBac0sxdUppUkhPWkNMaHVsSzRCdklCOURZaGtYR3ZwOGFra0pfZjhXQWk2bmNVOHdpOXdmbmp6ZTNyRGR1SmhERkhVVzZyTEdNbHpmeDhWRUJwc2VDYnF0cjI5MFc1Y2g5RVhjZXlfbVMyTEc2WHVNQS1BbUR2Y2RrTU9BaVdVSGVUR2RNcWpHaGRn?oc=5",
@@ -4025,21 +4632,6 @@
    ]
   },
   {
-   "title": "Cantor Fitzgerald initiates coverage on Burlington Stores with neutral rating",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUJGZU1feTZMQXVHMnIwc2hJd1BrQS1pU0FwaXdxUjRTeWY3WDJ3ZWxxaFlXd0lxX1FXQk42RWxwdXBucVdIejVNNy1SNTlCb0tjUEJNcmVlSXV5VlZtMm9zOTA2Wk4xemdVVUcxeHlHcGFGZ2lKc0l0R3pkZXNPT29WT2cwTlRudjlZSXdVcXRHd1labGl1UWR0NVkxWm8tTl9mRnBrSlFTa1BKZG8xWkhwT0c3UDV3elAyVXA3TEF5ZjFEUmpkeDZDR2M0UQ?oc=5",
-   "published_ist": "2026-12-15 00:37",
-   "group": "calls",
-   "tags": [
-    "research",
-    "upgrade"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_initiates"
-   ]
-  },
-  {
    "title": "NVIDIA, IBM Advance in AI-Quantum Convergence: 2 Stocks to Buy in 2027",
    "outlet": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbkY4YzVoTEhfQmVLeXJub0pLZ3JWa015cVc4RFNUeHhBMjBhRnExbHh5Y3RYRUEwRlJIajY2WjExaGlkT1lCSG1mSENfVFRVdzJrWGxMWjhGdDVnTVE1THNhaU01TmM0bWRtMHdDQzBZSEpYNUVyV3JlOUZTb1FmOEpKVVdjc3hkbEJhMzJjN3RpTDlIb0U3TQ?oc=5",
@@ -4066,6 +4658,21 @@
    ]
   },
   {
+   "title": "Cloudflare Shares Rise 6.42% After Jefferies Upgrade",
+   "outlet": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2hBeG5WMjRjRURlQnNONUZoUWpuWFBvSEpCTmRfV3ZNdzVhUjJCLUxvQ2hDd2hEVzhGZ1d0TDB5aGRIMm04Mi1XazRLUW9qMG02R01HNUYzN2l2dE9mR2dsY1l4OFlNYXVRQlJHN3gyZXEtUTZnR2NYdWtvNDRQbVgyUUpHV19UQUdkakpXOG5QS3Na?oc=5",
+   "published_ist": "2026-12-15 00:23",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_jefferies"
+   ]
+  },
+  {
    "title": "ixigo to acquire 56% stake in Yatra Online for ₹960 crore; announces ₹449 crore open offer",
    "outlet": "CNBC-TV18",
    "link": "https://www.cnbctv18.com/market/stocks/ixigo-share-price-to-acquire-56-stake-in-yatra-online-for-rs-960-crore-announces-rs-449-crore-open-offer-20054479.htm",
@@ -4078,20 +4685,6 @@
    ]
   },
   {
-   "title": "NFLX Stock Eyes Worst Day In Over A Month On Jefferies Price Target Cut: Analyst Sees Trouble For Internet Companies",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaHR1REdHTlZxYmtkaFBXTnhpUUNjXzJUcE1nWjg4aTlqZ2lSNlBNSWZzT1lPTFNXcTFRUTdPZFY2NEpXbXRmTXdxakM0MHlPeUVPMVdUTUdLVEk0M2R0UzhEUkNHUDJzdnRUbm9GZ2g2ekpQSko2VGhvaVdPUlZ3TXBwZTQwSU83bDhHbVRwWkVQMTdobUd3SnQxdEFRZ2VKVXdKZkIyTmtQZVV0UFA3NEgyc1M1anhTczB3WGttV1NRS3pQWEVmdXlzTXcxbzlfZUN2bWhzbTZCWlU5cFRwVHV1WmpMRm03cW5BRDJmRGhkZw?oc=5",
-   "published_ist": "2026-12-14 23:52",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_jefferies"
-   ]
-  },
-  {
    "title": "Yatra Online Limited sale transfers 55.59% control stake",
    "outlet": "Multibagg AI",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakJHS2VzM3hoLVM4MGhtSzhOZXpQM191ZmdhZlcyalhGbmo0V0Z5WnlQWlllOW9QcG1FakFnWjFrWlBybUJnZHdBblhlWjVOakpvZklQM2dPWFpOOEsxNGltdDBDM0pyeU44b2JJWm1mSnE3d05yOVhLWmNjWDR4LVJ5Zm9SNW5LS0tTSXlHaXRHOXdmel91Zk9zbl8?oc=5",
@@ -4101,21 +4694,6 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Costco Stocks Move Lower After Jefferies Downgrade to Hold",
-   "outlet": "GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUkNPVHR0UTVGNnVXY1B1SzZCWGxSeFBWUkZXdk1aako2Z192UWQxUnRMX0dmZXVtMFR5V1VYQmY1S2EzbkprczZHVHV4S3Q2RExxcklkOGtJbVM3UWR1eXB3S3gtTVRTSi0tdGEteU9qTG11MHl2ZVNoUmNVdmFuSjhYZU5NMHJyOTFyajd2c2YtWDlBamVzeXM1ZUdwZw?oc=5",
-   "published_ist": "2026-12-14 23:33",
-   "group": "calls",
-   "tags": [
-    "research",
-    "negative"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_jefferies"
    ]
   },
   {
@@ -4146,20 +4724,6 @@
    "feeds": [
     "gn_initiates",
     "gn_motilal"
-   ]
-  },
-  {
-   "title": "Jefferies reiterates Sarepta stock Buy rating on siRNA pipeline data By Investing.com",
-   "outlet": "Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSTNXdHVvRVJUMVZaY1dYa0J6M3FZMzBOWXlxSkdVTUVjY25xM0NSbnByR1AwdEg3QklWUTJpWHdhbE9WOGFHUzNLVDlRZVc3UUljUHRManBWWmloSFVWV1dNcEx4Z1RwUzhLYUhDZllvUGxYRU80LTRYVFhMNHZodkdoOWUzaTRUTndQV0RXWXgzLXc2Qk1HSHctWWdEaFdYenpPdXlJSVVwVFBUZ3NDLXh5Q3diWllpR2NMeTVRRjdjSzg2c2hpeQ?oc=5",
-   "published_ist": "2026-12-14 23:08",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_jefferies"
    ]
   },
   {
@@ -4207,7 +4771,7 @@
   },
   {
    "title": "Anthropic Scores Wave of Buy Ratings as Research Curbs End",
-   "outlet": "Bloomberg",
+   "outlet": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWnZxcDJxcjlaZW9zU0tIZzgtQ1VMMC1rZVF0VEhFVVVkdFNLNVRYQTlrYnQ4ZUxLckpveTZhNHdEZmxyY1NobElROTUwc3FLQmJOR1dpTDJQRGVJYVRCck0zZ1BRT2FfSnBnTHhYeklHemFkNVZxbFlGX1BhaFc2NThPVVlETE1NU3U5aEQ5Mm92WGlDMWRRYm1ydnkzTU1nS29tX2tCd0JXU0MyUFJacDEtem4wQQ?oc=5",
    "published_ist": "2026-12-14 22:14",
    "group": "calls",
@@ -4234,8 +4798,8 @@
   },
   {
    "title": "3 Beaten-Down Biotech Stocks to Buy for a 2027 Turnaround",
-   "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWNJSlFQZXJNOWF3QjdKNEttTmNKaVBiM0VrZldMMzJfZWo2OTU4aTNteC1oSlE2QzRlZ1d1aDloT09aSGR6SW9TcXpfUV93V1FEb1JGV2NoWW40RzQ0TU1qeGtxMHVvOXVpUjQ4RkVZblVhS0xDd3ZUNFRDanFma01ObHpPOG9Ib0pKMXFzOWdzNkE?oc=5",
+   "outlet": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG0ta0haRUhrMGJVQ19SdXhoLXpoOGJObWJZSEVJRmNNZzJZOGE3UC1YclE1ODAzSHBGdHNERzJpSjZoS3FMRnpMdVEzZGM4QkZneDlzcXZPeUwyNzZManBST0JVWHlqbGdURXVSMUVRNW5fU0dvM1FtQ0dGaGkzaFppbw?oc=5",
    "published_ist": "2026-12-14 21:41",
    "group": "calls",
    "tags": [
@@ -4331,9 +4895,9 @@
    ]
   },
   {
-   "title": "Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63%...",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc1dXbllrbVFsREg5bUdfamExS291MURrVG9naGFQbUloSFNYRWZtVk9GVlg5d0pxaTNON09YclR6MGEydkppNkJLeDlVTHNsY2dSVXVNUWFoM0FPQ0M2SVZld2FVcnliX2RadGsyY003X1kyNXpiNkhnY2t4dE9VSjdFODlSalJIUWdBRm9LT1FTQzhfTWVMWjU3alBmb05pRE8wY1BrLWw4dHRhODFLUWlaMlA2VWJaTlotQU9Eaks3Q1paT0NZTkYyTTlnSHRvekUzeTZHYUg1TnRTSUxFZGR0Q1BaeFQ5anpLVVVoSUZkOWFtZzZWaGlTczRzRV9PZzFQRdIBigJBVV95cUxQMldBRFhXWnBtMWx0MmJZMTUySkhwQ0cwVklwRnhkZ2RweWdibFM5ekFoTlhZUU4xeTVhMVV0N1k4ZVVqcGZpODJVRDVtZk5OeG5IMEZVcENmTGZLZ0VPZjlMZ21oekUzN3VEVmZtU2U3c25tbjZnbGNYZVVtaTM5S3JaakJnRkpaNVdTRlAxTFRSRzJrTHNPNjY3RzQ2Z2MyNDZKTnRNZHljMFc0WVhlNFdSZUlGY0k3TVVRb2Noa294eGhMbmNKSXd5X3Zxcm9VU2RsVTNub2cxdVdLczBkdmFaZGF4ZVBFVWF2N0RQaUJiTmo3eHFKYW9rOS1LOFNYbmowLWU5MzFqQQ?oc=5",
+   "title": "Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63% stake",
+   "outlet": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQT3VDWm1ESVFkYklaUzdodTZVT1FvUURqNExjSHl2cElGV2Z2Q1pOSVpEYm9LYS1hRFgtR0RYSU10VkhycVJXMjk2d1JZWFBIZ2lLbXI2Q1MydHJfMVktMWpNN2ZKMDBRZGhfYThLTXI5eUlERHJRM1JORmV4bDZfY1VENllkQ29paFVaaG1pM1JPWFpxeHBJa0xPN0Q4NXRQb29fMzdlNldrU0NOdnlYb2Z6aGRMckVvbkppUGM4WHNXMU5GOEc2YWY3REpFTmR1SXdsTkptemVRbmdVMjBLb3BzU3NyZUNaODBFRzg4OWtLaWZDNTkxMDBMVlJDaGZoYkE?oc=5",
    "published_ist": "2026-12-14 20:11",
    "group": "insider",
    "tags": [
@@ -4383,18 +4947,6 @@
    "summary": "Foreign institutional investors turned net buyers of Indian equities on Monday after selling shares worth ₹444 crore in the previous session. Domestic institutions also remained buyers, even as benchmark indices ended the day largely unchanged.",
    "feeds": [
     "cnbctv18_market"
-   ]
-  },
-  {
-   "title": "Wipro stock: Jefferies sets INR 155 target, rates it Underperform",
-   "outlet": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUpyV1JqREJKSmdrRkM2eXUzQTRyU21sRjM5bTA2QVROemFVTHZrVGtndnVwVm5yVGN5SjdWbnJVOHRWTG9mbnRSTEQxQW1YODlsTXhxOUpBR3BVd0xvOXBrUlBHXzMyMV9CaktyX2MzNzcxTUZvRzUzNFdTb0pYNUg5bzVlN3JyVHlSOWc5dm9pSXp5bEUxTVJGVWxTcDVHTGdDY1BQOUxjVEZYc0lJMnBZR3JNN29uVm43YXhoaHR1NnVk?oc=5",
-   "published_ist": "2026-12-14 19:47",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_jefferies"
    ]
   },
   {
@@ -4511,6 +5063,18 @@
    ]
   },
   {
+   "title": "Bilcare acquirers buy 6.89 lakh shares, stake rises to 19.40%",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWZiQ3JQZnVObk1iQVZwNFpKZC1vd1c2Mmo1Nm5RM2MtM2dELXd2UkFoc3Z4QVpMODkyWVN2bEtYbFVmVnZ1ckRfMFFPdnRkR3VRZHBDWUR3dW5WQ24xb2RzbVF1aFVXNFhYeEhfY1hjX1RvSnN5ZUxXejZGZi1aS2FWMWV4VXQ3YTJMNWNQZ1otMENMenhxVDVXS2ZuOGhhcl9EMVRfTVBmNVJESGtQVTMwZw?oc=5",
+   "published_ist": "2026-12-14 17:52",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
+   ]
+  },
+  {
    "title": "Capri Global plans ₹3,500 crore QIP soon; foreign investors likely to participate",
    "outlet": "CNBC-TV18",
    "link": "https://www.cnbctv18.com/business/companies/capri-global-plans-rs3500-crore-qip-soon-foreign-investors-likely-to-participate-20054178.htm",
@@ -4522,20 +5086,6 @@
    "summary": "Capri Global Capital is likely to launch a ₹3,500 crore QIP soon, with prominent foreign portfolio investors expected to show interest, sources told CNBCTV-18. The proposed fundraise follows shareholder approval to raise up to ₹4,000 crore in November 2026, with proceeds expected to support the NBFC",
    "feeds": [
     "cnbctv18_market"
-   ]
-  },
-  {
-   "title": "2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years",
-   "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckRSYmpRcU5PRzdHRW1qTlNuNkpVbXdMNGlaeHkwSU5ka2duOHdqdTNhbjBvejhGODNVYXM1cC1TUU5VYlJ1RUNZRWZNc3VEODdiOHpEVFVYVDJzLTBxRnVqYmhWZEw4MWdFRXpldWd0TUp3UGYxdm9rd2pHUVR2YXpvUE9XUldVY29fWnVGWHNNeGpBMUZLdTBPNjM?oc=5",
-   "published_ist": "2026-12-14 17:31",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_week"
    ]
   },
   {
@@ -4597,6 +5147,21 @@
    "feeds": [
     "gn_promoter_buy",
     "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years",
+   "outlet": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3UtMDRDOXlaenU3RHhvZkhsNmVwT0tGSk1qb1d2dU40a1I5VkFSYXR4TFNKT25ZTUZ4Z20wWVdVRmtwc29wNHI1RlE5Vjh3d1RLWmpOVVRJTXdwT0c0SFJYbGxEcVBhUHFPLVREMHFQalpmWGxYZDMyOGIzOVBmUlNtMHZtNzZ0MjhzQmpNTFZwRkVNR3hyWUZfakhpTjN6eU5FVjBxVktUQ0FGRlRsWQ?oc=5",
+   "published_ist": "2026-12-14 17:11",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy",
+    "gn_stocks_week"
    ]
   },
   {
@@ -4684,21 +5249,6 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Keybanc initiates coverage of Cipher Digital at Sector Weight",
-   "outlet": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWJHYVFKMXVZYjh4UGtaekoxNGFVZjZpUjZHaTRkVW9jcFB6QW96dHVjZFNuY1N4dVlDLVlYbURFNzdFRXlaOHUwaGN1NTRvTnZpLXJlNF9telhoekxEc1FKZ1hCdmhockZsUy1iYUVucktBVUVXdnlUQncyRTdJZTBCX1B4RzRYa0YtWkoyLS1fd3FGMzdQX1c5Y2R6c0pmbTNsdEZjSXVxbnZnY2xSYkM2WDZDTnkxRVlQaUNyUm4?oc=5",
-   "published_ist": "2026-12-14 16:22",
-   "group": "calls",
-   "tags": [
-    "research",
-    "upgrade"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_initiates"
    ]
   },
   {
@@ -4855,18 +5405,6 @@
    ]
   },
   {
-   "title": "Buy Glenmark Pharma Ltd For Target Rs.3,700 by Motilal Oswal Financial Services Ltd",
-   "outlet": "Investment Guru",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb19wUzR4ZWxKQW1XUE5QcjY1QVE3ZnhNdFRrUTUybnE4MFNycEV4YkxsUmlvTnlxbUgwVHRLN1NLbUpScUNfYS0xd05pMVB5VHJRTDRPdXVqN0tpUEtWeWxTTmh0V3RWWHVhODlVZ08tVkNJLVdHSlFBYWlzMkU0Smt2alZ6dk82cHpIQjlMYlp6b2JDNDNCdjZJc2Z4eUw5d3pmTzhkQlhRUGw5ZWR1bVljTTRKUG9TYUVaa2tWdzZSdmVXbVhvYkd5M3o?oc=5",
-   "published_ist": "2026-12-14 14:56",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
    "title": "Studded gold jewellery leads growth as Indian exports target new markets: GJEPC",
    "outlet": "CNBC-TV18",
    "link": "https://www.cnbctv18.com/videos/market/studded-gold-jewellery-drives-india-export-growth-new-markets-20054162.htm",
@@ -4917,8 +5455,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_insider_buying",
-    "gn_bulk_deal"
+    "gn_insider_buying"
    ]
   },
   {
@@ -4933,6 +5470,20 @@
    "summary": "Indian IT companies could see demand pick up as falling artificial intelligence costs encourage businesses to use more technology services, says Prateek Nigudkar, Senior Fund Manager at Shriram AMC. Companies with deep industry knowledge and specialised data are well placed to benefit. While the sec",
    "feeds": [
     "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Stock market outlook for the week: Nifty looks poised to make a new high; 2 top stocks to buy this week",
+   "outlet": "ET Now",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS0g1VXM4VjNkODRaMjljSTNJQUlwdEk2VHZQVVlOWDJZa0JQVTE3aVd4b09hdklaYV8tOEJNbk10UWZfSkhMNGViXzQwN1V6VDI0LVRKRmk3ZEVONkFFREFJbnNIUUd5dnlIM0hXb3I5eWlyWndLcDhmUnF6dHFzRGpVR09kWC1MREpaNjNHLVdUeUdUM1FqdThKYjJMYTRpOEpUSTBXVVU0YkdTWlMzMzdZZVhRX1I0UkVzTmxjR1V0ZDlUZ2h2OHd1Qm1VUWt5ZUFnMTFnZHFFMXQyTHltdTNQVzBpd1di0gHuAUFVX3lxTE1Bcy15N1poMHJERWJCbTdKTEZ6MXAzbG1kSG9pVC0zdm5GUWlCN3haRDRLNVhhNk9HRUlNMGFYaVI0Ml9IdWN4TW55aV9ub0R3SGdiWG1vbk12dGI3Z1NiRjBONnUzUzlMWnlnX29lX2R6OGkzWVF1WHZCbHBlcFpTdVJtRlBwUm04bUU3b0VoSDdMUFhvNEl0V0RscVpZanpYSTVlbVJBQVQxWElCbDlBRmdyQV8tQmdVOXdTNnVldndvMjdmVkhqZ2V0cjJoYnFBOFR1X3hyS3JNeEdxX3p1ZHNKV2tzNlU4c3YzalE?oc=5",
+   "published_ist": "2026-12-14 14:19",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_week"
    ]
   },
   {
@@ -4980,6 +5531,59 @@
    ]
   },
   {
+   "title": "Pc Jeweller Stock Price Forecast. Should You Buy PCJEWELLER.NS?",
+   "outlet": "StockInvest.us",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MZzZpdUxld1lpVjhWX3ladHM3ajItNzJ4TnpuUExLN2Rnd1BSWGNNblBlRHRHZmVrcWExQ0tlNG5jdmRiWmM5NEp5VnI2M2ZXY050UA?oc=5",
+   "published_ist": "2026-12-14 13:30",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_short_term",
+    "gn_insider_buying"
+   ]
+  },
+  {
+   "title": "Alphabet (GOOGL) Stock Forecast and Price Target 2026",
+   "outlet": "MarketBeat",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JOVg1ckV2UDE2SXFXRHdhM2RJdDUza2E4aHZWWTZlUnlxVzBlV3lvN0NBTDFVSjVReEVDY3NCeXA2VEFxQUU1akNJWGI5bGpXcFdQS0ZFc25MazhzNDA4Vl9ZekFZZFE?oc=5",
+   "published_ist": "2026-12-14 13:30",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages"
+   ]
+  },
+  {
+   "title": "Micron Technology (MU) Stock Forecast and Price Target 2026 $MU",
+   "outlet": "MarketBeat",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55YWxhdXlTWGJyaS1nd1dtY1drVEpvQ2NpcDkxN1dna1k1bGNMRHUzOW05R2FvY3RVNWtXbGZNQkxjTFdHWmxGaFRSUUNxMnFhYXR2NDZQX1FRbTZhQ2ZXYnBMbw?oc=5",
+   "published_ist": "2026-12-14 13:30",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages"
+   ]
+  },
+  {
+   "title": "Bajaj Hindusthan Sugar Stock Price Forecast. Should You Buy BAJAJHIND.NS?",
+   "outlet": "StockInvest.us",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFLURZQ2w0cWxDQVZzSm0wanFwclRFbTNoc1NHdWtWTDZ2OUNNYU11Y1gwVFR0a0xXX3NlUzZHNXNiUnpDUGRfQ2NwU0I1YUtKQjg0?oc=5",
+   "published_ist": "2026-12-14 13:30",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_insider_buying"
+   ]
+  },
+  {
    "title": "Stocks to Buy: Brokerages Bullish On Himadri, Adani Energy And 2 More Stocks; Know Share Target Price",
    "outlet": "ETV Bharat",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUUdCaXdqZUNXaWNWQlpyV29VZXk1ZGJ3TEZScVBBZ1NiMFQzMnNGQmxLMVhnelM3a2NYNF9vS2QxeEt5M0xibEc5QlM4OTNId3pxcmNKaWtWQklMU0N6VkhVbFMtbWJISm9jNnhZNE81U0FzNk43WFFBSEZZU2RMaWRQSzk0UHh0cEZETFcxb2s0YUwyc1ROd0FEeUZmOUJKbDlFckNrdnROM3dLcWFnZW1ZMi0wZFI2Qi0yNUhYSVZEZUhuRmNUaGZVb0Q5bGFBY3ZPNHJDMW8zMDA2MzRVNXdIS3VyUdIB6wFBVV95cUxPMTU5c1owakk1cTNLRFo3dl9Xb2ZUZ19ONzZwQWFFUkRBRnhGWFFRLVh4S3Z4TzBlZmhJMV9XZ1RBanZwZmZ6RHFxeDVmTm9kVHV2MTl0UlJ5dkxSSVJtTnRwVVUxOE1xZEVFaDBvRXJZaVRFWFUtUjB5ZzVrRDIxZW0tdTh4MzE3NHVfdVVyNjdmNlVVbnlvZ3B4RlYtZ1l0cDNURElKZFFJaHlZaTVrWHJQN2taSVo5MTY2ZnRXTTEwM0JPaEl3Y1UwNWRMZEFiWm1rYnFnMHZNcXBUMFVrZEd6UHR4Q1pUQVBR?oc=5",
@@ -4993,22 +5597,7 @@
    "feeds": [
     "gn_brokerages",
     "gn_upgrade",
-    "gn_raises_target",
     "gn_motilal"
-   ]
-  },
-  {
-   "title": "TCS Price Target: Average Forecast Sits Below Share Price",
-   "outlet": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNck9QcmpZT1ZOalRtcTJFcGZEVUFOYVVtMV9zNm5hRzJRXzhQRkp4ZktLQThJNndYdFh0QzZfUFhGOV92dGlNZG1yalNnVWtNMXpCQjNEWHg0WDlEN3V1Mk9ISnhxam91d3VGXy12bnJSWldaZEVfeWZNUGdMdFlybDFpOUt5MVBlUC1tR2JhdW9HM0twVTNLcTZNajdfOTRaaklQV19ETkJaTk1OOGpiT05JT0NwdWlsdE51QThXUnFCNUo3UXNyd0hWQkp6Vm5QSEtveC1WVlc1YVk?oc=5",
-   "published_ist": "2026-12-14 13:23",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_brokerages"
    ]
   },
   {
@@ -5129,21 +5718,6 @@
    ]
   },
   {
-   "title": "Jefferies downgrades Michelin stock rating, cuts price target to EUR34",
-   "outlet": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0t5eXN6LVJvbEhRc21RNVd0TGJBZ0c3d3g4a3doY3VpYXl0Sm90Ui1SZXljSEFuY3lsYjBFV0lpM2RnNlVRTG5qTWZodEk0Ui1IbTNFREFjQmtEc2h6Nk5vTnQ5NVplbGZOYWZHa0xxaElkanNMdDU3YmdYblRLdEtxNDRJWjVGcnBmaHpHZE1rVVdmOUxub2paNWJsZlFOYnNJMVFVVTNOdlFKdlR0VDg1cXl2WFlwZ2l3WFJMR1A5c1Vnd2pDOA?oc=5",
-   "published_ist": "2026-12-14 12:25",
-   "group": "calls",
-   "tags": [
-    "research",
-    "negative"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_jefferies"
-   ]
-  },
-  {
    "title": "Top 14 Pharma Stocks To Buy In India December 2026",
    "outlet": "Samco",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
@@ -5197,21 +5771,6 @@
    ]
   },
   {
-   "title": "Jefferies initiates Anthropic stock at Buy, sees 36% upside",
-   "outlet": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanE1MEVHT1Z6em0xYkVnUlR3NHVGdmszc3FtTGRSZ3E3RTlhc0tjdF9uZjlCWGxsWDN4bzhubjM1U3Q4TTJjRHFldXRtSHgyclpxZl82bXhiT1dnR0c0OFEteUFXeUthT2M4aXdmVGh0QjhSUDJlYk9nSmNxYkd3NGxxWm5YbnExSTE4bG1ETWQ1MXI2dlJibGN0eFowNjNDMGY4WHZ1VEVHY3FxMklKZWdqV2R5VEFK?oc=5",
-   "published_ist": "2026-12-14 11:27",
-   "group": "calls",
-   "tags": [
-    "research",
-    "upgrade"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_jefferies"
-   ]
-  },
-  {
    "title": "Buy Rentomojo; target of Rs 750: Motilal Oswal",
    "outlet": "Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFA0UFQ5TnE2cFd5U1F3T0lJcFNRQ1BXd0YxcVBQOHNNZUVTRjdYajEta3h3WDNQWkJGWlMyUkdCdVBfSlZPckdrbDhtMG5mM0Ixb2NfVk8wRklHOW1JUC01ZEJ2WlhsaFQtazMwaWJaUTI5WENfdU5YS1BMdnBqTnRNNlc3SHdXbjFhblRLSXRQaVM2N0dYUUJjN1hpUkVMWWtHU2NrZE5TNXdn0gGyAUFVX3lxTE9rdjVVX2lKREx5dlFsZ25HUENGdTBTY3JneUd4cDAzOTBMT3FuN19rOVl4QmJjSHZucWU5bm1HTWVONnZQRmF4RFY3amVmWC1QclJMMGNzeGpSN1d0RXdrQy1tSjFBQ0pGTEN0aVNlV1JQamk1TTZMQnZXcjZlUlpXNk5ac3RUczl3Q1MwOVRwa1dQaWswU0tFVFZQd2lBZF9KSnFBNUNSOXk0RzVWSHhPWVE?oc=5",
@@ -5221,20 +5780,6 @@
    "summary": "",
    "feeds": [
     "gn_motilal"
-   ]
-  },
-  {
-   "title": "PhonePe listing a de-rating trigger for Paytm? Macquarie tells us why",
-   "outlet": "CNBC-TV18",
-   "link": "https://www.cnbctv18.com/market/paytm-share-price-phone-pe-listing-a-potential-derating-event-macquarie-buy-sell-triggers-explained-20053902.htm",
-   "published_ist": "2026-12-14 11:15",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "Macquarie highlights that PhonePe’s top line grew 25% year-on-year (or 30% YoY excluding RBI PIDF incentives), supported by an approximate 2.5x year-on-year jump in loan distribution revenues across merchant and consumer loans.",
-   "feeds": [
-    "cnbctv18_market"
    ]
   },
   {
@@ -5333,7 +5878,6 @@
    "summary": "",
    "feeds": [
     "gn_stocks_to_buy",
-    "gn_short_term",
     "gn_buy_target_sl"
    ]
   },
@@ -5379,6 +5923,34 @@
    ]
   },
   {
+   "title": "FCL Stock Price and Chart — NSE:FCL",
+   "outlet": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PTDl1Q2xJVmN4cVlLNWR5ZE42V1dhNEtoQ0p6SWRseENlMUhtLXhvUFJlTG9qd1BHbzBUTTFnZHV1b2dqT2R6b2R6UnlGaXdpSS1jN296TQ?oc=5",
+   "published_ist": "2026-12-14 09:55",
+   "group": "calls",
+   "tags": [
+    "technical"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_buy_target_sl"
+   ]
+  },
+  {
+   "title": "Glenmark Pharma Shares: Motilal Oswal Remains Bullish On Re-Rating Potential; Check Target Price",
+   "outlet": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qSnA2YnFpTUFwYloxV1V4dFF2cVhNdWtBb2lmRGJkWEl4VXlNQU5Rdk43aGdSblJyTUxPMkpPb2NDTGdJd0JYemsya1haX0lKN2N3?oc=5",
+   "published_ist": "2026-12-14 09:44",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_motilal"
+   ]
+  },
+  {
    "title": "Apollo Tyre, CEAT, Pidilite Industries among top stocks to buy; check price targets & more",
    "outlet": "Business Today",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTE5fc0tsZ3RZRVFpdl8wbzVDY1NUUWhtS0w2Qm1sTlRSMHVSTkVoc0dTLXNNU1hGcWRTaVFaendSZ0FDMDAxUXhQdjFoYnY1TjdwRGxteEhUaFdha0lWMzBHQnZqWUtEVndyLXBjb2VnM3g0bTh6dkxuem02TTBYVV9telRfc3lOcmxETURweWEyS3BZdlNrbngwYk5QbXQ3SmpRbnNSODQ2enA4VWhBN1A0RENZeUVxSmRVenp5eXpjT2dtNkJCbTJ5eVVUNTMzRXZsZGxwSmpXQTFjOVZINENUYU1GY2lUTVJpbkFpa0EzNFJZ0gH6AUFVX3lxTFA0OHhxUml2YVpJZ25VcXVWOG44VU9uY2RMZlhnR00ySXdab3FjdDFTRW16T21VSmFwdFFuQkZpdmpCRXF0QnpsMElvM19TWF9YdTNaZHowb1o3MUZjR3U4OFNpamhhTC14RnV2dEZaTjh0ek5ObHVNOTdkNmphV2FjOE52N0h4R0dYc1NUVGJFZkU1WUJSUXN1alRRVjRnUEdxajFieUJITmw0ejhQcnVMZHREQlNqNjVMVWlCcDJFWWlEY3RzUTlCcFIzb3NFUkNneUlTMFVjaHlHQ0ZBRGpRTXcxMU1mRG5vOVI3MzF2SDJJQmJGR2JYX1E?oc=5",
@@ -5391,7 +5963,8 @@
    "feeds": [
     "gn_stocks_to_buy",
     "gn_stocks_week",
-    "gn_short_term"
+    "gn_short_term",
+    "gn_buy_target_sl"
    ]
   },
   {
@@ -5410,23 +5983,9 @@
    ]
   },
   {
-   "title": "Glenmark Pharma Shares: Motilal Oswal Remains Bullish On Re-Rating Potential; Check Target Price",
-   "outlet": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVGV0NmlsMnFRbDh3YnpsUzV1TFRUTzk4VTh5cklPZ2Y1WG9aLTJidzFFS29XNDJPRXdSZ3NiX3d4R3h4VEMtaTl5eS1LdWtwbVVqU3FKUS12YnZQWWlLZzI2bE01YUZqNFRZZEJiREhKcGFZMzgzX2ZvNmVOTVl2V1Fsd3pTbi1IQUZfLXJWRUlwTVF3WUlCN3NCQkxSc0NHaVBLa2VpQVZfLXBsOTR5QktxdHplUE5PNWRhTVpqVkg5OFRaQXp0UERLbE0xYnF0aWpydw?oc=5",
-   "published_ist": "2026-12-14 09:22",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
    "title": "Hindalco shares upgraded by Macquarie on favourable risk-reward; check it's top metal pick",
-   "outlet": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ0FzSUdzRVQ4OURZbTJ1WVJPc2RVaUR2bm5Id3NRTGxFOW4tUWNiUzZfTi14WHk5dklNMFRkQjNZZndSMGcxdDJPSkwzYmUzd3FNSmdKb3FscVBVQjRZZ0Q4ZV8zNDJLREZObmRvM0k4OGZUVzZHLUpwOXd3LW5tWnkwbWVzWDJKVmJveFdUTWVRU2w2NE5XMXREVWRqVzFCcTdQWlNVMG52clBaQlhQdkhxTVE4WGljc0lBM0o2VG1kN0xGanfSAcsBQVVfeXFMT0M0SjdSNDJBdm52dzRuMFNZdjZKVHc3VlppeVdzZk5USHN3c0tWUEk4bXFHYzhuM2psUDBLSnJFWVd3Z3ExcGVTd2hsVHRBYnQxQU5hTkVUMWsxVlN1TmdycDZnV0NWWlRBRk5BMm9KMkI1LUd5Z0h0RjZBT0ZoUjdQSUctQkZkdnlWNVBTaHIwTlpsTnQ2bHE3UFJrUzBkdjBJeFhPb0NnRk50X2JTWnFuYjBEZHM0b3JTTVlCdUd2Um84LUZXOWliUDA?oc=5",
+   "outlet": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZnU1OXdQaS1XSjZGV2xoRjhRSkVNdzdoMklxcHQ3SEhNY1dacjBSYjBsVHlXQXUzbnJGa0dDa0h6aWtVMFR5U1dacmRvX2puMFh1ZUpuQk9XVENvM1YxLVRreVQ0aTQ?oc=5",
    "published_ist": "2026-12-14 09:12",
    "group": "calls",
    "tags": [
@@ -5438,8 +5997,7 @@
    "feeds": [
     "gn_brokerages",
     "gn_upgrade",
-    "gn_raises_target",
-    "cnbctv18_market"
+    "gn_raises_target"
    ]
   },
   {
@@ -5454,8 +6012,7 @@
    "summary": "",
    "feeds": [
     "gn_stocks_to_buy",
-    "gn_stocks_week",
-    "gn_motilal"
+    "gn_stocks_week"
    ]
   },
   {
@@ -5503,29 +6060,15 @@
    ]
   },
   {
-   "title": "PI Industries share price target cut to among lowest on the street by Citi; Details here",
-   "outlet": "CNBC-TV18",
-   "link": "https://www.cnbctv18.com/market/pi-industries-share-price-target-cut-by-citi-jm-financial-sell-rating-downside-axeev-estimates-lowered-returns-20053785.htm",
-   "published_ist": "2026-12-14 08:41",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "Factoring in ongoing pricing pressures, lower volumes, and operating deleverage, Citi expects PI Industries' Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA) to fall sharply from ₹1,700 crore in FY26 to ₹890 crore by FY28.",
-   "feeds": [
-    "cnbctv18_market"
-   ]
-  },
-  {
-   "title": "This is the 'cheapest time' to buy Korean stocks, President Lee Jae Myung tells CNBC",
-   "outlet": "CNBC-TV18",
-   "link": "https://www.cnbctv18.com/market/cheapest-time-to-buy-korean-stocks-kospi-president-lee-jae-myung-tell-samsung-sk-hynix-ai-20053774.htm",
-   "published_ist": "2026-12-14 08:35",
+   "title": "Glenmark Pharma: Three Brokerages See Upside, But Is ISB-2001 The Rs 10 Billion Opportunity Investors Are Missing?",
+   "outlet": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10Z3pySXFMWEpubDB0TFpYZjdDWl9KeFlZSExBVjlGWUlweW5LczRjUy16OFF0cGctX3d6MVZfVTlsbUJtOGVqUGhpdUpmTDZBeU9Z?oc=5",
+   "published_ist": "2026-12-14 08:42",
    "group": "calls",
    "tags": [],
-   "summary": "The remarks follow a turbulent year for South Korean stocks, which have tracked the artificial intelligence sector’s sharp ups and downs. The Kospi surged more than 116% from the beginning of the year, reaching a record 9,114.5 on June 22, but has since dropped more than 40%.",
+   "summary": "",
    "feeds": [
-    "cnbctv18_market"
+    "gn_motilal"
    ]
   },
   {
@@ -5538,19 +6081,6 @@
    "summary": "",
    "feeds": [
     "gn_brokerage_radar"
-   ]
-  },
-  {
-   "title": "Glenmark Pharma: Three Brokerages See Upside, But Is ISB-2001 The Rs 10 Billion Opportunity Investors Are Missing?",
-   "outlet": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWjl2WVhoRkw0WVpXQ3B1UnloYkJXaWsxcG96TjNRN09NRUR1QVBzMEFrdVZ3X3NQMlVyQlV4bFpwSzZCU2UxY3VJQ1FIaXJFUWFxdXZQYlhfQk12bEFfbmJRWDFsUEM5SFJSYzEtX2ZRY2J0a3ZjX2FzQVFBMGpVTzVydjZELVhrdnZNQ2tEVi15M1JKMjkycTJCazVDUU5iZWk2RVpHN1d0VEpiMUhfLUxqelRDWldWeVVETmRISzBfbG4yay1BYlVXLVNsVjREX2lwYUNPd1N5UFlOMXVYdXlFUF81MVBrRXVNTkZVbjFlRmpmczF1eHV6S3QxdXBkdWfSAYoCQVVfeXFMTnM0bmQ0WFdEWGROZXFjNXB2NmIybkMtRUx6Z3BQSVA0cUhPSWtjTzh5cUNPTTlhWWJfd3VxM2lDMmhpR2Rwa0FFb09YWXEzaU9FTlRiOV9HMUd6bmprM2ZCTWVvZ29KaGZONW5XRFZFb1o4aTQtRGZleFpvdXNXSEZpS09FNXYwcVhqWTdnYWZLZWpteG1PZXNCUEtCMmFwS3dFdnoyQWtuSkhNd3NvaVRPT3M2UG9uNmZIR3VRX2RLY1ZmeE41cDRKYzhDTWxPLXFDOHI0a3dlLTlFWlhpdkdMenIyNUxzakFpUEctZU1sOG5sck02RlhsdEtYT240SFIyRmYxNm5QNXc?oc=5",
-   "published_ist": "2026-12-14 08:23",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_brokerages",
-    "gn_motilal"
    ]
   },
   {
@@ -5569,23 +6099,9 @@
    ]
   },
   {
-   "title": "Hotel Polo Towers fixes IPO price band at ₹255-268; check issue size, dates, lot size",
-   "outlet": "CNBC-TV18",
-   "link": "https://www.cnbctv18.com/market/hotel-polo-towers-fixes-ipo-price-band-check-issue-size-subscription-dates-lot-size-20053763.htm",
-   "published_ist": "2026-12-14 08:04",
-   "group": "calls",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "Hotel Polo Towers has fixed the price band for its ₹418-crore IPO at ₹255-268 per share. The issue comprises a fresh issue of ₹250 crore and an offer for sale of up to 62.68 lakh shares by the Tibrewalla family.",
-   "feeds": [
-    "cnbctv18_market"
-   ]
-  },
-  {
    "title": "YES Bank, IndiGo, Swiggy: Top stocks to trade — Check key levels, targets & stop loss",
    "outlet": "Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNm1HWEEwUjl3X0d4RkZjODYxWXpXWl9TX3hFMVhCdW81T3A2VHZlSWZrS1ZHbklldWNnVVpSMl83Y3VzSEN4Slk5dUlYajBpOFd3cWNObXJLZGZQbjM1bHlwQUFLbmpoMmRTazBYXzJBZHp6dFZyendDaExWUC1Kd05KT3JMNURDOXJoR3ZQWVV1Ym9aTy1DVkh5Vk10SkpOajhjQmw2QmZKOG1KbFkyMWNyZHMxTzdVY3VGNHdJSEJ3ek01RDhsSHhPOHJSTUxSYVpOWThjb0FNYUpzYWY1aUNpQlVFVS01UGfSAe8BQVVfeXFMT09PUzFQRDVQYVVFYmhwckdaa0xTVG8yOUZxdmthS3Q5ZWdVcmRGVEJ2YWdpSHlNUkd6TXB0REV2UERZbTVZQmQySGt2X2dhN1FjbWVEbzUwOFVNXzVDT3dGSW5DUmVTSHg1Z1VXdXUtb3RjWnJCOXpSUUllZExwTV9sYklyck9DY3U1bDQ1bU90c3liSFZSNFY0amg5WGtwakdXVGFWNE53RVhnaW9iVGsxaGxnZWJfcGdxZTM0elJvc3pVQmpkckFJcFdBRVRkQU5xcmNCUFczMy1rZ0tzVWV6WkpiVWhWZHQxci1HTkU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT09TMVBENVBhVUViaHByR1prTFNUbzI5RnF2a2FLdDllZ1VyZEZUQnZhZ2lIeU1SR3pNcHRERXZQRFltNVlCZDJIa3ZfZ2E3UWNtZURvNTA4VU1fNUNPd0ZJbkNSZVNIeDVnVVd1dS1vdGNackI5elJRSWVkTHBNX2xiSXJyT0NjdTVsNDVtT3RzeWJIVlI0VjRqaDlYa3BqR1dUYVY0TndFWGdpb2JUazFobGdlYl9wZ3FlMzR6Um9zelVCamRyQUlwV0FFVGRBTnFyY0JQVzMzLWtnS3NVZXpaSmJVaFZkdDFyLUdORdIB7wFBVV95cUxPT09TMVBENVBhVUViaHByR1prTFNUbzI5RnF2a2FLdDllZ1VyZEZUQnZhZ2lIeU1SR3pNcHRERXZQRFltNVlCZDJIa3ZfZ2E3UWNtZURvNTA4VU1fNUNPd0ZJbkNSZVNIeDVnVVd1dS1vdGNackI5elJRSWVkTHBNX2xiSXJyT0NjdTVsNDVtT3RzeWJIVlI0VjRqaDlYa3BqR1dUYVY0TndFWGdpb2JUazFobGdlYl9wZ3FlMzR6Um9zelVCamRyQUlwV0FFVGRBTnFyY0JQVzMzLWtnS3NVZXpaSmJVaFZkdDFyLUdORQ?oc=5",
    "published_ist": "2026-12-14 07:35",
    "group": "calls",
    "tags": [
@@ -5593,7 +6109,8 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_short_term"
+    "gn_short_term",
+    "gn_buy_target_sl"
    ]
   },
   {
@@ -5621,18 +6138,6 @@
    "summary": "",
    "feeds": [
     "gn_morgan_stanley"
-   ]
-  },
-  {
-   "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
-   "outlet": "CNBC-TV18",
-   "link": "https://www.cnbctv18.com/access/robinhood-has-plunged-40-in-three-months-why-piper-sandler-thinks-the-sell-off-is-overdone-20053745.htm",
-   "published_ist": "2026-12-14 07:08",
-   "group": "calls",
-   "tags": [],
-   "summary": "Shares of Robinhood have fallen 40% over the past three months as investors have shied away from technology and crypto-linked stocks. Financing concerns, as well as a scandal engulfing semiconductor giant Nvidia, have pressured tech. Cryptography fears and broader risk-off sentiment, meanwhile, have",
-   "feeds": [
-    "cnbctv18_market"
    ]
   },
   {
@@ -5694,22 +6199,10 @@
    ]
   },
   {
-   "title": "Settlement day outage: is your brokerage ready for the call?",
-   "outlet": "mpamag.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFZIMUJFbUlaajVTZFczU0t6ZWtQR0M1Y3VpWkNqWlpaOXdfZHdiaG1sVUFBX0UyOUlQbk80a2I3Y21BZzZRLVBrRUxEdS1jRlZ3b3RDRGtZWUhOWEwyb1B4N1ZVYTE3TjItdTdNdE9zRDI0Vk1qU2NRSFI4NG5uS2Q5eXd5emI0M0MyeFFnTm1USG1Sb2hxVUY0WmZCaDdDbGJXZmpWYw?oc=5",
-   "published_ist": "2026-12-14 03:17",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_brokerage_radar"
-   ]
-  },
-  {
    "title": "The 5 Best Stocks to Buy for 2027",
-   "outlet": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWJEVkctME9SSTB5UE1HSHVrWmtzeDdlWlFBNGVtY2o2VmZGZVctMmlLSjdmVjlOZ1JIeENvZGt3Y1FwMDhzaEhnb3o3SThtczcyS0RKY1ZqZDNidmhFVmVPS29OU0FuTk5SdW80Xy1GaHJjVkNFT1VBbnd0NVJqWHlsOHFIbFV5ZWVwRTZIeDZpRnZ1MmdXMl92OUZrS3pRU2ZuUk52ZTFUYlFCWTNTSE8ydWtILTF1WVE?oc=5",
-   "published_ist": "2026-12-13 23:58",
+   "outlet": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGVmRktyM1c3N2NvWUJXRHZlNHIxVFZhX2VBeDItN3MzUE5GUnRoMGJBQ1FvMElYR3dOcVRsNmZjbmpiTkJqOEdCRG5Kc2NpVU14TzFGdm02ZmwtTldXY1dXd0dfM3N5Z19qeHZjTDFNVno3NmJfRWZQWElMVXhfVURWeVNBWEhEMTlaSEI0Mlc?oc=5",
+   "published_ist": "2026-12-13 23:35",
    "group": "calls",
    "tags": [
     "picks"
@@ -5760,20 +6253,6 @@
    ]
   },
   {
-   "title": "Post-Quantum Encryption Is Now Urgent: 3 Quantum Computing Stocks to Buy for 2027",
-   "outlet": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNUZmNUg0UllfU2NPc2o1VjVOSHlmNUlXMVhNTEQtalZ0aTE5c3lJUFhKa29NRVlNWDBHU05lZWt0aTVzWTBuRUdSQW9wejRGSmdUWm4xQ3JSeV9oT2hGZjkzX1psWGs2eFVkNURrUHFmRnNHbkFfczM2cHBZdEsyZkl6enpQWmFJRGFtR1hjRnpLSkdtUWROOVVaYzNBR09LV1UweTBTSmdwbXIyUkNIOGFYNG5wcTJTQnlka0l1ZUk3X1NRajMweEJjY3ZlNkdmYWNCRHF6MWdsREhzcVFGYWFVR2hNdGFnVEkwdjlPSjBxOWVDZHhr?oc=5",
-   "published_ist": "2026-12-13 17:34",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_week"
-   ]
-  },
-  {
    "title": "Tata Group stock: No return in 3 years, still LIC raises stake by 2%; should you buy shares? What market experts say",
    "outlet": "Livemint",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWUk4VldfNjFpdW1Nbk1CQlJ5dUtIUHA0WFhkcjNVbTlyeFR2VUR6MXNZOXVFeHItdVZxN0JnbVpRc2Iyd1I0STdRMjg1OFlqQmRScXhXUkZMMVdZd3E0REhmLWJGeTNxYXBUc2w2WmhwVjZabjRjM0NYdTlBc1QwZUpmNXdleHYzR2pVdS14Q3NKcFVfcGtlNDcxNXBENWpoMS1JajlfbTNPalhZcHNiXy1QSFI3SllfaE9va29rdXVUclNIVVBBQTNZazZFbno2UjRCVlVmTVBYaHk4VHAxR3k5dDc1Z1BOd1d1eEhsbkh5a2dFNE1RQVFpWXpKSTllTWxJNWNDckNqTEVRQWRUUzJpMNIBkwJBVV95cUxPWUk4VldfNjFpdW1Nbk1CQlJ5dUtIUHA0WFhkcjNVbTlyeFR2VUR6MXNZOXVFeHItdVZxN0JnbVpRc2Iyd1I0STdRMjg1OFlqQmRScXhXUkZMMVdZd3E0REhmLWJGeTNxYXBUc2w2WmhwVjZabjRjM0NYdTlBc1QwZUpmNXdleHYzR2pVdS14Q3NKcFVfcGtlNDcxNXBENWpoMS1JajlfbTNPalhZcHNiXy1QSFI3SllfaE9va29rdXVUclNIVVBBQTNZazZFbno2UjRCVlVmTVBYaHk4VHAxR3k5dDc1Z1BOd1d1eEhsbkh5a2dFNE1RQVFpWXpKSTllTWxJNWNDckNqTEVRQWRUUzJpMA?oc=5",
@@ -5783,32 +6262,6 @@
    "summary": "",
    "feeds": [
     "gn_raises_target"
-   ]
-  },
-  {
-   "title": "3 Tech Giants to Buy in December and Hold for 20 Years",
-   "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlVZY0htR08zWXMxY2NITW1OZHJwM0dPUnBuLUNwUnFPMnJaeXc1endLZnZwYzdtLWxlZmdaX215NGVuRXMteFg3c3BVd2R4RjdydzdzUDVLTWZWUklUNThhbGlhTVdOdThDbEd2bTlRa2pvQVZKWGpkLXlCaUZqZlkxMHJicFZBUnQ0THExZ1dIOUxZZ2c?oc=5",
-   "published_ist": "2026-12-13 15:55",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_to_buy"
-   ]
-  },
-  {
-   "title": "PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price",
-   "outlet": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWXpLeFNtWWFaMVZSOTgyWVhGSXgzdmtYeG9oVHRXU1k5ekQxN2FNUnFXWE5qRnpLdXprRS1PbGxadlhGSDE2MFNSNFdrS0Q0MkdiOEZIb3BlalB4bFpZYjNNY2ozekc5MTF6WUpSRnJ3VmhOdGtEWHZGQUt1MEEteGZlT1RDelpLd0hVUy1YR3U0OUY3OThHMUFOcnlRYWVkYzJrNXhiZTU2Rmw4UkF0V3J6MjJoOElfbmd1azA0NmVWVEoxOVY3LXBBaTZsdXBacHA4UlNyQjlDOVV5SXBuaURKUTRDMW02NGVVSm9yWXdLV2hnOHhnMG1lSXpJREFBM19PQ2VreTBHVVBFWnRj0gGUAkFVX3lxTFBiUDVHQlA1UzVhRGdEaGVCSXFuRGV2ZzVjZGJMbUZKM2piWW1rN1RaaFZMT05acVBqSnBWQWt5bG1SMVZVY0Zwc0NHNWN4VV9pWTVxbGgxWDdEY2ZOVk1Mamlmb2E5VVdvNGNOWU5MQ0ViRWQwdFI1VFRPckQtYTZfS2EtdWJ2YlpxQ0JnOUJ3TmFaVV9idU9MZ1VKQ0doWEw2Nk1fOUFSaEhUY1NHNmJJV29OYkhCV2lzYm5BZlN1RmFfV0RXMWo5RDFVTGZ2eHhTWTRXSWZVV0tCZTFWSmxHZ3VKZ20zNGUyeXU4R0J0QXZCZHdYMC1sWHpVVkxHdTZIZjBqaTdDVWdoT1loYTlHejhybQ?oc=5",
-   "published_ist": "2026-12-13 15:54",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
    ]
   },
   {
@@ -5834,22 +6287,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
-   ]
-  },
-  {
-   "title": "Maruti Suzuki Share Price Target at Rs 16,200: Motilal Oswal Financial Services",
-   "outlet": "TopNews",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzFsSzBlM3dQampLbjF2RXRJb1daM3RNak9iR0pxZ2R3LUxJRTRWZmVJd0tKOVVJb01LSUgydEJTdTNIZlBHLUg0SXpzWmJySVJKdUlNTHpHUGY3bjFjWmNMNVFzRTNwcDZMREdSR01SNThMb3RKQlN2MDhnaGsxd2c5b3RSYWZQcnI3SFhBZFlQU2NIYmh2OUtzX1luVC1leml3?oc=5",
-   "published_ist": "2026-12-13 14:00",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
+    "gn_promoter_buy"
    ]
   },
   {
@@ -5867,20 +6305,6 @@
    ]
   },
   {
-   "title": "Max Healthcare Share Price Target at Rs 1,350: Motilal Oswal Financial Services",
-   "outlet": "TopNews",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVRVR2FDbFdKd3poYkczSmlqV0NKWnlvcGd0MUtEb1FJWGlEVTNRWUlUN3pWYVBKcUQ1Mmk4Z212N0UwTHJxeXNLcHMybHNNcHc1OW9sQXRKelZFSUx3SGhoNkFVemh1SUQ5VzdLN0VnM3Y3OVRBMUpfNnFDMHFqV0NuZDhVanUwY3l3M2pNdXMtU2tOY281REVobFJySElZclJF?oc=5",
-   "published_ist": "2026-12-13 13:06",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
    "title": "IndiGo Shares Under Watch as Promoter Rakesh Gangwal Plans ₹6,831 Crore Stake Sale",
    "outlet": "PUNE PULSE",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGkyVS1KaElVOGtYLXhibExoSF9PMGFTbHFhOWo5YmFXYlpaR2JqdHdYbktwRV9SQjVOak1paU80Mk0xdk5JOERYcXdnQjhRQ2RIVmJJcGV0LXFiWE1yZmtTNEtkUUk5V2VmSmtnZnNJLVUwQ1RGX05tRTRndjNaNEp6Z19vb0tfYVJDSFNWeXJ4LU1HRkxoelprWVFaUmswbURoMlhKQUJjN1RxVGNUVjFVWms?oc=5",
@@ -5892,6 +6316,20 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
+   ]
+  },
+  {
+   "title": "Filatex India promoter group buys 1.5 lakh shares",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3VQR3dWYmNHLUZFejZ5dFdSQzBJMEtyamFISm1CX3lRS19CNE9RUnJucjMwRnMwTGhwX0RMQk9NSy1XWUJNc0d6dFFjTHRjWHhRV1ZWcUhyWE80ZUJxZW8zS0FFT1BwQ1ljVUhwX2xvODF6QUdnODM2Zk85M2pMS3B3RlV0aUpOVVhSckJzMWZtdUgyczkwekZudHlBcFNEdjRTWW9JWGVmUQ?oc=5",
+   "published_ist": "2026-12-13 10:00",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy"
    ]
   },
   {
@@ -5986,6 +6424,19 @@
    ]
   },
   {
+   "title": "Rashesh Shah acquires 17.38 lakh Edelweiss shares; family stake hits 25.54%",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1NPamt3R2NjbW5jLWhVeDBOUndCU2VkTU16dU4yV2hIc2s5ZlVlSGd1U3hlbWRTZUU1MV9Gc0JLaktjeEdSX0dWbm1UVTJaYVc1ZjFhd2s1TWlQbVVnRVVfcGhmUU5qYWVmTndoMlV3ZnV0UlU1Nzl3WEViU01UQXdkcml1TkptMzFyUDVPWU5fVjRQTDU0TnlXMUpsQ0ZaRzdhMmpSQnhZQVJRcm5ET1FVMFN5NkQxd2NMUDFyb0U?oc=5",
+   "published_ist": "2026-12-12 02:24",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
    "title": "Gennex Labs promoter VAB Ventures sells entire 1.42% stake",
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUxXTGVSTnRlQThkak1iU09WUVBLc3RXU29RdlFPOGRTX2prdTBQbFNUUWR0R2MwSEVQa2o4eDBGRkQyQkRkYUUyamNCZFJIdmswOUktMy1wYmMzdllDWnYxUGpyWjR3X0NSTnR0QVlYTjB6X25DZ0NJOWJOY01lZ3NVS2ZNSHE3N0d5X3ExcUlTMXZ0OEtNTExGb1FCczBGd1RDdzFfdFowdlltb1F3Q0pyWEo?oc=5",
@@ -5994,18 +6445,6 @@
    "tags": [
     "insider_sell"
    ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Shalimar Paints promoter repays debt to release pledge on 32.6% stake",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVkxuQkhzaGEwbkhDeUpmTmZFdDNFSEdxUTRmaTNSLTVuUkxxT05kY1g0MWlHZXgyQXB5Y3BVMVFST0ZGQmowbEF6YkoxVDY0ekVEUHZ0TFpOMzJvXzN0a1ByZWNZcXZlR2JHa2pRUlRkUzJVTTc3OThDSk5uamRQLW1SNU8wTW54VFlGMzk4TVJVTEZ4Tl9VUU5MYzJZZjRKZWh6Sld5VlNnOHI5RXpycm44TXZPdEJkR3pR?oc=5",
-   "published_ist": "2026-12-11 18:58",
-   "group": "insider",
-   "tags": [],
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
@@ -6021,18 +6460,6 @@
    "summary": "",
    "feeds": [
     "gn_promoter_stake"
-   ]
-  },
-  {
-   "title": "Bajaj Hindusthan Sugar Stock Price Forecast. Should You Buy BAJAJHIND.NS?",
-   "outlet": "StockInvest.us",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFLURZQ2w0cWxDQVZzSm0wanFwclRFbTNoc1NHdWtWTDZ2OUNNYU11Y1gwVFR0a0xXX3NlUzZHNXNiUnpDUGRfQ2NwU0I1YUtKQjg0?oc=5",
-   "published_ist": "2026-12-11 18:20",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_insider_buying"
    ]
   },
   {
@@ -6101,7 +6528,6 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_promoter_buy",
     "gn_promoter_stake"
    ]
   },
@@ -6176,6 +6602,7 @@
    "tags": [],
    "summary": "",
    "feeds": [
+    "gn_promoter_buy",
     "gn_insider_buying"
    ]
   },
@@ -6184,19 +6611,6 @@
    "outlet": "Multibagg AI",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVY2TDM0RUwxeXlLdWJSOGFRU0Z3YTNkclotRjl2RlNrVzUwRDZXSmh3Q2d0TFluRWdjNWk5akk0YTcwV2QybEJRdEFZT2hsaXNPYUJqbHdFSnp6TUdCSlNDT0lxQTU1ZkJYSEczU3dYc1dka0hGbDUyd3lReE0yVlhqR0Y2NnZuMFhRSzBqc3ZPcFBVbGdfYXlIcEtFZlZnY0E5bFJkbWNpWGZL?oc=5",
    "published_ist": "2026-12-11 11:26",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
-   ]
-  },
-  {
-   "title": "Rashesh Shah acquires 17.38 lakh Edelweiss shares; family stake hits 25.54%",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR1NPamt3R2NjbW5jLWhVeDBOUndCU2VkTU16dU4yV2hIc2s5ZlVlSGd1U3hlbWRTZUU1MV9Gc0JLaktjeEdSX0dWbm1UVTJaYVc1ZjFhd2s1TWlQbVVnRVVfcGhmUU5qYWVmTndoMlV3ZnV0UlU1Nzl3WEViU01UQXdkcml1TkptMzFyUDVPWU5fVjRQTDU0TnlXMUpsQ0ZaRzdhMmpSQnhZQVJRcm5ET1FVMFN5NkQxd2NMUDFyb0U?oc=5",
-   "published_ist": "2026-12-11 09:52",
    "group": "insider",
    "tags": [],
    "summary": "",
@@ -6215,20 +6629,6 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Geekay Wires Promoter Acquires 54,451 Shares in Market Purchase",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRURpem9OMUZWcTYyRDZtXzlZcjkybERfVko4Ti1tbUt5all0X0NINDFQOHNnd0x4a21kX0sydVZ4ZkZjRTZiV0lSclJvRjN4bjlPQU1TZnE5bEd0dkVHZTNNSDJ4dHpjRVZlTF9adUxQVWhLa1RJMzNnam1OTEtFclJKNWFoR0o3MTZlY1RMZGt0RXFGSmkzbGdmU0hudk1KNWhSODBTNEJaQXZsbEE?oc=5",
-   "published_ist": "2026-12-11 04:17",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy"
    ]
   },
   {
@@ -6262,6 +6662,20 @@
    "published_ist": "2026-12-10 22:28",
    "group": "insider",
    "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
+   "title": "Frontline Corporation promoter group sells 11 equity shares in Dec 2026",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3M2TDZPeTZCNGRXRVZSdzVaX2lycHp5c0ZHQUsxUm8yOUQ2NU9LbEoyaUVadk1zLW5DMTVucThCT2Q5RzdqRTl1SVAxVHgwcFROX1ZDd3RxYWhoQksxX09SblNLRG1ITzJubURHSk9aOTJ4NmdTVldxbnBWNTZBUGtMcWRNNTZHVUFWWEEyd3hJSkZMV043SEVPZ0RmYUJ2VXVIa3JTNmdvWnhGNGlrWUVfN2Vjd1dfQ1pEdllKUWFHak0?oc=5",
+   "published_ist": "2026-12-10 17:16",
+   "group": "insider",
+   "tags": [
+    "insider_sell"
+   ],
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
@@ -6322,18 +6736,6 @@
    ]
   },
   {
-   "title": "Umiya Holding increases stake in MRO-TEK Networks to 39.43%",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVZ4NVI4VFVPRTh5aGpPUmlJenpnZTBGRl8yM3N4dk1yMUhPenpPQ0w1TWRuQXhwa2ExYThJN04zOUVJNDVkOWtFclFDSTJRUVpqZ0hBNDk0eW5ab1YyaDFBWjlRUzlTZVVydTJzQWlDVzBnY2wzR1pvRXlXbFM2Q0xvb192NGlzbkgzQ2stdVQ3cFZiVEpueFBUQWdBejFqaExYRWZrc3lMZ3czUkE?oc=5",
-   "published_ist": "2026-12-10 13:30",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake"
-   ]
-  },
-  {
    "title": "Larsen & Toubro Stock Price Forecast. Should You Buy LT.NS?",
    "outlet": "StockInvest.us",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE42YzV1SXpvTnBmaDhNWHVqbnVobnhObHl6dWFBWkIwNHYyWFJneHVITG5WSktCbk5idGg0UDNmNEs2Y2xyOTVtbkFn?oc=5",
@@ -6372,20 +6774,6 @@
    ]
   },
   {
-   "title": "Gokul Refoils promoter Bhikhiben Rajput acquires 1,767 shares on Dec 10",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRDVKc0I4RU1ZdTc0X1dhV2phbXEzUmZjdk1teEhkdkVrRXR4TnhLXzZpUXdOQ3lua2EyeFhfaGhwOU9tUDYwWVlhZmg5bFBkRGVDTnoxZzRPU0NoLVpxek92SVhfZ2xxa0REZE1lcjBQMzgxaXFRR3ljQ1FURWN5WDktYXNvUjRVSGlYa3F0TVFWVkJNMzQ2LTItMC1aY2RTN2ZUUUMwTVJOc0ZJVjFOTWdQTk5CdnAyNlhj?oc=5",
-   "published_ist": "2026-12-10 11:01",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy"
-   ]
-  },
-  {
    "title": "RECODE STUDIOS LIMITED Share Price - Live RECODE Stock Price & Chart",
    "outlet": "Upstox",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GY0d6YW1uaDg4TDJuTUhuWDZqZmE0NkZyeFNacXg5REdSZFVkejBqVGEyWEtVS2s1RmotUFpNYkVITjhqVDRob3hNTk51QkNFaFlRaWNJeFphZFFXLXBUbFA2am42UUNpLThzWDlR?oc=5",
@@ -6397,6 +6785,20 @@
    "summary": "",
    "feeds": [
     "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Anthem Biosciences promoters sell 2.66% stake worth `1,516-cr",
+   "outlet": "BizzBuzz",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEdDdEJtQzJVcWtDRVFnVGNpZmZBU3FtZGVqR0E2SmJYcjVZak5FV1QxYlI3WUlVN0RTa05hQ01nczJRSHBTbnVkbXNrV2w4MHkzSnhMVkdiamNCNWh1MW5yWGtpSTJrMW4yeUhyVFIxZWlOUWdVbEIyRmt3bG83RVdlOWxDY0lhYV9lRkk4SG02Ty1JSWdXNXJxTjUzOGo2X0tjdTMwV3FOb05OaXJFUFRn0gG3AUFVX3lxTE9xYUt0M19jTjZLa0YtNHpMTl96czVqeG93TzFscXZEZld2SjN5ckxud0RSa0FRRjJtVEJ2MzZ6VXNLZ2Z0VjRUbDE5V1JXVWdIU3g0b05LUm9ET1BJTjlGOVBQd3FGbEpjLUt6X2ZWeWxIUm9KbWhjbjJOaGl3dGhNZ1hGWU1vT29SSjh0Qlc1ZGE0RlpvMEZ5UHQ2dVhrN0JUMzdCY3dkaFZBcUJRcXZBUTczbGNFaw?oc=5",
+   "published_ist": "2026-12-10 03:34",
+   "group": "insider",
+   "tags": [
+    "insider_sell"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
    ]
   },
   {
@@ -6479,180 +6881,6 @@
    "tags": [
     "insider_sell"
    ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Steelco Gujarat Reports Revised 34.15% Promoter Share Pledge",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOEduY0VtTGxuT1hkXzd2RTY1eVJjN0ZudnVRVnB0eHFYVHU0bkpCNjhtOGxyTF9kRW55QWxNSktUNWhEQ3NTUXpsTUxjYlJjbG9NOUVoQ1dlMGRKVjNnNTlaeHk2UGNKTlJpRGdadWYzUFloeTNIWXI5b1d6SkRnZkR3NUNrckZDbUgtcU9tRXd1ZHNaaUpuTnBNdUIxUFd4bEdZUEtxbUNYX25OQ2c?oc=5",
-   "published_ist": "2026-12-09 17:28",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_pledge"
-   ]
-  },
-  {
-   "title": "Steelco Gujarat promoter group pledges entire 47 lakh holding",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTC0xUjRrOWhCMlRVMmZzVldyOVdwTUd2NWd3RjZLcWFkLV9Mb0hrNzFqdVJvejRsampkOE14bEdQTF9vTlBkekkwMGhmVjZoUEFJYjVwdmR5bjNNeUVCRDdUOGJlMF9RUGhaZmllR0R6V081OWFoY0tqT0hrT0FLTUY3dXhmbUI1Q2pDZUpGbTM4S0VXMGhaMlprWW11Rk93R3daZ1FHNkI5dF90emQ5LXB3aF8tdndiLVE4UzNwS25tSTA?oc=5",
-   "published_ist": "2026-12-09 17:28",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_pledge"
-   ]
-  },
-  {
-   "title": "TCI Express promoter group buys 12,554 shares in open market",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWw3M1JRUXVHUEpzX1JMNGlGTGxma2N1NG9GdGNMUHhFUjJOQkY4S2dRaEkxN3l0SVl5cDhLcXdGNnBtOURxM25SbHVEUG5jRm5Hc0xtYzU3eGNjbXpTWTdqdF9ONEZPZ2NpX3NBQkdCbHNDN0FRdzBZU3B3RHVkM1dEQVNPWFFaalFYMTlfMjYzcmVKeWpUYm1oeGU3cEV0NTNrUFduM2JUX2V0THh2RldFbWx4amZET0xXZnN3Sko?oc=5",
-   "published_ist": "2026-12-09 17:16",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy"
-   ]
-  },
-  {
-   "title": "GVP Infotech (NSE:GVPTECH) Promoter Sells 2,50,000 Shares for MPS",
-   "outlet": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSGtPbWl3WW13WDBOTjR0V0sycGdvX2thRTRnc2ZWYWZtazUzMy1fdU9xZVpXTDN4eXVNMG1DRE11TVJWcTh2SlY3N1dUUHM4OUd1UHVHczl3em9oeW5GcVk4Mk11eTZZbHd3LUNhZV81TEEtb0hUMWpIeTRQcHZDLWhUY0Jqa3JVWFNpTEdlZTNidmVuaUtUdFBESjlfVzJPNGlZdl82NE1sRFp1YmNzYWxNRTRhN0Y1QnBILVlnWUtGbUY0WThxRDFRQ1FMZVM5VGJ4QUdHTk1NZTNXOG43dmZ3U2xHdTJZbHJZMmI4RVpXb1ZjMmZlUw?oc=5",
-   "published_ist": "2026-12-09 16:58",
-   "group": "insider",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_insider_buying"
-   ]
-  },
-  {
-   "title": "Shilpa Medicare Limited (NSE:SHILPAMED) Promoter Group Discloses 1.48% Stake Sale",
-   "outlet": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc04zYW9kNGp2cm83b1FpQjMwX0pfeXB6V0laNXE4dzBUX0dSajVOQUowREZwa1hKcXZIWkJCMUl1X3JqRjF1U2dJekgxbVc1Z0s3ZjFOaTBWR29aSVNQQmRSNjJiSDdXVjlUQ0NGVHNUY0hUQXY2NEl5QVprV0syRG1vQXFLenlGMUhOR0ZJakxqak10YVgyMFIybTRUMkh3cjRFLVRPMnB1cmtvVjhuM1VkS05iN1AyVGJmYjM0SEVJRmw3STk5Z0RTS1V5ZXJsNktmZVhhemFscDZYaTdPNA?oc=5",
-   "published_ist": "2026-12-09 16:58",
-   "group": "insider",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Anthem Biosciences promoters sell stake worth Rs 1,516 crore; SBI MF raises holding",
-   "outlet": "Daily Excelsior",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWp1bHI3UmpVSjVTVnF1SmFobkdKellyYkIxLWZRX0hkYUZlbXdIenJuaGZJcTAzNzRkX2dLTlNRT0ZxYnNuc3FuRWhyanZwWXhxeEtabEV6OWN4NTlmTjBoQnQwbTRPbmZTXy1Yd1VualNPclVBMmYydnp1Zy1YNWh3NGlvSEQzdmFFeU85VXB5eDVfd0dubjE1NVl5ZzFqeTd2U0VXekNzbllpTFcybjlWa9IBtwFBVV95cUxNRW8xT2dHWFh2ZF9ySlh2U2sxWExQb0VPRmllN0k5bTd6ajdfWU4waWxRM3VwOVJTV0FpWmdKSllzdjJGSWFzM0xNV0dfenU2b2g1N2ZLdXh1XzhmU2VlY3ZKOXVCVzRvSVNodVNPTjlfZEFrdmhuc0NQMEdfdFlBSmdqWnlGblNsRnY1UHNjQk8wREFES05NRDlEcGQ2aWE1U1p4WHNrSXRRbmZKR3hPaF9faXNpS28?oc=5",
-   "published_ist": "2026-12-09 16:31",
-   "group": "insider",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake",
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Anthem Biosciences promoters sell ₹1,516 cr stake; SBI MF raises holding",
-   "outlet": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1ZoY2dSYVAwMXp3azhnLWpRUnUxSm9mY2MweFNxTVNwY3psMW55TlU4UnFsNXhmckk2OUY0d2tRb2U2LWcwMGItWWtLYzR2TjhXX1hRd1YxanN2VDA2UzRpbHZQNzFiY3dkQWVvTXVLcjJmYW9BQzJjOEpHMjl3TVQyRVViMGhZT1d4VV9iYWF4c3RwSFl3REdHLU1oeG9MZmhyNGFVWmxUbGxWLU9lckdXR3JFM1c1TVBLalU2WmdjMGUzU0hZTmpEbjhUeGtBNEp0WDhB0gHbAUFVX3lxTE03a3RCejhEVGZrUmVxakYwS0xZOWZ4TEdybzRMcHNWdENTQ0hPN1lpVWlEVFlXSWxzbml4OXRjN1lfUjhTTVRnNFhKZFZ4cUNjVDhpcmFyUGc1ZFlvV1VQTUxnbUFXX21GMHp1TTI2VWxGX1l4WTZsMC0yUjB4eV9ZSlhUZzZvOWZSME53LTZxZXliYUx6ZUtGOXVSemFjTEJrM0RmY09ra1VkVnBFNG56bGs2Y1YxdU9EdjZHWUhxM3RGbUo5NFFoNm04UGFnT20zano5X2ZiWTduWQ?oc=5",
-   "published_ist": "2026-12-09 15:13",
-   "group": "insider",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake",
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Sovereign Diamonds promoter Sumer Ajay Gehani acquires 31,421 shares",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZXM4dXhTZEVfWGR6aVV1a1lpeFg3TW9Oa2tPcXVHclg2S0ViZ19FcjVtelNObksxX3RPY1FVVW1ZWWNLU0NLd3lweEdESDJnelVnNVRUYWFETHRTOGdXX1RCTWJTX2E4X3NyejY5RkEzWEcwOElzR1k2UzVKcmpsNDZwTVU2bFFUcGdWOGpSaW1lSlhMcTlaOXFBdzJwVi1DdlNCSzYyM1pYc1RGR2YwSnpGX2JFUUF3dDJJODR6OFdxSmM?oc=5",
-   "published_ist": "2026-12-09 15:09",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
-   ]
-  },
-  {
-   "title": "AceVector Limited (ACEVECTOR.NS) recent insider transactions",
-   "outlet": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82SHBkSDlhc2E0aFEtSXZnWWFPb015aDNPYjJ4ZzRRZFg0VDhtQXJzZmhKZkJ2bFFZSFNfS3ptM0lsd1poQkM0c3h0WXdGcWhHVS1oUnJSOFE4c3UwcWVSWU8tTlJ6Yk5WMG94X3NyM3U4Sjh1UDlNVA?oc=5",
-   "published_ist": "2026-12-09 15:02",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_insider_buying"
-   ]
-  },
-  {
-   "title": "New Light Industries promoter stake rises 3.11% to 15.88% in Q3FY27",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXBaZDJHWFFueFgzX3hjQlFmcFFzWmxpWEFkNE0zX1BxeUVPOE5nQ01rLWJpQ1NCVWFYbEw5clNjeTRGRUhXckdJZXZfWkI1WVhFZlJuekRtU01WSWtERnAteWVZamZXeFRGTXE5U204RnhsX1ZUWHVQMVN6RDFaVV9WNXY0dzhkLVpYV1AwSGJCdGphbHNSbHAzT0IzQnlhd1hiYzlRNDZadWNaMWhETmdZajJXaEk?oc=5",
-   "published_ist": "2026-12-09 14:59",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake",
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Dhvija Finance Limited Promoter Buys 20,000 Shares for ₹2.31 Lakh",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTN5MmJyVGJqWmdNZmNJNmVOaUN3eHRVblEwVV8tYlpSZU1felNzN2I3OTdTa2ZXRnA2clRUMGl5ZEhMVkpPTEpicWNMejdsTGNGMUpoTElCd1laRzdyUklEMFRzNjNkbFAyaUZfZkJyWjBMbVhYUEVRcHZPRWJXMVdPVHlhRVpjSHBqRWQ1d0g3R0FjV0pVSG1aYnhjUWZRcnNfcUZUdmdPSy1FTndVbA?oc=5",
-   "published_ist": "2026-12-09 14:51",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy"
-   ]
-  },
-  {
-   "title": "Dhvija Finance promoter holding reaches 7.50% after buy",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzB1cHlWYm4xZVhnU0FHUlk1VmxSOG5mRFZmY25mM1hOcjd6NlA1eGxSNTJTZzYzWjRqbWZNWlkwSUx0SURLNHVRVGUwVHdta0hZREhCVWc4SUJINk9SUWY0Umlsa0hFTEhOeDBwRWk1dWZfYktyS2xuM3lUeTR0LUpJVzlXT2JjeUJZRW54eGhZT1JXRWFLalBhMHdwbDJ1NDFjd1FUdDZoTDhubWJ0ZFNnU2dfdzF5NjVydHZEQkxBVUkx?oc=5",
-   "published_ist": "2026-12-09 14:51",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy"
-   ]
-  },
-  {
-   "title": "Shilpa Medicare Limited promoter stake falls to 38.65% after sale",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX3FHa2NxZDE2TEczS1BsXzVwR0xUSy1Hb1UwbnE5OEZ5ZWNwUkxuV1p2Tk9RVXpUWlVjSHlQRU1HY09iTE1iUVV2ZUlqWEhvSU52elc4S0szMHFGTUFJRV9HSTNOLW5XR0lGMzVscEREbUg2akVZWnZvUHExQ2VQUWV6RzU5UTlGSGEzRGNHYmg1MW50MFpLaWFXZV9BZndJWEp1dnk1RTdqaG4zdjJJMnV4dzNNbG9jT2VUUUR6Vzk?oc=5",
-   "published_ist": "2026-12-09 13:03",
-   "group": "insider",
-   "tags": [],
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
