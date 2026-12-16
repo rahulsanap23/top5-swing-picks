@@ -1,8 +1,8 @@
 {
- "generated_ist": "2026-12-16 17:29",
+ "generated_ist": "2026-12-16 18:53",
  "about": "Headlines and NSE disclosures for the Top 5 Swing Picks task. Headlines are pointers: open the link for the actual levels. Deals are the latest NSE trading day.",
  "status": {
-  "run_ist": "2026-12-16 17:29",
+  "run_ist": "2026-12-16 18:53",
   "feeds": {
    "gn_stocks_to_buy": {
     "ok": true,
@@ -10,19 +10,19 @@
    },
    "gn_stocks_week": {
     "ok": true,
-    "items": 48
+    "items": 50
    },
    "gn_technical": {
     "ok": true,
-    "items": 26
+    "items": 32
    },
    "gn_short_term": {
     "ok": true,
-    "items": 42
+    "items": 43
    },
    "gn_buy_target_sl": {
     "ok": true,
-    "items": 33
+    "items": 32
    },
    "gn_brokerage_radar": {
     "ok": true,
@@ -34,7 +34,7 @@
    },
    "gn_upgrade": {
     "ok": true,
-    "items": 40
+    "items": 38
    },
    "gn_initiates": {
     "ok": true,
@@ -50,11 +50,11 @@
    },
    "gn_jefferies": {
     "ok": true,
-    "items": 43
+    "items": 44
    },
    "gn_morgan_stanley": {
     "ok": true,
-    "items": 55
+    "items": 54
    },
    "gn_promoter_buy": {
     "ok": true,
@@ -62,11 +62,11 @@
    },
    "gn_promoter_stake": {
     "ok": true,
-    "items": 66
+    "items": 67
    },
    "gn_insider_buying": {
     "ok": true,
-    "items": 72
+    "items": 71
    },
    "gn_promoter_sell": {
     "ok": true,
@@ -78,7 +78,7 @@
    },
    "gn_bulk_deal": {
     "ok": true,
-    "items": 16
+    "items": 17
    },
    "mc_buzzing": {
     "ok": true,
@@ -98,12 +98,12 @@
    "et_markets": {
     "ok": true,
     "items": 50,
-    "relevant": 7
+    "relevant": 5
    },
    "bs_markets": {
     "ok": true,
     "items": 35,
-    "relevant": 3
+    "relevant": 2
    },
    "mint_markets": {
     "ok": true,
@@ -117,20 +117,125 @@
    },
    "nse_bulk": {
     "ok": true,
-    "items": 178
+    "items": 193
    },
    "nse_block": {
     "ok": true,
-    "items": 1
+    "items": 12
    },
    "nse_sast": {
     "ok": true,
     "items": 3
    }
   },
-  "summary": "29/29 feeds ok; 486 headlines; 179 deals; 3 SAST filings"
+  "summary": "29/29 feeds ok; 482 headlines; 205 deals; 3 SAST filings"
  },
  "headlines": [
+  {
+   "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious, 25,500 make-or-break level; RSI below 60",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html",
+   "published_ist": "2026-12-16 18:50",
+   "group": "calls",
+   "tags": [
+    "technical"
+   ],
+   "summary": "Nifty prediction for tomorrow, December 17: Experts have turned cautious as Nifty closed just above 20-DEMA, placed at 25,605. Experts said that 25,500 would now act as a crucial support. On the other hand, 25,820-25,850 is likely to act as a resistance zone.&nbsp;",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
+   "outlet": "Economic Times",
+   "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
+   "published_ist": "2026-12-16 18:43",
+   "group": "calls",
+   "tags": [],
+   "summary": "Nexus Select Trust has agreed to buy Patna’s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on long-term lease. The deal involves acquiring shares in mall owner Utkarsh Sfatik, with payment planned",
+   "feeds": [
+    "et_markets"
+   ]
+  },
+  {
+   "title": "Nexus Select Trust gets ₹1,080 crore bank loan, the first Indian REIT to tap new RBI route",
+   "outlet": "CNBC-TV18",
+   "link": "https://www.cnbctv18.com/market/nexus-select-trust-gets-rs1080-crore-bank-loan-the-first-indian-reit-to-tap-new-rbi-route-20055789.htm",
+   "published_ist": "2026-12-16 18:39",
+   "group": "calls",
+   "tags": [
+    "technical"
+   ],
+   "summary": "The 15-year facility will help the retail property trust refinance existing debt, diversify its borrowing mix and reduce reliance on short-term funding.",
+   "feeds": [
+    "cnbctv18_market"
+   ]
+  },
+  {
+   "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
+   "outlet": "Mint",
+   "link": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
+   "published_ist": "2026-12-16 18:17",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "Elara Capital maintains a Buy rating on Zen Technologies, projecting 32% upside to ₹2,530. It cites expansion into drones, naval systems and battlefield management technology, alongside potential order wins and exports, as growth drivers.&nbsp;",
+   "feeds": [
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
+   "outlet": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZ3BSTnNaOTJtV3ZGY2pJYmJXZll3QWhRUHBxMHQ4LVQ4U19QU1NrWjNkaUN6cWdIUFZPcVl4aDBDV0dHMVNWeUdlYThUcXZrN2NwUlR1R0w2ejVxaVhnZkFLaVdBeWpwc1o2UGc5QjJSQk1ac19jd2ZMenhHdVRhZjQ2alNOczFQWE5Pc3JyZHZBOGZmWngtb1lKdHdoc1hIdlVVcDFPZzJkX1dCX05kY3o3b1d5YV9LMTBTSkpRQkFUTV96cDBOQ1VRZ2FNOXNfdzRGbjhYR1RlZjF1ZmxzNk5mUnFFUlBIZGV5YzhEeFF6SFFvX3ZwcG1rWnV1bUFjWmY0V1RLcVV0VmhWdGln0gGUAkFVX3lxTE1IZDlCUVpfQUh4blk3eDVOY1hoaHNFQ0tyOS0tUUpleE9jeU41emw4MmJSNHpBQWc2eURhaGNCdng0Skt0cDJkelBXcGxQNDM2Y0lkdi1fTEtzeW9zcWNlcTVGZW42MHVwM2JjSjBuLXA3MlFxYlByazFocFV2VG1wMXZtdVJqYzg2cEU4Z0VON1hrejhOU1RuSTJVcFFDVlJEY1ozNWV3cDMxNFB0WmRJUW04SFVrZFF2emFHbHh1YU5zYzR0M0ZVVVlIdjZYd3QtMER4MEdBZDRYcjFTM0w4MGhSMDFITzFYcDB3NnJMOHkzSWhIWURla1Z6RWVlSDYwR1MxeDJkRXU0N05oU3diRklMbg?oc=5",
+   "published_ist": "2026-12-16 17:54",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "technical",
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy",
+    "gn_stocks_week",
+    "gn_technical",
+    "gn_short_term",
+    "gn_buy_target_sl",
+    "gn_jefferies",
+    "mint_markets"
+   ]
+  },
+  {
+   "title": "Jeena Sikho Lifecare (NSE:JSLL): Promoter Bhavna Grover Increases Stake via Open Market Purchase",
+   "outlet": "Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaUJobjEyeFk2S0JMRENXWlpKTUM5djJIaVYwNFVXbzlCLVRyZUtJRks4cng2dV8xVkljQU1UWGpuTDhZUk9MTFlBUVFic1hQcXctbTRwYjRxT3A3aHZ4aHhtQlViTDBaVUxFNDFYN0t3X3NTTk8xWG12RmFUcWRSQUdQblRlNk5UMHN4aGctdXpyYlgwSFFYZXpLOWRxcFJQa1VDMUIwRzZFSUQtb241cEtlS2lWd0N4anhaRmsxMmhVN2JfVWJDOTJkR04td1dHVVNiMDRB?oc=5",
+   "published_ist": "2026-12-16 17:44",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Sensex Stocks To Buy For 2027: SBI, HCLTech And ICICI Bank Lead Broker Picks As Morgan Stanley Sees 95,000",
+   "outlet": "International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSQThQYnIzNWFyUFhXb1A0UDhNdUJHRmpZcnRvYlR5a0NSLXlzaUlMSUE3TmVRQzBSRUJpdTFLT3AwbE05U2d1dmxJS3NvalJTYVhBNFFyS21rRDFOQmhjQ0puWk51enloUGdYQXRjZ2pNZU4teERZ?oc=5",
+   "published_ist": "2026-12-16 17:36",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_morgan_stanley"
+   ]
+  },
   {
    "title": "Craftsman Automation discloses 4.27% promoter share transmission to Mrs. Chitra Murali",
    "outlet": "scanx.trade",
@@ -154,9 +259,24 @@
    ],
    "summary": "",
    "feeds": [
+    "gn_brokerages",
     "gn_upgrade",
     "gn_motilal",
     "mint_markets"
+   ]
+  },
+  {
+   "title": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives",
+   "outlet": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa1Ezb1BRbHBXWDliejY0VnVpbzJsc3FzZ0FVQUZnQ01zSWljRVdjbDRRRmhweUNHVTdYQ1Q1V3psTFVSV0t4Qmk3bTdhV21PeXRqWVVzbGhPLVZTWEV3RUk3amJucGVkYW1YZ003NkF5YjJyanFMak43WDNjV0lWNzdjOVlDYVRtOFhNdkhDWEJMczRrM1l3RTlhQzlfQTdRRWg1TmttNGUtVDB2b0ZuVlFDNmRneWRjWVRnVDFKRmpKbEFxVms5V05kenJmUkp1cUJWbHhoVE0zN002RGhZdFd3?oc=5",
+   "published_ist": "2026-12-16 17:12",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_week"
    ]
   },
   {
@@ -187,17 +307,17 @@
    ]
   },
   {
-   "title": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives",
-   "outlet": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWFwbFlDQ0RCNEpNazI1QXNYLUtnV0ZPeFU4SFdNakZOeFhpc3BVWE84TlRnRUV4VVpBQzdIZ3Q1NHA4cmZQNW9aVjd1a3pQSUNrWFBEOWlNTFkwZHVaOHdMeEItWmd0b3BMQW1FYWdMcTVGMG5FeXkyMVBYempSTFFOVVFPbFFJSU1iMEQ0RGY4SGtCSlI1M3ZsVGtrWl9YRmR5MkoxclBWRlYwbXBJeDFNeXVmZTNoT1Azem1fWGd0b1BpNzBlb2hyRjNjZUFqdVhKSnRQQ2pUb3dBOGxxQmFPbGN4LU84LWxN?oc=5",
-   "published_ist": "2026-12-16 16:50",
+   "title": "BANKNIFTY 29 Dec 26 Options Research Recommendation",
+   "outlet": "HDFC Sky",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGtWOGoyVmpsaVJBeTFFOHViRlZvS21QbUdQZzhlYlkzQUcyZV9tWVF4MFZWX0lxVHZ6ZXdWQUxhNWM4TjVoYWpvYmlUNGt6ZG1CMVhXWTFUN1h5TkItS2JpRW1zTUNPdDJ6S2pUenFkUjlLYzFLU3RVU0hBUVh2QTJ0Zjk5QjB5SFd5Q1pXLW9ScXdJZ3l6Sld5R2hKRXlrQlE?oc=5",
+   "published_ist": "2026-12-16 16:25",
    "group": "calls",
    "tags": [
     "picks"
    ],
    "summary": "",
    "feeds": [
-    "gn_stocks_week"
+    "gn_buy_target_sl"
    ]
   },
   {
@@ -607,7 +727,7 @@
   {
    "title": "IndusInd Bank shares rise over 2% as brokerages see up to 30% upside on profitability improvement",
    "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRkJnbEtXQ0g2S2NPbndiM2lTUURXN1pqQWxfUlVqbVlPVzAyNU1naGVicG9LcUplWF8zak9KLWxRTWsxa3dGZDd0dEtFRzBXR1prck84M0dtSDBTTElGZ3lKay0yR09BTjcybEZGczZVNjdNamF6LXA3SHdOWXdLdmtwcEZMeXk3UUlGSlhWYmpuTlpQZDQtNWU1MGZsMHdHcGtMMnNtUnVCOEswZWFuZVhQQy1Sek92blBvdDRsMGdna0NpYzc5ZldtTHBEWVdRbDBGTnJQREFYTFNGWFBlalpQb0dabzQzVmpsa3A0REt3cnM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRkJnbEtXQ0g2S2NPbndiM2lTUURXN1pqQWxfUlVqbVlPVzAyNU1naGVicG9LcUplWF8zak9KLWxRTWsxa3dGZDd0dEtFRzBXR1prck84M0dtSDBTTElGZ3lKay0yR09BTjcybEZGczZVNjdNamF6LXA3SHdOWXdLdmtwcEZMeXk3UUlGSlhWYmpuTlpQZDQtNWU1MGZsMHdHcGtMMnNtUnVCOEswZWFuZVhQQy1Sek92blBvdDRsMGdna0NpYzc5ZldtTHBEWVdRbDBGTnJQREFYTFNGWFBlalpQb0dabzQzVmpsa3A0REt3cnPSAfgBQVVfeXFMTmE0bE5feDZuRmFEOXl2cnVGV3lZVVlKODdsaEVZUkpoNXhJSktRbFRTY3ZIR082a3puRG1pZ0ZnX3hmTXVIa0tld1MzQlJIZWh5RUw0Rkh0WGZDWWI4ZzdQSEZnTloyb0pkWkRWdXJMYzRkeUpRZ0FNNDJxemEzN1gyOUNyNkUzWnJKUEdVU2dlLXlZQkhHUldCT1lpdGR3Ry1ZbGprb0ZmMks0X2U2cllBbjA3aWFRRV91bnZQODRQN2U1ak5CZkg5Q1FsZ3doZzAyaDI5ejRxQ3dvYnFTMU83UVhtQXQtWTQxZ3VqWng3YzhEQ2dWZzM?oc=5",
    "published_ist": "2026-12-16 14:00",
    "group": "calls",
    "tags": [],
@@ -858,6 +978,20 @@
    ]
   },
   {
+   "title": "Xpro India Bulk Deal: Ownership and Business Performance",
+   "outlet": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU3QwWlhPdnAyVzFuN090cEJLNW9lbFpiR3dabTZ5a1MwTzBVR0dwalp4ZmI2YmJQX0lDYktoeEhJTnVuMnA4V3lDREFVRTl2MFVyUEZTZmJvcF9SeFNkRzdwVW5nSnlkQUhyYU1tcmZ6Ynd6MnFKNTNzNzUxSlQ2NVYxcXZDa0hFR0g1REJDc2t3VGVVU2VLS0NYZkMzOUVRdHZ6ODZlWWF4TnRZUll0d2ZQQlpWdE9CV3c?oc=5",
+   "published_ist": "2026-12-16 13:04",
+   "group": "insider",
+   "tags": [
+    "deal"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_bulk_deal"
+   ]
+  },
+  {
    "title": "Madhusudan Jain raises stake in D&H India Ltd to 1.99% via open market buys",
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQnhzMF9mckwwdHNrM0xMMFlVYWxsQl9BajdHakFTS19BQW0tYUI3czJ2NXU0MU1LUm1TUGY0a0V3bXhHVlNEckdoMzZSUWM0VzZtSlZMc1pvNFdYbkxQTWZFNE9rc2FubXVKaHJWcksyOEd0NkRWTmxVenNqY25La0lHZkdlWk5wNlB3VTBCM054S1ZQTGdsSm5LVmt3Sk1iS21iRlhta3VaM0hjWk5LMzVrbV80SEVJNWNkVmkxZXJrLVk?oc=5",
@@ -868,6 +1002,21 @@
    "feeds": [
     "gn_promoter_buy",
     "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Raymond James initiates coverage on Tonix Pharmaceuticals with Strong Buy rating",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdXhxUWU5X2pXbnVBU2p6c0FZVThCSzBhUHhuNTZmaXJKakxnRzhSQTlCSkE2aFZOb2FJVzVwODJNMVpiNGR0YktBNFRMTnQtb3R2cGFpbjhTeWwtSUZUWWRTaHpoWmY1QXdoTVMzcnIxbHIzMTE4TzFYRWRnNjlxWi11MllVRnF6TlU2cUkzZkRRSThwQmRoQlk5WnpLSGFuSU5KNzlZVjdIUEU2dWEtaFd1aEFyX245UWE4OWRTdTllZ2I0aUcxV1hKX1FMVUN2RlpxMDdCVGhyMjV6?oc=5",
+   "published_ist": "2026-12-16 13:00",
+   "group": "calls",
+   "tags": [
+    "research",
+    "upgrade"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_initiates"
    ]
   },
   {
@@ -913,7 +1062,7 @@
   {
    "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
    "outlet": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQenNNNDRaSmJUb0VMczJucmlCaF90aU1MMExBQ2Q1SWpQMzhOSTRVaFZFclBVaUdSVTN3bEwtNnhLU1c4TkdGNWhMZERUVElJdXhFakJBVV9lYTgtRzFISTBIamgzdVRqaTRLNXpTaERqb0hMTk04MkhlaXJZYTZUcVhBbUxRX1puMDJLM1JrNnJ2b2dhcFVkZ0I3TzFYeF96a2hEOGJITzFtOGJXWTlVOFhHcDJFVFBvV0x1Vk1HY2JJUTRjTnpOQ1hJbGxOdnU3bzlSbVBSN2oxazhHQVVGX1FLTkZReExoVTN0Y2lHTXlkUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaHVmS2FTaUo5MWJSWUpFNjVwLXBnb0VuNlhjUTh6QWt3ZFJYbTU1ZldvZ2NFeVJSeDVGTlpzRzFpeGxvSjQ0Mmxjc3Exb0dqdUtCODhFR2hVcU5aSW94SEpmM1EtNGJGVGNBRWhfVWszelhMVy15Tm1DWmRwRzVVN3I5LTIxY3QxcldPY3pFRnliQlBPS0FUZzJ2TXNGQ2VEMkRhN2sweGJpSWxVakVBQmFzaDB5MGQzZVh0NWVkTWdVYzg2TmJ4SjVyTDlIZ1U2UnV4ZVdXQXZ6Ujk5azBoOTFQU3NYZ1Y3VnNYbVJzNHh2M2F4?oc=5",
    "published_ist": "2026-12-16 12:53",
    "group": "calls",
    "tags": [],
@@ -951,6 +1100,18 @@
    "summary": "",
    "feeds": [
     "gn_raises_target"
+   ]
+  },
+  {
+   "title": "Panabyte Technologies sees stake rise to 6.17% after Patel buys 1.7 lakh shares",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTmNLTTFCbFZtVkFGYk1oMzhwQVYtbWZRZWtqclNRX0VRdHp6ZURRblVIQjkxOTh3S0QwbERpY2VSaGJsU2h6SHd4SmlHOWhSWVpYNFEyWmNRV1R0WThHTTN0YmFQRWlfUHk2ODdiY0NnNGFMWmpVbGx4d3NGemsyVDFoay1rTEFNMmdNMkthVDk4NDRETDVsb3l2QzVKMWJSZ2E0cnpmajdKTk1rZGIzTXFOQlNUN2dUc2dyd09EejBJc05X?oc=5",
+   "published_ist": "2026-12-16 12:45",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy"
    ]
   },
   {
@@ -1028,18 +1189,6 @@
    ]
   },
   {
-   "title": "TGIF Agribusiness promoter group member gifts 19,000 shares to relative",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2RMZGxBTkVwQzBCOUpqdDNYZHIwOXU5TGduSFBrZ1I0RGVJU3Bja0ZDX3JsR1Y5RlNiYWtRM0I3eHdTUlI1RUZGSFJYRG5mVm1YbkJDeWNXUmVrcFl4cVczcGdiZkp2Z0xBaldDVExTX1Y4OUUyQ0dhUkVmRXZwd0xhQ1h2OXBtWk5xcnFIbWtiWDdJeGR0b2hDOVF5UGtFX1liV2xtenJwdHJwQlc4dHhZWVlPQmJOOWc3Q19CN3JKbjA?oc=5",
-   "published_ist": "2026-12-16 12:25",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake"
-   ]
-  },
-  {
    "title": "Ferrari stock price target reiterated at EUR430 by Jefferies on visibility",
    "outlet": "Investing.com India",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQTlVVDU4NmhhbW83T1BHcWVGRXp3LVV4T2U4Q0FTbFhUVmNnVGE2RUVNYXpQWDJPUFVaLVFTUkg5cWFrMUY3Vjlpdmplb01aQ3pkdFhyZ1BuUlJ3UGR0dE5oM01maHl6c1FEUFdfaF93QWhpTHcxNWtFdnJEX1p2RWREN3Z3UGpmeDhodzRoMk1iVGhXbG9zUndpcGp6Q1BPb0R1UzFTbGxJYmhiR3hwM1M0dnpCTUNOdnNWM1hKZTJSN2lEM0N5TlBHQTNENjJi?oc=5",
@@ -1105,18 +1254,6 @@
    "summary": "",
    "feeds": [
     "gn_jefferies"
-   ]
-  },
-  {
-   "title": "Jyothy Labs promoter group transfers 19,04,000 shares via gift",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0JIc0xBT3hLcXZaWXFoWkRVWm80bEh2U3dnM081eGtLc2NERXdoTEZtdmxxeURSN0s0NDdIbTZvS3hpb1NKUjgzX3d1Y0xxUVhzRjFBc3p4dlZHbU03TWlqcVpvV011RmlIS1BMWGVrOUNFelNmYUh3cjFMV1JsTVg4WEl6ZEttRzZvWWJHaXlrMlFSZ2NtUENpUUVfazZSQ1d4OFBJUC03QndabWZiTndPa25XX05QZmdB?oc=5",
-   "published_ist": "2026-12-16 12:03",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake"
    ]
   },
   {
@@ -1192,6 +1329,20 @@
    ]
   },
   {
+   "title": "L&T Finance Shares: AI-Led Growth Opportunities Keep Motilal Oswal Bullish; Check Target Price",
+   "outlet": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TS3NZMU1QdHdWVUYwYUJIR19aZ3RDenJLUTExQzJEVW5PSFY0RFhrMjd4NGVZVWtFaG1CZGtXLVFBRVl1VTVLX3dwNkQ2d0xadk5J?oc=5",
+   "published_ist": "2026-12-16 11:39",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_motilal"
+   ]
+  },
+  {
    "title": "Zee Business. . शॉर्ट टर्म, पोजीशनल और लॉन्ग टर्म के लिए Mirae Asset Sharekhan के Head - Alternate Research सोमिल मेहता, की 3 बेहतरीन मिडकैप Picks Short Term - Minda Corporation Ltd Positional Term - Paradeep Phosphates Ltd Long Term - Poly Medicure Ltd. #SPLMidcapStocks #MidcapStocks",
    "outlet": "Facebook",
    "link": "https://news.google.com/rss/articles/CBMiywRBVV95cUxORTRNeXhiOE4wcnFINzNuODVVd0lSeEJiV0hZaDVMM1dOMmpsa2tpeE90RlVwX3ZTak9fU0dsb3laQXFCMWd2ZDczS0ZfUTRPTlB0Wl9HVURRRnlKUWFHNEdnTDJMR3VOWjlYbE1ad01faDJZRjZyWVVjd290SGd6TlpmOGo3azhyRFFrSWZwckJDUEpoTzdLY0R4Ykg4MGp3NXNhOXRub0JscDkxZ1BDMjdacTE1V0JKbHE1QzNHQnpqUVVpUXhuWFBMQ3JiNjcxUDJOYU1mU1c4ZE9QWDZZb1RPNjlMNUM3ekYxMndlYjdUYVI2ZURxa2hlWE16Wlg1TzNVWE1veEZ1TkVjdG0xNkRvaDlvNlFQNU4xeW1LaTFkQlp1c3lfYTNVa1ktRHc4dlFTTjNkVmRFN0dJY2NXQ2N1X2hWMUJfT2pQZjZaVFZOS2k0MGliWUJfNERiOUNmZUxkbUMxX1NLcnk1VVZVckhiV0xITnNBUGdHWHBlcWt5TTVBcmRUTXZwcUpWOHdMZ3Z2UzVXdE04T3h1dW5LaDVLZEZ4LXp2NHZZR2Rhb0EtbjFocGRxd1hmeTBLazdjZlNEOWVaTE9ZTGhzNDdWMDZlbTJPeW5RYVQ5WjR5Y0U5OWpsX19yNW5oOGI3YU04RThuZXMwa1ZZb2RnXzVPckVldHR6Njk0MmpkZmVyYWVtZ3MxR0NDQUtNbVl4YUNaM0UwTU5fU3ZvVnlDUWNXUFJSamFuamlkekNYX3VpM0pSWkJiSFQ4aGhVWQ?oc=5",
@@ -1203,6 +1354,36 @@
    ],
    "summary": "",
    "feeds": [
+    "gn_technical",
+    "gn_short_term"
+   ]
+  },
+  {
+   "title": "Universal Autofoundry promoter group stake rises to 4.31% after open market buy",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1d4UXFOZHFUVld0eW93VWlfLWRsdFRYbnc0bHg4S3hFaGR4amhxeHg3RFNyS0EzTXBZR2QxMG81QTRfaGhwdGFHb0tBQVNKazFuRXlkTzB3SzNFQXM1ZndNTjVnSGs2SGRTTE5uRWR3VjgzamEzZm51MnBaSW83VE1JQUNUWV84cEk2bll5T0VnLVhqazNXbE5uakI1bU1DYzJ2SjJoRnpjbzNNZk0wYXllNkE1eXh6WnZBZTV6UVNOUjZr?oc=5",
+   "published_ist": "2026-12-16 11:35",
+   "group": "insider",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_buy",
+    "gn_promoter_stake"
+   ]
+  },
+  {
+   "title": "Zee Business. . शॉर्ट टर्म, पोजीशनल और लॉन्ग टर्म के लिए MOFSL के सिद्धार्थ खेमका, की 3 बेहतरीन मिडकैप Picks Short Term - Biocon Ltd Positional term - Gokaldas Exports Ltd Long term - Rentomojo Ltd #SPLMidcapStocks #MidcapStocks",
+   "outlet": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1wZBVV95cUxOVFhYdUlLalNnSzJ2SHRqVTNZOU15UjduZTJHVFF5aXhlZEZYOFh1TzRwQmNINllKT01adzRJOHFuNnhJcUNnVmJfMFFIMkF4S1JyTFhKNERDUFVISzVCUmdxXy10Y2w2X0RVWjg0amdwYWQ5NzhLdlFna1k5LWp2TmVKZ0xqOVRUTll6TER5VVpMVTZhcEVIS3hXYmRiV09lczdnZksyNFRvSEJ3UV9CdGVrd2JTbzg4VVdVNlQxRGR2MzJ1MFcybFNpSWpTLWJPak5QcHpIaDBBQ0lWODB6VUlRLU1GMWNUVmlKQjA5ZmdTLWl3SWRMYU9OU3FCWUtEODFMaDhPMFl3QnBCYks5R2VnVE15dmJQbU5CVUd0ZDBiOWJ3a1UzTnFoV3VHNE1SNDVrYTl1UEtDNTVUMGxlUUM0OGdCWi1uTFNMUDE3Tk1qdDJWUV9ONG9fYWRTeTlxRHZyRmdnUUlXTWRxLTdyekNNLS1vWTJENXVUVGZNeWktYVhrZ0NTWVhHckg0emxhV19NQzJZZHdvZ2liMklDTGdHNjlrVVBfTlY5TU1ROE5JTDhUYlJzdjR3ZHVSVjBfbk1qcVV4QU8zVllnSUYzSmw5SVZfcW1oSkdNSWtMamFKVklfMnlPVWFrblRJN3JsQXZQaXp2OWZqaGJLdXBNZlhBQU41bjBUaDViWlRNWmxaU3dwWUxwWHdMQmZGMmxIOTdjbGFiNjhHNENFR3FNUXpJRDVSNEJHdnUzb0ZpbC1RRlZZZjFpN3diZDhwUTlTblg2V2c0ZV93QXA5TXVzU2Q5WTNPdUtsajFyUEo1dEFraUk5SlNyWHp2dGtXc2taQlN5THVFOXJXTm5XOTZaNk42NXg1cEkwZGw3NWtBWUJXblUtTDhnMi0wTDZUMlJGRy1ISlBKQ1V3aDY3VVE2ZW41LUowQ3l3cWI5NmxPTmpLNmh3Mnd6TzVzTnJqU3E2VWhuSmdZY3pkOS1rcmRIeFpvX2pFWVZFRTFmX0dfLWRrRzM0SlN3ekFXTEpzTFBLSW80QmhSM3YxLWN4UC0yazEtSnEtMmpoR2pXT3lWcEw0TENZTVAzOUpZbWhmTHRKQ0RqeExlWlJoM19GM29xRTlNbEJlNU0?oc=5",
+   "published_ist": "2026-12-16 11:34",
+   "group": "calls",
+   "tags": [
+    "picks",
+    "technical"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_technical",
     "gn_short_term"
    ]
   },
@@ -1237,7 +1418,7 @@
   {
    "title": "SEB initiates coverage of Napatech with a buy rating and a target price of NOK 65",
    "outlet": "www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUtSV0RXYWw1b2kwTjVha3lXV05Pa212RFBhaTJTUy0wX21RTmNWUHRpZThRSXE0bTJoN0dTekhodHZBNmliYlF1MGh6OU9QVUJUZnBiQ01UclFlMElHQnNjaE5qWHV6TDBuVUNaenR0Mkd1RUdubXlZN0hIdkFabHAtczZVaGdsY1NoUS1reUljX0JRM2xsd0VGU2xTMVczODJaeGRiSUsycmc3M3pfYWYtQlpBb2xMRjMxUThacVkybWgzbGRUanFVd01faHZDMDdLZlRrcHlvNEZ0RU5mdFMwbkdrREVsbS1tY2pXRFRWbUJ1amtxTUpXdWIxcmk0Q3o1Zl9uUUxVQU5MN2l2eDFQNTRPaVI1YzlUa2diZHV3VC1Ld2c3ai03ZG0zTkJUcC1Cb09fM3JTaExIWlU0OQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX1VsTmdvWUhxRHFqT3plb1JqcmcxVXAzbnl6OXpaQkR0MHNKN0JOWTlyOWtOTHV5dWxKSWZBRmVQamVoWFp4M0EycjQwUzNjMjlRMnRxYzZnWHIzRUFfcVJtNG9UMmhkakstYnlTZzdTek5LazF6OGFPclhzdDhDa1MtWlZNUFBVdi04NG1VVzhOcGliV3BHZFNRay1KRVRtUUtSaDhQOE9CS3Y3bmRaam1xSnBGYXZpODhQNFduVW1lVjBuNEoyY3M2YmhucGc?oc=5",
    "published_ist": "2026-12-16 11:32",
    "group": "calls",
    "tags": [
@@ -1247,19 +1428,6 @@
    "summary": "",
    "feeds": [
     "gn_initiates"
-   ]
-  },
-  {
-   "title": "Universal Autofoundry promoter group stake rises to 4.31% after open market buy",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1d4UXFOZHFUVld0eW93VWlfLWRsdFRYbnc0bHg4S3hFaGR4amhxeHg3RFNyS0EzTXBZR2QxMG81QTRfaGhwdGFHb0tBQVNKazFuRXlkTzB3SzNFQXM1ZndNTjVnSGs2SGRTTE5uRWR3VjgzamEzZm51MnBaSW83VE1JQUNUWV84cEk2bll5T0VnLVhqazNXbE5uakI1bU1DYzJ2SjJoRnpjbzNNZk0wYXllNkE1eXh6WnZBZTV6UVNOUjZr?oc=5",
-   "published_ist": "2026-12-16 11:30",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
    ]
   },
   {
@@ -1303,20 +1471,6 @@
    ]
   },
   {
-   "title": "L&T Finance Shares: AI-Led Growth Opportunities Keep Motilal Oswal Bullish; Check Target Price",
-   "outlet": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVFdtR1hEYnFWZHdBMGpIRldhSTJMX0JlS0U1QTh0MDREemJoblNQX2pkcnRXelhKUUREM1BPVUpibjZRRmdxMVJpT1NIdGNiUTlMdXdzMXYwWVNDNmVTcWQtQWxXNUJQd0FzN3A2bzFENFl5ZFlJWHNNXzdJWElWRHZDSnZ6b2h0TjRzSGQtcGxYOXJtWkVfNkFyU0tlVlZNbU1acmkxeFNWTVoybGphby1ma2RnMEdxY3NudEhOcWMyT3NMS1B0TkRNUEU5N1Nz?oc=5",
-   "published_ist": "2026-12-16 11:07",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
    "title": "Jindal Capital promoters raise stake to 74.83% via rights issue allotment",
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0xKRVd0Ullad19zb2c5OVB0WkpoN25Gd1VCS1plZ2FNc1hRbUFLOHkyTjdjM0d5TUx5N3RKMWp1Tm92M1h6WVNweDNSdVUyNmo1RGRKeGk3cHpXM3ZLUmdvLU5tNHlvUDZkOGR3Z0EyQ3dDOWdRMkpvd0NKcTZQNjZIQUFFZl9nTkx1dm9BSVYzOGE2ZGU2Ri1kMnNXalNCQ1FDamlEUzhRMlRxUzdtZjdnWFJuaXdNd2djQ09OUWIwMHdJ?oc=5",
@@ -1342,18 +1496,6 @@
    "summary": "",
    "feeds": [
     "gn_motilal"
-   ]
-  },
-  {
-   "title": "This smallcap stock zooms 14% after signing ₹10,000-crore steel plant MoU with Maharashtra government; should you buy?",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/this-smallcap-stock-zooms-14-after-signing-10-000-crore-steel-plant-mou-with-maharashtra-government-should-you-buy-11797394959171.html",
-   "published_ist": "2026-12-16 10:39",
-   "group": "calls",
-   "tags": [],
-   "summary": "Jai Balaji Industries shares jumped 14% in early trade on Wednesday after the company signed an MoU with the Maharashtra government for a proposed ₹10,000-crore integrated steel plant in Chandrapur. The project is expected to create around 10,000 direct and indirect jobs",
-   "feeds": [
-    "mint_markets"
    ]
   },
   {
@@ -1384,18 +1526,6 @@
    "feeds": [
     "gn_brokerages",
     "gn_motilal"
-   ]
-  },
-  {
-   "title": "Vedanta Aluminium Metal shares up 8% in 3 days: Why is it most valuable demerged stock in Anil Agarwal's Vedanta Group?",
-   "outlet": "Mint",
-   "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-shares-up-8-in-3-days-why-is-it-most-valuable-demerged-stock-in-anil-agarwals-vedanta-group-11797394357531.html",
-   "published_ist": "2026-12-16 10:24",
-   "group": "calls",
-   "tags": [],
-   "summary": "Vedanta Aluminium Metal shares rose about 4% on Wednesday, extending a three-session rally to more than 8%. Investors responded to plans to lift billet capacity at BALCO to 1.25 million tonnes annually and a brokerage outlook for stronger aluminium prices.",
-   "feeds": [
-    "mint_markets"
    ]
   },
   {
@@ -1611,6 +1741,18 @@
    ]
   },
   {
+   "title": "IndusInd Bank targets 1.5%+ RoA by FY30, eyes capital raise in 6-12 months; Nomura retains 'Buy'",
+   "outlet": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVVlxRVFlNDA3Y3E5WERtMXJJYVpZek1BWTN2RTJrYkZmUGJsdFY1cmFZNVNaNHRkZERBYVpvMWhIWnpsNlR0U0hvWWZUbUVCRzV4NWQ4S0FYOGs1YlQ0YnVDQnlxQ2hSTTZoczhMbmVMN3RpSVN6bTEwaS1PQThlVy16eHBqWjRaMEV2ellDdlRTRXR5MVhiTlFyclZsLWNiNnZxQVZUS3pSaGNkTHlmQlNmaHVveHNidlVBc2EwdjZvX05tSFFMeVdvVnZBN0hRWXI5Z2oyVjJyZERRM0U1RkhlQUNSRXpfUEHSAe8BQVVfeXFMTkQ1S0ZyZVBUdk1VX3p1bHZfLWJqZ3J0ZzZFSHQyVExXWkJFb3JWVHNPaXlNYWpHQm1rU2xoaU93eFpfWUQ4RjkwandKN0VBOE5pUDFYenR1cmRVallacDA3TTVFbFBUNW5nektrUmxZeVF1eDRCb2hhSlJMaURpZEtqd2kyYUlFMFFNcUhrS08yZ1E2bXllQUtoMmFRRWp5Mlc0dU45MGkwMFpDd1I4T1B4T2hkTmVncjdramdXVmdpTGxjbUdiUHEwWWUtU2s1VDFaMktWVHBJaU1TemhlSVFuS3UwVzNvUUdxTDdnVFk?oc=5",
+   "published_ist": "2026-12-16 09:15",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
+   ]
+  },
+  {
    "title": "Nifty to hit 29,500 by next year? Jefferies says earnings resilience to support India’s outperformance in",
    "outlet": "The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMDBteXhjX1luNENGc0FjQTJIZHJzMUZNOXJ3ZC1fUXFQT050SGJndW1MZUV6eHhlOTZQaGNFc3JQYnFuQU1DWlZEcVlMXzdvLU95S2tXeV81VEI0X2tVaHlJQVJ1V1RHcFBKRUdiY3dNeC1rUGEyZ0dwLUlwZjF4ekx6eTc1MkVUY1Eta2tFWXB2RUlkX1liMlpyMXNHWVYyRXI2aXVYcmhBUnBaeXE5UEVONklaZG5PYUsyb2lBU1M5TUhLV2V5dU0xa05DS1ZlWDA2c0ZNNkhLcXF3eHpzazZtZXU1S2pCUm5naUJ4UVAzaEl6dlFiSmFJUnZVWXlNUDY0VWxUN3FQOGdubnBOTEdBZ09TTnpJdWRrTnNvS1pDczjSAagCQVVfeXFMUFlxYzQ5blNVSndydHlaNDBzV29fM1RBaGNPSzVCenBUUlJxbmNOR2JDcG90WmJXOHljVFFOLTJ1OXB4ZFdOX1JRQjYwX0M2V2tWNU4wdVFrd2VwTVhsT3pUZ3dlLXU2SDhFa1hvWUNjb0E3Y1hqak5KVWdER2dYcjdlTjdFMTEzMTBMNGU5SGk4ZXRmRDdCbXNMWENQWlRZa204SkxiY3hxSXpRdmhvNlp3MDd3b09iN01aYjkwMmswNjF0RVBxcnJNdVdrNlRFOTd1QlRnblpIaUhVLWktX1Ywd0N4S1lsRmltX3BkMXBCajZXQ01pcDhqeUJXX2QtaS0tTl9ZZmctd09pRzZfVFdxcThOS3M0UmJrZDhGSkVxSnVHLXozeWE?oc=5",
@@ -1621,20 +1763,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_upgrade",
     "gn_jefferies"
-   ]
-  },
-  {
-   "title": "IndusInd Bank targets 1.5%+ RoA by FY30, eyes capital raise in 6-12 months; Nomura retains 'Buy'",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVVlxRVFlNDA3Y3E5WERtMXJJYVpZek1BWTN2RTJrYkZmUGJsdFY1cmFZNVNaNHRkZERBYVpvMWhIWnpsNlR0U0hvWWZUbUVCRzV4NWQ4S0FYOGs1YlQ0YnVDQnlxQ2hSTTZoczhMbmVMN3RpSVN6bTEwaS1PQThlVy16eHBqWjRaMEV2ellDdlRTRXR5MVhiTlFyclZsLWNiNnZxQVZUS3pSaGNkTHlmQlNmaHVveHNidlVBc2EwdjZvX05tSFFMeVdvVnZBN0hRWXI5Z2oyVjJyZERRM0U1RkhlQUNSRXpfUEHSAe8BQVVfeXFMTkQ1S0ZyZVBUdk1VX3p1bHZfLWJqZ3J0ZzZFSHQyVExXWkJFb3JWVHNPaXlNYWpHQm1rU2xoaU93eFpfWUQ4RjkwandKN0VBOE5pUDFYenR1cmRVallacDA3TTVFbFBUNW5nektrUmxZeVF1eDRCb2hhSlJMaURpZEtqd2kyYUlFMFFNcUhrS08yZ1E2bXllQUtoMmFRRWp5Mlc0dU45MGkwMFpDd1I4T1B4T2hkTmVncjdramdXVmdpTGxjbUdiUHEwWWUtU2s1VDFaMktWVHBJaU1TemhlSVFuS3UwVzNvUUdxTDdnVFk?oc=5",
-   "published_ist": "2026-12-16 09:15",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
    ]
   },
   {
@@ -1734,20 +1863,6 @@
    "feeds": [
     "gn_stocks_to_buy",
     "bs_markets"
-   ]
-  },
-  {
-   "title": "Eternal stock up 1%; target price raised on easing quick commerce competition, profitability focus for Blinkit",
-   "outlet": "Moneycontrol.com",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQb3JrOHkta1hTUjdIV3VSdHphUEltc1gtZ3lzWWs4QUh6WWxQQU5vd1VPd2FVV0praWRpQlpEME1wTUhPTkJMLTZMaUJSMHE5TjROUFNfWE0xY01kZnBpbVltQ0Nrb2dGUjBxcU5wSEdVV0NUZ0VxUzh4aEt2UTc1bzgwNk4zMnVSNDctWjVhRUFILVNYNTNYVEg2REFfYlJkRGJldk0xdmk5SDQ5VG03Y2owd01JV3BYaEtmdkNrbjhIOGlFOXBvLUNmSXhEalFxRWJvTUgydUh2Ykg5YWgxdFNxOE5EUEtfeUZSMUtrSGtaSlpQNlcyVHlsNlB6MFFBQVd2eQ?oc=5",
-   "published_ist": "2026-12-16 08:39",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
    ]
   },
   {
@@ -2064,18 +2179,6 @@
    ]
   },
   {
-   "title": "Shinsegae stock stays a Buy as Daishin keeps KRW 520,000 target",
-   "outlet": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUIzb0xjaDhocFp5M2Q2UUFhSDlDQkh1V0hwN1I2NTNMaVV4UW8xTUtfZC1WWUdXLW1BQkFuX3ExUW5tWjNpNXAwWTA3RFVRaUN1eUYzazljaVZxNnhuZ1RQaXdxMlZHVEx0a21NZ3IwaFZwaDNnb0JrSW1rMVlzX0NGR3FGa3E5MDhfaFBtWmJHaVFfSXRXTk5ZTzRkSzhnQ0N4WkEteUI1V0k3TUFBYnRFOTdvSUtDVzZrdzhMaw?oc=5",
-   "published_ist": "2026-12-16 06:14",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_brokerages"
-   ]
-  },
-  {
    "title": "Five Stocks To Buy Today, Dec 16: PhysicsWallah, Dr. Agarwal's Health Care, Brainbees Solutions And More",
    "outlet": "NDTV Profit",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT19XNTRaMU9xYWRpbGZpM0lNUjc1QTRPbUhsSUhFcHFBbkVxU0ZHSG9UZDdJVVVVT2Z1Z3pTTjY2RlpEZ1RVTkk5bEhZRC1kT1IzVzFHdGxuZERyWUhQbzFfdDVNR0V3T2IyNUY2MVZTXzZpOGZTa0lOd1pKd0wxOE04VjFCWEdHbmM3ME9nSDRTNlRYbFlyNm5obFBpRkU5bWhfMDlpUmxlYVFHUmxBZ0hEQUs2ekNua1QydnVHR2hUTWRNSjd6NzIzUjVXbExYZjNIRFN6Z0hPd9IB4gFBVV95cUxPU2JsZ1ctYjdTc0w3aTBXeDVqNmxVTGY1aTF0Mm1xVGVneVhEZmhRZXUzZU9mNzJyZHpqR1o0SmdlYi11aVVwZlpscVVUVXVHQ2tfOEdsc3Z6Skw4YWRLaEp4XzNiYXF1dFdqel82MW80UU9feEVVcnFZeG5aS01yTXR5eEdsYTRNT0U1dUc1enR4aEs5anBBcGV3aWpuTjBxY2NKODN5UVJiS0U3RXdaNnJRVnZkTVkzRjNkUS1wcTY4T0Z5aVFIU2NUSFJCSmM3c01mZ2YyT1dBVnhobUtCOWFn?oc=5",
@@ -2130,15 +2233,18 @@
    ]
   },
   {
-   "title": "MPDL Limited (MPDL.NS) recent insider transactions",
-   "outlet": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13aGJ2MlVGMFVkTHZqMlpWUTdJUm4tU3RQSUYwWnhIelRjSnozOU5NQlZvYldfMVF1Zk9Ral9hTXBiYVZFd0FPXzFQMFQ2VE1yNDl1WGdCTnk4LTdKMWRjSW5tdlZ4aXRmS3lJekx1SlB3Zw?oc=5",
-   "published_ist": "2026-12-16 03:21",
+   "title": "Relic Technologies promoter group acquires 90,275 shares, stake rises to 46.77%",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDRmTEVsajRGbFhzbURfZzhPZi03U2NKemMwNHVfakZoVUEtYWc3UEpVRGhHTXRVNC1ha2xwT19WVGN2Vk5ZSVFzVGZXNHFMTC12MDVjR2NTcDJMZDhNYUpXX1ZobUU2UTNOZnAzNWZ3cmh1b0VfSmtnQUVFUF81U0lsY3BqZjZ5RF9mRkcxU0lWVGJDZUF0V3JfTVdDQmZPWmJpZ0ZoWC1KeFktcEowcEl0cmpfX1JOTXpwSm9B?oc=5",
+   "published_ist": "2026-12-16 03:18",
    "group": "insider",
-   "tags": [],
+   "tags": [
+    "insider_buy"
+   ],
    "summary": "",
    "feeds": [
-    "gn_insider_buying"
+    "gn_promoter_buy",
+    "gn_promoter_stake"
    ]
   },
   {
@@ -2442,6 +2548,21 @@
    ]
   },
   {
+   "title": "Sansera Engineering Block Deal: Promoters likely to sell 5.57% stake at ₹5,300 floor price - CNBC TV18",
+   "outlet": "LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENFdk83ekR4ejUtNkZvQ0twLTh1U2xHWTVZYU0tQU5EakVYdTlIUDh1SkZiT2lRelV0YWpvVGRhMUdNbEtud1ZQOGFOZ0Nhc2liNTl6d3A0M29TbnRvSVk2YWcxSDdhNnoxQXJWdTAteExWbmY2aVZiUTJNRldEVDFDZnlBVlRBTUdDZ0R0ZHB3eXhoYWREVE1mc1pnZkJBSXZ6N1NLS2l6dml4VGdhT2ZVWEpxQQ?oc=5",
+   "published_ist": "2026-12-15 19:37",
+   "group": "insider",
+   "tags": [
+    "insider_sell",
+    "deal"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
    "title": "Sansera Engineering Block Deal: Promoters likely to sell 5.57% stake at ₹5,300 floor price",
    "outlet": "CNBC TV18",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdkEwbzhPZWdUS2p2TXFQaEd2Ymxlcmh6bDB1YkR4ZFkwQVYwZFRfTXlHb1NDT3E0akd3cWFLUDZPb1ZVaHdEa1dpX1hxbURZU3IyT3JPWDdsNENDZno1amExd0U2dGx6cWdzNTNlQ3gtaFZEQlpaZnBrNmN5SkIxWV9icW5RcEVicldzUjc2d0UySkdrSWNTcEZGWEFRdWFUVFJneFRvX19qV0lyRGJTWUpLNkUxWGVLQmdBV2l2OXU0NDQzcjdOMi1CeTV4QW83b1g4Q0Z1WmJVRmJLUng5NHV4RVpfRzZX0gHuAUFVX3lxTE1Ga1hZdVZOV1hmZEZwZXZEaUVQTzBkb2RrLW1JbTBQMjhmYTFIc2tJZThrd3R6ZEtOejJLTndBUjl5ZjIwWTNtZlBjRy1sNlozVkhYc0ZPYzFFNVl1MGVGQlVFNmhGX1M1MnlKVW9MbzRILUtHajZ3VkphR1pLNklENTh5a3lHRDNNb2VhR09OV1FfU2NJcEhfWEw4c2I0bTJwOERoTkxaWlBzUUNGNkwtVHp0R3VNa0VuS2ZtZVhpWnZHdmxfdi14LUp1b1o1Q08yMTNTQ3VNNnA0eG0zLThLdWx1SkNHcnZPOUJJUmc?oc=5",
@@ -2481,18 +2602,6 @@
    "summary": "",
    "feeds": [
     "gn_promoter_buy"
-   ]
-  },
-  {
-   "title": "Gokaldas Exports VCMD buys 4.57 lakh shares, stake rises to 2.53%",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOXQyRV9aZ1ZRS2ZzelNFVVBTY0Q3cXAwS2lYYkRwQmp1cFRfbDhNYXVJeVFxc3o4czR1ODU1b0ZhR2tlVGJKM1MwREVKazVESlhYN29xcUpFN1pmR2xjNVl0eHc2aW1aUW1BaEpWYzlSQnhVbm50eWFjNGZsSEdhSGd3ZnJ4cDBZN1NXS3I4VlF5TXlQQzRGM29Gdy1NaUFUemtVSmhkRHRlQXhOemswUmQwRFBhVHV4?oc=5",
-   "published_ist": "2026-12-15 19:24",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_insider_buying"
    ]
   },
   {
@@ -2557,6 +2666,18 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
+   ]
+  },
+  {
+   "title": "Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It",
+   "outlet": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzJQWG9VUzZKMmN5SmpsZV9OOWpQZElIdGphQ1RmWHA2cmNCbkxNOWJCTXVJYWV2QThRcXliWWdZTXJabHVud2pkZkJSbENjUUFFR1oyT3hTTDkyY01JYnd1NzY5b18xRXRuWU1SVk9PTEZYTVdKLWdOLS1KSzJmSXhxeDlTLWlsV1hnWkd3aHNoZDduX2JFRDRaZU1XdUtRR080?oc=5",
+   "published_ist": "2026-12-15 18:37",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_week"
    ]
   },
   {
@@ -2985,7 +3106,6 @@
    "tags": [],
    "summary": "",
    "feeds": [
-    "gn_brokerages",
     "gn_jefferies",
     "gn_morgan_stanley"
    ]
@@ -3002,18 +3122,6 @@
    "summary": "",
    "feeds": [
     "gn_raises_target"
-   ]
-  },
-  {
-   "title": "Can capacity expansion cement UltraTech's leadership? Brokerages decode",
-   "outlet": "Business Standard",
-   "link": "https://www.business-standard.com/markets/news/can-capacity-expansion-cement-ultratech-s-leadership-brokerages-decode-126121500649_1.html",
-   "published_ist": "2026-12-15 14:37",
-   "group": "calls",
-   "tags": [],
-   "summary": "Expansion will strengthen UltraTech's presence in existing markets and help sustain its industry leadership, an analyst said.",
-   "feeds": [
-    "bs_markets"
    ]
   },
   {
@@ -3156,6 +3264,7 @@
    ],
    "summary": "",
    "feeds": [
+    "gn_technical",
     "gn_short_term",
     "gn_buy_target_sl"
    ]
@@ -3228,7 +3337,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_brokerages"
+    "gn_buy_target_sl"
    ]
   },
   {
@@ -3653,20 +3762,6 @@
    ]
   },
   {
-   "title": "BANKNIFTY 29 Dec 26 Options Research Recommendation",
-   "outlet": "HDFC Sky",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUnhEbzdvQXY0cDg4a0xJcnVqTS1KeF9zVTBKa2RIXy1HNnV6SmR5WkJvaDZIUlNmMTQ1eVhqV2tZT0NCcVNKdVBmWnRENFkybHM1MktQS3pvajh0SVhTemJRdDRkZXc3QXE3cGlmcGVEbUxuTGJ6MEhWbWxZeGUxakxuYlZ1YmNmN3otamhzQXBINjhPdzVYYkZZTzZ4TUJ4c3c?oc=5",
-   "published_ist": "2026-12-15 11:20",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_buy_target_sl"
-   ]
-  },
-  {
    "title": "Gulf Oil Lubricants Gets Anand Rathi's 'Buy' Initiation, Sees Up To 32% Upside; Check Target Price",
    "outlet": "NDTV Profit",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUktpbFY5bnExQ3RxZXBXMzRMR2tsM2VKZ2lWQlFhVWRnRHZnOGVwUXIyZ1pXa3dIcDY3WEJTMnI2dG41TzV6bVRhSWdKVmltVnZkTDg3SXIyanRROVVwZWowQVpSbFZBTFp4czVEZjNKdjh1ZUdNYVF3a2NmZlUtVm9Bcmt3U182NkMyaE13ajk0bUR6dDd0aHhtaHREVXo4T0ZIZHlKQlk3WHRBX0s5MTVMWlg2eTZ5b3d0RnFvREJpZkwzQ1RRc1FPU0hfMExEaEoxR0pnTFEwdw?oc=5",
@@ -3938,22 +4033,9 @@
    "summary": "",
    "feeds": [
     "gn_stocks_to_buy",
+    "gn_stocks_week",
     "gn_technical",
     "gn_short_term"
-   ]
-  },
-  {
-   "title": "Central Bank of India among 3 stocks close crossing below VWAP",
-   "outlet": "Economic Times",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
-   "published_ist": "2026-12-15 09:18",
-   "group": "calls",
-   "tags": [
-    "technical"
-   ],
-   "summary": "Three Nifty500 stocks closed more than 2% below their respective volume-weighted average prices (VWAP) on December 14, signalling potential weakness, according to StockEdge technical scan data.",
-   "feeds": [
-    "et_markets"
    ]
   },
   {
@@ -4011,20 +4093,6 @@
    ]
   },
   {
-   "title": "Tata Communications among 4 stocks showing RSI trending up",
-   "outlet": "Economic Times",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-communications-among-4-stocks-showing-rsi-trending-up/slideshow/136745686.cms",
-   "published_ist": "2026-12-15 09:09",
-   "group": "calls",
-   "tags": [
-    "technical"
-   ],
-   "summary": "Four Nifty500 stocks featured in StockEdge's RSI Trending Up scan on December 15, indicating improving price momentum as their RSI values crossed above 50 from below.",
-   "feeds": [
-    "et_markets"
-   ]
-  },
-  {
    "title": "Waaree Energies promoter trust acquires 44.14% stake via gift",
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2Z4T1RxYU9lUjlrWVA0RjdGUGR6S19NdU9LaFJ5Yy1NakM0c0I3amhkVnRScVhNYjhRS1VxZU1fYnZSZ0tNV1pLdDhwTTdZTnBwdVliNUNzR242R3lDTW10STUtaXBNWUhoTHpyNjVOYVhNNC1CZkxfZTJfOGV6RTZBcnNDMGpDMlRoR2FlLW51ODFoR3drVjdTZHJGWGpBbTE2ZlF6UnBDSktkQmJOdnRDLURCR2szN1RiSThYNk9TSXRKbG5jZk9R?oc=5",
@@ -4069,20 +4137,6 @@
    ]
   },
   {
-   "title": "Varun Beverages shares: CLSA has a High Conviction Outperform with ₹589 target, 39.7% above the close",
-   "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUMtLThxQzUxZW56RUwtMExsZWFub3YxUS1TWE1JQWsxdWNzZGs2V3o2dU1HT2Fra20zeUkwUkJwamZReWxiVWstbzRfV091TVlsbmlOdU1iZ3BsQmJUM3lBdVlzOTg3alo1Rl9UWnVnRF9jelN5dHd5V1paNlJXc2RXdGtKTjFIOUt1eFBQZFg0ZWhobEJQOFJ5blBtQWlxeFpGZnZSSnJFdWlMS0dkXy1oZWgxLVhPVko4d1Y0WURQRVlvcVRwT01LTWFZbi1uWTFkNg?oc=5",
-   "published_ist": "2026-12-15 08:49",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_morgan_stanley"
-   ]
-  },
-  {
    "title": "UltraTech Cement shares: Morgan Stanley stays Overweight with ₹13,800 target, sees 23% IRR on Phase V",
    "outlet": "Business Upturn",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTnJNSThubl9ES2RSYzV1NjlsWDRxV2p5UVdPTFJMVTV5cXl3UDJjVGZZVmZsbV9oN2pPR1VVVEZRTGJCTk9sRFRiYmNJcThnYTdNMHFDUHI1QTR6Q25CUTNTa1gzVldyZG1taE9UNUlzUXRYN1RkRkxRREN4N0VXRTdoT0U5dklxQXJDaGZ0blZKVXJ6RUJkbWN2TXdTTlhBYmczOHNaUk1pWEJ4elFuT2d3cUV2MWpqZnMyeW5wWHJ1QzNZd2psZERMamVHMEFqVGpB?oc=5",
@@ -4093,21 +4147,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_morgan_stanley"
-   ]
-  },
-  {
-   "title": "PI Industries shares: Morgan Stanley stays Underweight and cuts its target to ₹1,085, 19.1% below the close",
-   "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPanVsYlhWS3RkLU9WMnB6a3drMDdCanR3S203TXJYZDFJU01sOU54d2hNekxkb3djdDBBaE9NMFo1MVg4N1prczBSMFZ4MWROd2Nsc3RGeFZNbFBRR2pOeUhDd0ZrampRQi15SS1jV0luMXVSd0VTX3JURXpoX0RVRkpOeFRMMml3d1FVNHY4cFpVTGxrdklzeU9OQkZjaVJHMHdxLXQxLXVkRlpienlxNm1DSUhzTVFZTm1kR0QzTnYwNTI2NjZrSTUyNTlaZw?oc=5",
-   "published_ist": "2026-12-15 08:44",
-   "group": "calls",
-   "tags": [
-    "research",
-    "negative"
-   ],
-   "summary": "",
-   "feeds": [
+    "gn_jefferies",
     "gn_morgan_stanley"
    ]
   },
@@ -4121,18 +4161,6 @@
     "research",
     "negative"
    ],
-   "summary": "",
-   "feeds": [
-    "gn_morgan_stanley"
-   ]
-  },
-  {
-   "title": "Sun Pharma shares: HDFC Securities keeps Buy with ₹2,160 target on the Organon acquisition",
-   "outlet": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTzZOT2hvdF9qa25LZnZtQlpyN2FVSVcwOWlQNTMtTHlndHI1b2NZTGVLOFFYbDJncWxQNVRXTjJfVWtQemhTNTJJMGZBNzBHM3VuOTdTem9ZcVd3UHFhWGVjN010NDBXc0R6Q2UtemlkN1Z2VUxLd3BHd2x4dmh1cFBtcUZDVGRBeFZ3N2xRV0RMcUhRTlZLNGtkYkxrZXljbUxoaTZLTUIyb0dZSE9NWWw5THdzV1ZqaWU1elZjSk1OV1NkcTlXSlJReE0?oc=5",
-   "published_ist": "2026-12-15 08:44",
-   "group": "calls",
-   "tags": [],
    "summary": "",
    "feeds": [
     "gn_morgan_stanley"
@@ -4160,20 +4188,6 @@
    "summary": "ixigo's proposed acquisition of Yatra involves an initial 55.59% stake purchase, followed by a mandatory open offer for up to 26% of the company's expanded voting share capital. Here's a look at the deal structure, financial commitment, expected synergies and what happens to Yatra's listing.",
    "feeds": [
     "cnbctv18_market"
-   ]
-  },
-  {
-   "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
-   "outlet": "Economic Times",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136745171.cms",
-   "published_ist": "2026-12-15 08:27",
-   "group": "calls",
-   "tags": [
-    "technical"
-   ],
-   "summary": "Seven Nifty500 stocks closed below their 200-day moving averages on December 14, signalling a potential weakening in their long-term price trends, according to StockEdge technical scan data.",
-   "feeds": [
-    "et_markets"
    ]
   },
   {
@@ -4341,7 +4355,8 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_brokerage_radar"
+    "gn_brokerage_radar",
+    "gn_jefferies"
    ]
   },
   {
@@ -4506,6 +4521,21 @@
    "summary": "",
    "feeds": [
     "gn_promoter_sell"
+   ]
+  },
+  {
+   "title": "JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027",
+   "outlet": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaG5pRGhTVjZuNlE1Yld5RWt0NnFvMDEzUHdTV2NkMlJxMlZmLTQyQ1ZvdmFNeU9WeGljMW9Wd2MtR3p6QU1XYUpaQWxDT3dYeXQ0dGJVMWlvVVlSSTlsMWFpQWFCbzZGZFZmOFk1cVhfRkw1Yk1CZmtCZXJEb2QyWXBvSTVmbHA4bVAzdmk0VFMyTk5RMXhOZHZDeUtkQQ?oc=5",
+   "published_ist": "2026-12-15 03:00",
+   "group": "calls",
+   "tags": [
+    "picks"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_stocks_to_buy",
+    "gn_stocks_week"
    ]
   },
   {
@@ -4838,7 +4868,6 @@
    "summary": "",
    "feeds": [
     "gn_technical",
-    "gn_short_term",
     "gn_buy_target_sl"
    ]
   },
@@ -4977,21 +5006,6 @@
    "summary": "",
    "feeds": [
     "gn_initiates"
-   ]
-  },
-  {
-   "title": "Relic Technologies promoter group acquires 90,275 shares, stake rises to 46.77%",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDRmTEVsajRGbFhzbURfZzhPZi03U2NKemMwNHVfakZoVUEtYWc3UEpVRGhHTXRVNC1ha2xwT19WVGN2Vk5ZSVFzVGZXNHFMTC12MDVjR2NTcDJMZDhNYUpXX1ZobUU2UTNOZnAzNWZ3cmh1b0VfSmtnQUVFUF81U0lsY3BqZjZ5RF9mRkcxU0lWVGJDZUF0V3JfTVdDQmZPWmJpZ0ZoWC1KeFktcEowcEl0cmpfX1JOTXpwSm9B?oc=5",
-   "published_ist": "2026-12-14 18:54",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
    ]
   },
   {
@@ -5281,6 +5295,20 @@
    ]
   },
   {
+   "title": "Cian Healthcare Sets ₹51 Floor Price for 5% Promoter OFS",
+   "outlet": "Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUJUdHp1R2ZfT25ZOUxLRGxVWVB2MzRHQ1hfeW13NjFrZ2J5NEhkT2x0b2ZzR044dTBzTVJWX0thVGt1ME82U2VuSE5sbUhLRnUwdWFoVEU0SnkyczNDQVlFNTZXV1NzOVp5ZFRYb0hBTDJuR0FvZ1lVeDUwaWlzYzNVaEkyRkRMT2Z3a2FBWEE?oc=5",
+   "published_ist": "2026-12-14 16:03",
+   "group": "insider",
+   "tags": [
+    "insider_sell"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
    "title": "Best Income Stocks to Buy for December 14th",
    "outlet": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODQ3aWNuRVF4bTZWckVNRGNXdm5qczVvWjJQMzBSZDJ3Q0YyMWNZZnp6azJJVnEyQlotQjRSTklwbjhOOExIUDBNWGtHc3hnQnlvTmtPUEk5SGJaSFBmeVRtcE1WOUlFd3dwSC1WakcxNmttTmwyUkE0ejJJMmtucExTeXViRHk1bHo4Smp5VUY1RXhtRDRrNUxyV0Q?oc=5",
@@ -5293,6 +5321,20 @@
    "feeds": [
     "gn_stocks_to_buy",
     "gn_stocks_week"
+   ]
+  },
+  {
+   "title": "Dhunseri Tea & Industries sees promoter group buy 31,384 shares",
+   "outlet": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWdqTWM0WkZYdXUtVThjU1pPSDZ1YzhxZWhXdURPYjJ2LVZKZVRzX1dkZFZ1TzFzYlUtVVBTU3BtajFRRHBEY2h3R1Q1RXlmOGJUVGotRk9MNXYyZEZhQnlZMWRQdVd4cHU1U3NndUtrN3ROQ0pVbUFfTzJ0Vm1xRC15N3owQUE5eENRcjVTd01KU2Q4bGRoSUVNbGNkSHJXaWxVZUVmdmVaUTBCV1Q0WVpUeGp0QVJ4Z3c?oc=5",
+   "published_ist": "2026-12-14 15:44",
+   "group": "insider",
+   "tags": [
+    "insider_buy"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
    ]
   },
   {
@@ -5558,6 +5600,20 @@
    ]
   },
   {
+   "title": "Uber Technologies (UBER) Stock Forecast and Price Target 2026",
+   "outlet": "MarketBeat",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IMzNrOVdTbGIzeW1FYkhfdnJmQ096XzN4bWpmMExlbmh0d2h0dTlFTEtBOHpsRnY1TWhuc1JaV2dPb1E4bGdUZUw0d1M3N3NrTFFYX19fM2JKNVlGaUJTVDVZVQ?oc=5",
+   "published_ist": "2026-12-14 13:30",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages"
+   ]
+  },
+  {
    "title": "Micron Technology (MU) Stock Forecast and Price Target 2026 $MU",
    "outlet": "MarketBeat",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55YWxhdXlTWGJyaS1nd1dtY1drVEpvQ2NpcDkxN1dna1k1bGNMRHUzOW05R2FvY3RVNWtXbGZNQkxjTFdHWmxGaFRSUUNxMnFhYXR2NDZQX1FRbTZhQ2ZXYnBMbw?oc=5",
@@ -5745,20 +5801,6 @@
    ]
   },
   {
-   "title": "India's data centre expansion to support power equipment firms; Axis Capital sees earnings growth",
-   "outlet": "CNBC-TV18",
-   "link": "https://www.cnbctv18.com/market/india-data-centre-growth-power-stocks-cg-power-acme-solar-axis-capital-outlook-alpha-article-20053869.htm",
-   "published_ist": "2026-12-14 11:47",
-   "group": "calls",
-   "tags": [
-    "technical"
-   ],
-   "summary": "Axis Capital's Sumit Kishore discusses India's data centre opportunity, earnings growth in capital goods and the brokerage's preferred renewable energy and power stocks.",
-   "feeds": [
-    "cnbctv18_market"
-   ]
-  },
-  {
    "title": "Motilal Oswal rates Rentomojo buy, sets ₹750 share target",
    "outlet": "NewsBytes",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2VQQlFRdVBLRkRGV2dvY2xDUl9TWEMzdGxzN2VKSC02TjVmTzdnaFRzQjhEQzY3VGpHdFBIQVdfNjZMNG1KMFU3NndQZVVJSlZIMHhQVHBmSk1lS0RXSzZkN2lEQWtyamdQNHgwZlRzZXQ3R1lXZ1ZtRzd2MlhjWUJkRkVwQ21OR0VpYU1PbHEzNDlpcTBfSWFyeVE5MW85VlVHQ0diRkE?oc=5",
@@ -5768,6 +5810,21 @@
    "summary": "",
    "feeds": [
     "gn_motilal"
+   ]
+  },
+  {
+   "title": "JPMorgan raises MCX target by 26%, but downgrades rating; what's the catch?",
+   "outlet": "Zee Business",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdy1Hb1R0RU5wSGE5enhFTDc2Y0I5UTZyT1JhMG12RENwRVFVb04wUXJObWZ6OV9sd1A5R0xMTHk1TTdCRU5TRTZ1TE10bkl4LTUtZTJBUTB5MGM5RUlrSWVyLWh1ZzdjVnI1Z0cyeFBka2hubHdsdEV2ajBkeEJ3UGthdGlER0VFUXUwZHRraDlrLTBXckp4cW96QW5KYjdtaUllZWxzRkRrWmxLMHhpc2UzTG1MOHJz?oc=5",
+   "published_ist": "2026-12-14 11:23",
+   "group": "calls",
+   "tags": [
+    "research",
+    "negative"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_raises_target"
    ]
   },
   {
@@ -5937,20 +5994,6 @@
    ]
   },
   {
-   "title": "Glenmark Pharma Shares: Motilal Oswal Remains Bullish On Re-Rating Potential; Check Target Price",
-   "outlet": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qSnA2YnFpTUFwYloxV1V4dFF2cVhNdWtBb2lmRGJkWEl4VXlNQU5Rdk43aGdSblJyTUxPMkpPb2NDTGdJd0JYemsya1haX0lKN2N3?oc=5",
-   "published_ist": "2026-12-14 09:44",
-   "group": "calls",
-   "tags": [
-    "research"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
    "title": "Apollo Tyre, CEAT, Pidilite Industries among top stocks to buy; check price targets & more",
    "outlet": "Business Today",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTE5fc0tsZ3RZRVFpdl8wbzVDY1NUUWhtS0w2Qm1sTlRSMHVSTkVoc0dTLXNNU1hGcWRTaVFaendSZ0FDMDAxUXhQdjFoYnY1TjdwRGxteEhUaFdha0lWMzBHQnZqWUtEVndyLXBjb2VnM3g0bTh6dkxuem02TTBYVV9telRfc3lOcmxETURweWEyS3BZdlNrbngwYk5QbXQ3SmpRbnNSODQ2enA4VWhBN1A0RENZeUVxSmRVenp5eXpjT2dtNkJCbTJ5eVVUNTMzRXZsZGxwSmpXQTFjOVZINENUYU1GY2lUTVJpbkFpa0EzNFJZ0gH6AUFVX3lxTFA0OHhxUml2YVpJZ25VcXVWOG44VU9uY2RMZlhnR00ySXdab3FjdDFTRW16T21VSmFwdFFuQkZpdmpCRXF0QnpsMElvM19TWF9YdTNaZHowb1o3MUZjR3U4OFNpamhhTC14RnV2dEZaTjh0ek5ObHVNOTdkNmphV2FjOE52N0h4R0dYc1NUVGJFZkU1WUJSUXN1alRRVjRnUEdxajFieUJITmw0ejhQcnVMZHREQlNqNjVMVWlCcDJFWWlEY3RzUTlCcFIzb3NFUkNneUlTMFVjaHlHQ0ZBRGpRTXcxMU1mRG5vOVI3MzF2SDJJQmJGR2JYX1E?oc=5",
@@ -5963,8 +6006,7 @@
    "feeds": [
     "gn_stocks_to_buy",
     "gn_stocks_week",
-    "gn_short_term",
-    "gn_buy_target_sl"
+    "gn_short_term"
    ]
   },
   {
@@ -5983,9 +6025,23 @@
    ]
   },
   {
+   "title": "Glenmark Pharma Shares: Motilal Oswal Remains Bullish On Re-Rating Potential; Check Target Price",
+   "outlet": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVGV0NmlsMnFRbDh3YnpsUzV1TFRUTzk4VTh5cklPZ2Y1WG9aLTJidzFFS29XNDJPRXdSZ3NiX3d4R3h4VEMtaTl5eS1LdWtwbVVqU3FKUS12YnZQWWlLZzI2bE01YUZqNFRZZEJiREhKcGFZMzgzX2ZvNmVOTVl2V1Fsd3pTbi1IQUZfLXJWRUlwTVF3WUlCN3NCQkxSc0NHaVBLa2VpQVZfLXBsOTR5QktxdHplUE5PNWRhTVpqVkg5OFRaQXp0UERLbE0xYnF0aWpydw?oc=5",
+   "published_ist": "2026-12-14 09:22",
+   "group": "calls",
+   "tags": [
+    "research"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_motilal"
+   ]
+  },
+  {
    "title": "Hindalco shares upgraded by Macquarie on favourable risk-reward; check it's top metal pick",
-   "outlet": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80ZnU1OXdQaS1XSjZGV2xoRjhRSkVNdzdoMklxcHQ3SEhNY1dacjBSYjBsVHlXQXUzbnJGa0dDa0h6aWtVMFR5U1dacmRvX2puMFh1ZUpuQk9XVENvM1YxLVRreVQ0aTQ?oc=5",
+   "outlet": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ0FzSUdzRVQ4OURZbTJ1WVJPc2RVaUR2bm5Id3NRTGxFOW4tUWNiUzZfTi14WHk5dklNMFRkQjNZZndSMGcxdDJPSkwzYmUzd3FNSmdKb3FscVBVQjRZZ0Q4ZV8zNDJLREZObmRvM0k4OGZUVzZHLUpwOXd3LW5tWnkwbWVzWDJKVmJveFdUTWVRU2w2NE5XMXREVWRqVzFCcTdQWlNVMG52clBaQlhQdkhxTVE4WGljc0lBM0o2VG1kN0xGanfSAcsBQVVfeXFMT0M0SjdSNDJBdm52dzRuMFNZdjZKVHc3VlppeVdzZk5USHN3c0tWUEk4bXFHYzhuM2psUDBLSnJFWVd3Z3ExcGVTd2hsVHRBYnQxQU5hTkVUMWsxVlN1TmdycDZnV0NWWlRBRk5BMm9KMkI1LUd5Z0h0RjZBT0ZoUjdQSUctQkZkdnlWNVBTaHIwTlpsTnQ2bHE3UFJrUzBkdjBJeFhPb0NnRk50X2JTWnFuYjBEZHM0b3JTTVlCdUd2Um84LUZXOWliUDA?oc=5",
    "published_ist": "2026-12-14 09:12",
    "group": "calls",
    "tags": [
@@ -6060,18 +6116,6 @@
    ]
   },
   {
-   "title": "Glenmark Pharma: Three Brokerages See Upside, But Is ISB-2001 The Rs 10 Billion Opportunity Investors Are Missing?",
-   "outlet": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10Z3pySXFMWEpubDB0TFpYZjdDWl9KeFlZSExBVjlGWUlweW5LczRjUy16OFF0cGctX3d6MVZfVTlsbUJtOGVqUGhpdUpmTDZBeU9Z?oc=5",
-   "published_ist": "2026-12-14 08:42",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_motilal"
-   ]
-  },
-  {
    "title": "Spotlight on FBAA commercial brokerage Diamond Finance Choice",
    "outlet": "Australian Broker",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQTZPcC1od05ENEZSS3F5UWxIeXNkZEVpckc1TGUwR3piZ1hLOFlZc3Jfckc4THZES2l6MFFocDhiM0Rqb1JfRWlraXFXLTd1ZWwtU0JRcC1SOVoyY1N1Wm83TzJ0WjdSZUlrS0RQRi04ZTNhb3RhaFFlTUlBd3lzYWlTWDI5QnNuc1FUcE44Q2FDemxPRF9FWG00TGhJZUlvRGpXUzUweDMzUFZkZWRTWGFRY3BtbEc5V253Y3RhSTUwVHVWOFVnVHRfaw?oc=5",
@@ -6081,6 +6125,19 @@
    "summary": "",
    "feeds": [
     "gn_brokerage_radar"
+   ]
+  },
+  {
+   "title": "Glenmark Pharma: Three Brokerages See Upside, But Is ISB-2001 The Rs 10 Billion Opportunity Investors Are Missing?",
+   "outlet": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWjl2WVhoRkw0WVpXQ3B1UnloYkJXaWsxcG96TjNRN09NRUR1QVBzMEFrdVZ3X3NQMlVyQlV4bFpwSzZCU2UxY3VJQ1FIaXJFUWFxdXZQYlhfQk12bEFfbmJRWDFsUEM5SFJSYzEtX2ZRY2J0a3ZjX2FzQVFBMGpVTzVydjZELVhrdnZNQ2tEVi15M1JKMjkycTJCazVDUU5iZWk2RVpHN1d0VEpiMUhfLUxqelRDWldWeVVETmRISzBfbG4yay1BYlVXLVNsVjREX2lwYUNPd1N5UFlOMXVYdXlFUF81MVBrRXVNTkZVbjFlRmpmczF1eHV6S3QxdXBkdWfSAYoCQVVfeXFMTnM0bmQ0WFdEWGROZXFjNXB2NmIybkMtRUx6Z3BQSVA0cUhPSWtjTzh5cUNPTTlhWWJfd3VxM2lDMmhpR2Rwa0FFb09YWXEzaU9FTlRiOV9HMUd6bmprM2ZCTWVvZ29KaGZONW5XRFZFb1o4aTQtRGZleFpvdXNXSEZpS09FNXYwcVhqWTdnYWZLZWpteG1PZXNCUEtCMmFwS3dFdnoyQWtuSkhNd3NvaVRPT3M2UG9uNmZIR3VRX2RLY1ZmeE41cDRKYzhDTWxPLXFDOHI0a3dlLTlFWlhpdkdMenIyNUxzakFpUEctZU1sOG5sck02RlhsdEtYT240SFIyRmYxNm5QNXc?oc=5",
+   "published_ist": "2026-12-14 08:23",
+   "group": "calls",
+   "tags": [],
+   "summary": "",
+   "feeds": [
+    "gn_brokerages",
+    "gn_motilal"
    ]
   },
   {
@@ -6101,7 +6158,7 @@
   {
    "title": "YES Bank, IndiGo, Swiggy: Top stocks to trade — Check key levels, targets & stop loss",
    "outlet": "Business Today",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT09TMVBENVBhVUViaHByR1prTFNUbzI5RnF2a2FLdDllZ1VyZEZUQnZhZ2lIeU1SR3pNcHRERXZQRFltNVlCZDJIa3ZfZ2E3UWNtZURvNTA4VU1fNUNPd0ZJbkNSZVNIeDVnVVd1dS1vdGNackI5elJRSWVkTHBNX2xiSXJyT0NjdTVsNDVtT3RzeWJIVlI0VjRqaDlYa3BqR1dUYVY0TndFWGdpb2JUazFobGdlYl9wZ3FlMzR6Um9zelVCamRyQUlwV0FFVGRBTnFyY0JQVzMzLWtnS3NVZXpaSmJVaFZkdDFyLUdORdIB7wFBVV95cUxPT09TMVBENVBhVUViaHByR1prTFNUbzI5RnF2a2FLdDllZ1VyZEZUQnZhZ2lIeU1SR3pNcHRERXZQRFltNVlCZDJIa3ZfZ2E3UWNtZURvNTA4VU1fNUNPd0ZJbkNSZVNIeDVnVVd1dS1vdGNackI5elJRSWVkTHBNX2xiSXJyT0NjdTVsNDVtT3RzeWJIVlI0VjRqaDlYa3BqR1dUYVY0TndFWGdpb2JUazFobGdlYl9wZ3FlMzR6Um9zelVCamRyQUlwV0FFVGRBTnFyY0JQVzMzLWtnS3NVZXpaSmJVaFZkdDFyLUdORQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNm1HWEEwUjl3X0d4RkZjODYxWXpXWl9TX3hFMVhCdW81T3A2VHZlSWZrS1ZHbklldWNnVVpSMl83Y3VzSEN4Slk5dUlYajBpOFd3cWNObXJLZGZQbjM1bHlwQUFLbmpoMmRTazBYXzJBZHp6dFZyendDaExWUC1Kd05KT3JMNURDOXJoR3ZQWVV1Ym9aTy1DVkh5Vk10SkpOajhjQmw2QmZKOG1KbFkyMWNyZHMxTzdVY3VGNHdJSEJ3ek01RDhsSHhPOHJSTUxSYVpOWThjb0FNYUpzYWY1aUNpQlVFVS01UGfSAe8BQVVfeXFMT09PUzFQRDVQYVVFYmhwckdaa0xTVG8yOUZxdmthS3Q5ZWdVcmRGVEJ2YWdpSHlNUkd6TXB0REV2UERZbTVZQmQySGt2X2dhN1FjbWVEbzUwOFVNXzVDT3dGSW5DUmVTSHg1Z1VXdXUtb3RjWnJCOXpSUUllZExwTV9sYklyck9DY3U1bDQ1bU90c3liSFZSNFY0amg5WGtwakdXVGFWNE53RVhnaW9iVGsxaGxnZWJfcGdxZTM0elJvc3pVQmpkckFJcFdBRVRkQU5xcmNCUFczMy1rZ0tzVWV6WkpiVWhWZHQxci1HTkU?oc=5",
    "published_ist": "2026-12-14 07:35",
    "group": "calls",
    "tags": [
@@ -6109,8 +6166,7 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_short_term",
-    "gn_buy_target_sl"
+    "gn_short_term"
    ]
   },
   {
@@ -6226,45 +6282,6 @@
    ]
   },
   {
-   "title": "Procter & Gamble Hit a 52-Week High in December. Is It Still a Buy?",
-   "outlet": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlVUejJvVndSQnUxY3FMVmVyOUpLQXVpSmg0aWZLeFUwdk9wNjFiTXRURHNIWEh3M244V1E3RndubmJtLVQyWFoxYXVzeHVUTzRSODVhRGpkS3hRT0ZEc3FZbW8zMVlhaTFqTUQzQUZPNE5DZVc5TlE4aWNReENnWkRkSkVhaFB2S3ZjVjk5LUdzVG1fem45ZWMwNkVtLUUzeTgyMEQ2U1BsU1VsS19N?oc=5",
-   "published_ist": "2026-12-13 22:30",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_week"
-   ]
-  },
-  {
-   "title": "3 Dividend Stocks to Buy in December and Hold Forever",
-   "outlet": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHhyY2RlNDFjMW5JcDUyZGhlcjQ2VkVXcHNCeEwwRGtwQzEweVBEVk5YNHZ2c09CZFBidERmM1RFVGFyMDZqc01adWlGSDd6MTBNYjBYODdFMFhYQ19nS1Nnb24yM2NucHVoMDFvdDFyaGEwX19WVExlUXM5Q3BHclozQ1JvaTRHTkJSQngtaFBHSTZzdFBRQ09TUQ?oc=5",
-   "published_ist": "2026-12-13 17:55",
-   "group": "calls",
-   "tags": [
-    "picks"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_stocks_to_buy",
-    "gn_stocks_week"
-   ]
-  },
-  {
-   "title": "Tata Group stock: No return in 3 years, still LIC raises stake by 2%; should you buy shares? What market experts say",
-   "outlet": "Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWUk4VldfNjFpdW1Nbk1CQlJ5dUtIUHA0WFhkcjNVbTlyeFR2VUR6MXNZOXVFeHItdVZxN0JnbVpRc2Iyd1I0STdRMjg1OFlqQmRScXhXUkZMMVdZd3E0REhmLWJGeTNxYXBUc2w2WmhwVjZabjRjM0NYdTlBc1QwZUpmNXdleHYzR2pVdS14Q3NKcFVfcGtlNDcxNXBENWpoMS1JajlfbTNPalhZcHNiXy1QSFI3SllfaE9va29rdXVUclNIVVBBQTNZazZFbno2UjRCVlVmTVBYaHk4VHAxR3k5dDc1Z1BOd1d1eEhsbkh5a2dFNE1RQVFpWXpKSTllTWxJNWNDckNqTEVRQWRUUzJpMNIBkwJBVV95cUxPWUk4VldfNjFpdW1Nbk1CQlJ5dUtIUHA0WFhkcjNVbTlyeFR2VUR6MXNZOXVFeHItdVZxN0JnbVpRc2Iyd1I0STdRMjg1OFlqQmRScXhXUkZMMVdZd3E0REhmLWJGeTNxYXBUc2w2WmhwVjZabjRjM0NYdTlBc1QwZUpmNXdleHYzR2pVdS14Q3NKcFVfcGtlNDcxNXBENWpoMS1JajlfbTNPalhZcHNiXy1QSFI3SllfaE9va29rdXVUclNIVVBBQTNZazZFbno2UjRCVlVmTVBYaHk4VHAxR3k5dDc1Z1BOd1d1eEhsbkh5a2dFNE1RQVFpWXpKSTllTWxJNWNDckNqTEVRQWRUUzJpMA?oc=5",
-   "published_ist": "2026-12-13 17:30",
-   "group": "calls",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_raises_target"
-   ]
-  },
-  {
    "title": "HEG promoter group stake rises to 60.72% after scheme completion",
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2t1MVhsdGNkTVk2Y2JRakpGZWV2R1VQbGVhd1pQeWk4Y2RVMEZLN05idHNwak9FRW9xNDk4MlQ1Y2RCcXV1WndmNW9PdGM2UkpnQXgxeUlGTTQ3WE1PeGk2eERPLUQ0QmpBUjlyRUxNQmhOaFdmU2t6QlF1cVQybGpkc1RIYlNVNThlNlBTdTMtNFp0c2hOdTd6X3ZIUHRBSkNZNjVYUGRPYXZUbDZPZ01Eb29hRHlyS0lfVGdTZw?oc=5",
@@ -6329,7 +6346,8 @@
    ],
    "summary": "",
    "feeds": [
-    "gn_promoter_buy"
+    "gn_promoter_buy",
+    "gn_promoter_stake"
    ]
   },
   {
@@ -6390,6 +6408,20 @@
    "summary": "",
    "feeds": [
     "gn_pledge"
+   ]
+  },
+  {
+   "title": "Aditya Birla Capital Share Price - Live NSE: ABCAPITAL Stock Price & Chart",
+   "outlet": "Upstox",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xVm5MN05EczRiUDQ2ak10Rkh3QXNhd3NXeEI0UEJLYm5QZS1RNzQtX0w3dHdDclA2QThLRFhFc3o5RGxlX25LU3FGbUhKd3l1VHdXNy1KaGd3dUx4V3Z4OW5GOE5ZXzJuWnZPMFpYM2c?oc=5",
+   "published_ist": "2026-12-12 21:54",
+   "group": "insider",
+   "tags": [
+    "technical"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_stake"
    ]
   },
   {
@@ -6528,6 +6560,7 @@
    ],
    "summary": "",
    "feeds": [
+    "gn_promoter_buy",
     "gn_promoter_stake"
    ]
   },
@@ -6624,18 +6657,6 @@
    "outlet": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpXb1RkNGpDRjhfclhPekYzSVUzUVI5ZDJwSGNtck5WdnBuUkVSeWdMZVQ3TTNPMklmSzVpTDI1RERfOTdYcl9LRi1mZGtXUmNNMnd5emZaR0VoN1hfZk1PSmlWb001QXJrZXIyOTNSY2VHYm9ld2wwaUhZQXkwU1JNTWdTbGNkcnZ6by1LNXhjNExiMHd3Qnpqd3NtTnVFR0ZqQ3QtM2pYbm9RUlhnQzJWUHNrTlB1cVpEdGx3?oc=5",
    "published_ist": "2026-12-11 05:32",
-   "group": "insider",
-   "tags": [],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Mukta Agriculture promoters Khadaria family complete exit from stake",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSkhpalFjZlAwYVFMUDZLT0JWRU1nR1JwQkF4M0VoV1dLU3BOQmZrS1NpV0pvd0VaRV9HUHd1YWdXUE9yNjVkU3Z4VW1NMDZsRkxSMlA4YmVjelN2U0JINkxsYjNGeG5IbmNuM0h2OS1MdXlPc1FFVVlqc3dqZThxeGU2MDVQY1N4cTBJTGl3bzIzcF9hd0pHbDMzbS1xbUtwWUJkT252bFRuMTV2Nm9OTVI1anZpYlVUcG1NZg?oc=5",
-   "published_ist": "2026-12-11 02:26",
    "group": "insider",
    "tags": [],
    "summary": "",
@@ -6774,6 +6795,20 @@
    ]
   },
   {
+   "title": "Mphasis Block Deal Worth Rs 5,544.64 Crore on NSE",
+   "outlet": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNWJkMGU3QmJQbEo3THVvNWg5VGpwai1PeG44amVraGZYNWl6SnVYWnRkcHNhTUtOdU1VUUZPVENWbmZLX0hQWk43Mjc5Q1BVUU9scHdlMUlTckp0MEFySTlnaXpJNks3RnZFSXB3N2ttakJLaVRDSmxZSmZUNEZla1FqRms3a3ZtR1VSMHQ3N04yR0RpVGdmXzdLNmNwMFRZSW1GWFdaMHZSSVEyd1RCTnpQb1BTdWlBSjZZZ2VtR3owTVVGb3IxMGlKdjViMDJvWVdNNk1yX08?oc=5",
+   "published_ist": "2026-12-10 12:39",
+   "group": "insider",
+   "tags": [
+    "deal"
+   ],
+   "summary": "",
+   "feeds": [
+    "gn_promoter_sell"
+   ]
+  },
+  {
    "title": "RECODE STUDIOS LIMITED Share Price - Live RECODE Stock Price & Chart",
    "outlet": "Upstox",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GY0d6YW1uaDg4TDJuTUhuWDZqZmE0NkZyeFNacXg5REdSZFVkejBqVGEyWEtVS2s1RmotUFpNYkVITjhqVDRob3hNTk51QkNFaFlRaWNJeFphZFFXLXBUbFA2am42UUNpLThzWDlR?oc=5",
@@ -6828,2034 +6863,2263 @@
    "feeds": [
     "gn_promoter_sell"
    ]
-  },
-  {
-   "title": "Shah Investors Home promoter Purnima Shah raises stake to 16.35%",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2RmTE5pLVJxbmZ3azd0TVdja1JkeHJEUnpjSjJIRTdHSmhvTkxfUTVycm5rbkZhQTR4NGJjQ2NjcTdOc3lDdDNYYkFaNTlKOGRCeER1TW0tcGRVUGl5WTZ4OGUtS01ZdUZjYlFucFRBUENzR0FBRG9EY3ZTdF9hbi1WcGU5TDF0OTBSSF84VXBnYmYxbGFKUHFZMTNURlU1WF9xRTBQN2N1NTFVNUY0SVNOZEp3RVph?oc=5",
-   "published_ist": "2026-12-09 18:15",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_stake"
-   ]
-  },
-  {
-   "title": "Puretrop Fruits promoter Ashok Motiani buys 68,232 shares in open market",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUUVJRDlsQUFEcHpKczkzNW1hUERmZVBGT0EyclZLVFZpVlBjcXA4djdKcmdFaDI3OE9lVVl2Ynd1ZFFFbFpTVy1MdXgwQlc3VldSWHVSOUREdXJoLUh2TDZEMkdCZlNWUl81OHphSlh0Uzl3a1pmUXB2QTJEcmVMTFBETW9aQWdMNl84TlZoazV5Y05YR25uVFdGajZUc1BjREhRbHotYVJlNXIyVG5vNUdIWVJoaXlNX2xZeTNYTmFXQ3Na?oc=5",
-   "published_ist": "2026-12-09 17:50",
-   "group": "insider",
-   "tags": [
-    "insider_buy"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_buy",
-    "gn_promoter_stake"
-   ]
-  },
-  {
-   "title": "Anthem Biosciences promoter Keerthi Trust sells 0.89% stake; group total 2.66%",
-   "outlet": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVDQzWktLcUFRVE81YVViMzFfcjVWT0NhTWZpUU55SDFzTkVLVEwxVGZoQkR1Smh3S0c0NUY4VVhTMFN1TklFbk9RcXEyUHFNQnV3cElDUFpjTUpDb25TZjQ1OUwwdlJZeDNLb043RlJKaklJTC1ENTRjcE02NWdNNnR5ZnExSFhncFFPZmdKcTIxajRBOW1ibDJaeUpVNkxncXZpSWVUUHU2VUxtX0JWdjQ0M0Ixc2VCbDNwLU9wd1o?oc=5",
-   "published_ist": "2026-12-09 17:50",
-   "group": "insider",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
-  },
-  {
-   "title": "Anthem Biosciences Promoter Group Sells 2.66% Stake on BSE",
-   "outlet": "Multibagg AI",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmVxaVRCanktMmVVVDJvVnJGcERadDVrTkJ1VkpXTWNkdkY4ZnhYQnpncmVKOEl0VWpmZzIzdXFmb0ZVSHc3elZfcmNpMWNvSm11QmpydW5FQ0tfalJHTHZBRTJUOHMxV00zTzdhZXhqM1RTSmJuR3ZmSDFpR2dtVHFQZDRQRWxuQ1U2TmdHMURXMlRGZW9ReXJYbWZhOGMwMElZTWpVSVM?oc=5",
-   "published_ist": "2026-12-09 17:35",
-   "group": "insider",
-   "tags": [
-    "insider_sell"
-   ],
-   "summary": "",
-   "feeds": [
-    "gn_promoter_sell"
-   ]
   }
  ],
  "deals": [
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SWIGGY",
-   "name": "Swiggy Limited",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "UNNI KOTHENATH RAJAGOPAL",
+   "side": "SELL",
+   "qty": 1065087.0,
+   "price": 5400.0,
+   "value_cr": 575.15
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "FATHERAJ SINGHVI",
+   "side": "SELL",
+   "qty": 1065087.0,
+   "price": 5400.0,
+   "value_cr": 575.15
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "FATHERAJ SINGHVI",
+   "side": "SELL",
+   "qty": 1065087.0,
+   "price": 5400.0,
+   "value_cr": 575.15
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "UNNI KOTHENATH RAJAGOPAL",
+   "side": "SELL",
+   "qty": 1065087.0,
+   "price": 5400.0,
+   "value_cr": 575.15
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "KOTAK MAHINDRA MUTUAL FUND",
+   "side": "BUY",
+   "qty": 1009187.0,
+   "price": 5400.0,
+   "value_cr": 544.96
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "SBI MUTUAL FUND",
+   "side": "BUY",
+   "qty": 879500.0,
+   "price": 5400.0,
+   "value_cr": 474.93
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "HDFC MUTUAL FUND",
+   "side": "BUY",
+   "qty": 740741.0,
+   "price": 5400.0,
+   "value_cr": 400.0
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "KOTAK MAHINDRA MUTUAL FUND",
+   "side": "BUY",
+   "qty": 740688.0,
+   "price": 5400.0,
+   "value_cr": 399.97
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "HDFC MUTUAL FUND",
+   "side": "BUY",
+   "qty": 462963.0,
+   "price": 5400.0,
+   "value_cr": 250.0
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "APLAPOLLO",
+   "name": "Apl Apollo Tubes Ltd",
+   "client": "BOFA SECURITIES EUROPE SA",
+   "side": "BUY",
+   "qty": 1492453.0,
+   "price": 1581.66,
+   "value_cr": 236.06
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "SBI MUTUAL FUND",
+   "side": "BUY",
+   "qty": 385483.0,
+   "price": 5400.0,
+   "value_cr": 208.16
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "DATAPATTNS",
+   "name": "Data Patterns India Ltd",
    "client": "GRAVITON RESEARCH CAPITAL LLP",
    "side": "BUY",
-   "qty": 18021720.0,
-   "price": 212.21,
-   "value_cr": 382.44
+   "qty": 417443.0,
+   "price": 4922.99,
+   "value_cr": 205.51
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SWIGGY",
-   "name": "Swiggy Limited",
+   "date": "16-DEC-2026",
+   "symbol": "DATAPATTNS",
+   "name": "Data Patterns India Ltd",
    "client": "GRAVITON RESEARCH CAPITAL LLP",
    "side": "SELL",
-   "qty": 18001117.0,
-   "price": 212.37,
-   "value_cr": 382.29
+   "qty": 411905.0,
+   "price": 4928.11,
+   "value_cr": 202.99
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "SBI MUTUAL FUND",
+   "side": "BUY",
+   "qty": 324346.0,
+   "price": 5400.0,
+   "value_cr": 175.15
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "D NAMITHA",
+   "side": "SELL",
+   "qty": 306972.0,
+   "price": 5400.0,
+   "value_cr": 165.76
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "D NIVEDITHA",
+   "side": "SELL",
+   "qty": 293960.0,
+   "price": 5400.0,
+   "value_cr": 158.74
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "D DEVARAJ (HUF)",
+   "side": "SELL",
+   "qty": 242968.0,
+   "price": 5400.0,
+   "value_cr": 131.2
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "HUBTOWN",
    "name": "Ackruti City Limited",
    "client": "ARIHANT CAPITAL MARKETS LIMITED",
    "side": "SELL",
-   "qty": 1945722.0,
-   "price": 240.77,
-   "value_cr": 46.85
+   "qty": 4222302.0,
+   "price": 250.64,
+   "value_cr": 105.83
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "HUBTOWN",
    "name": "Ackruti City Limited",
    "client": "ARIHANT CAPITAL MARKETS LIMITED",
    "side": "BUY",
-   "qty": 1903302.0,
-   "price": 240.32,
-   "value_cr": 45.74
+   "qty": 4222802.0,
+   "price": 247.2,
+   "value_cr": 104.39
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 2264767.0,
-   "price": 166.23,
-   "value_cr": 37.65
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "INCRDFIN",
+   "name": "InCred Holdings Limited",
+   "client": "CLAYPOND CAPITAL PARTNERS PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 2264790.0,
-   "price": 166.06,
-   "value_cr": 37.61
+   "qty": 7600000.0,
+   "price": 129.8,
+   "value_cr": 98.65
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GOLDIAM",
-   "name": "Goldiam International Lim",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 1192114.0,
-   "price": 308.11,
-   "value_cr": 36.73
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GOLDIAM",
-   "name": "Goldiam International Lim",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "INCRDFIN",
+   "name": "InCred Holdings Limited",
+   "client": "BLACKROCK GLOBAL FUNDS ASIAN DRAGON FUND",
    "side": "BUY",
-   "qty": 1192114.0,
-   "price": 308.01,
-   "value_cr": 36.72
+   "qty": 5609286.0,
+   "price": 129.8,
+   "value_cr": 72.81
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
+   "symbol": "INCRDFIN",
+   "name": "InCred Holdings Limited",
+   "client": "RAYMOND LIMITED",
+   "side": "BUY",
+   "qty": 4427442.0,
+   "price": 140.65,
+   "value_cr": 62.27
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
    "symbol": "QUICKHEAL",
    "name": "Quick Heal Tech Ltd",
    "client": "HRTI PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 1337512.0,
-   "price": 270.43,
-   "value_cr": 36.17
+   "qty": 1959526.0,
+   "price": 287.46,
+   "value_cr": 56.33
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "QUICKHEAL",
    "name": "Quick Heal Tech Ltd",
    "client": "HRTI PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 1276430.0,
-   "price": 270.7,
-   "value_cr": 34.55
+   "qty": 1932331.0,
+   "price": 287.17,
+   "value_cr": 55.49
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "BHAGYALAKSHMI DEVARAJ",
+   "side": "SELL",
+   "qty": 100000.0,
+   "price": 5400.0,
+   "value_cr": 54.0
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1158638.0,
+   "price": 457.76,
+   "value_cr": 53.04
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 1158638.0,
+   "price": 457.58,
+   "value_cr": 53.02
+  },
+  {
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "HDFC LIFE INSURANCE COMPANY LIMITED",
+   "side": "BUY",
+   "qty": 74000.0,
+   "price": 5400.0,
+   "value_cr": 39.96
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": 865866.0,
+   "price": 454.25,
+   "value_cr": 39.33
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": 848221.0,
+   "price": 455.14,
+   "value_cr": 38.61
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1270243.0,
+   "price": 287.22,
+   "value_cr": 36.48
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 1270243.0,
+   "price": 287.12,
+   "value_cr": 36.47
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "AGIIL",
+   "name": "Agi Infra Limited",
+   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "side": "SELL",
+   "qty": 902180.0,
+   "price": 397.52,
+   "value_cr": 35.86
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
    "symbol": "AGIIL",
    "name": "Agi Infra Limited",
    "client": "ARIHANT CAPITAL MARKETS LIMITED",
    "side": "BUY",
-   "qty": 898901.0,
-   "price": 375.52,
-   "value_cr": 33.76
+   "qty": 874499.0,
+   "price": 396.95,
+   "value_cr": 34.71
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
+   "symbol": "STYLEBAAZA",
+   "name": "Baazar Style Retail Ltd",
+   "client": "TRANSTEK COAL & MINERALS PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 475000.0,
+   "price": 720.0,
+   "value_cr": 34.2
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": 689174.0,
+   "price": 454.65,
+   "value_cr": 31.33
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": 689174.0,
+   "price": 454.43,
+   "value_cr": 31.32
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 931823.0,
+   "price": 319.44,
+   "value_cr": 29.77
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 2016283.0,
+   "price": 147.24,
+   "value_cr": 29.69
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 907765.0,
+   "price": 322.8,
+   "value_cr": 29.3
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 907765.0,
+   "price": 322.48,
+   "value_cr": 29.27
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
    "symbol": "AGIIL",
    "name": "Agi Infra Limited",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "client": "THAKKAR NILESHKUMAR FARSHURAM HUF",
    "side": "SELL",
-   "qty": 888785.0,
-   "price": 377.0,
-   "value_cr": 33.51
+   "qty": 720000.0,
+   "price": 396.32,
+   "value_cr": 28.54
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 235078.0,
-   "price": 1371.44,
-   "value_cr": 32.24
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 235078.0,
-   "price": 1371.22,
-   "value_cr": 32.23
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "VIJAY KISHANLAL KEDIA",
-   "side": "BUY",
-   "qty": 800000.0,
-   "price": 393.86,
-   "value_cr": 31.51
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "SWASTIK CAPITAL",
-   "side": "SELL",
-   "qty": 782574.0,
-   "price": 394.1,
-   "value_cr": 30.84
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "ONIXSOLAR",
    "name": "Onix Solar Energy Ltd.",
    "client": "ABHISHEK ASHVINBHAI KAMDAR",
    "side": "BUY",
-   "qty": 967498.0,
-   "price": 298.45,
-   "value_cr": 28.87
+   "qty": 938806.0,
+   "price": 299.56,
+   "value_cr": 28.12
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 878934.0,
+   "price": 319.73,
+   "value_cr": 28.1
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 1881652.0,
+   "price": 146.87,
+   "value_cr": 27.64
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
    "symbol": "HUBTOWN",
    "name": "Ackruti City Limited",
-   "client": "TIGER STRATEGIES FUND -I",
+   "client": "SANTOSH INDUSTRIES LTD",
    "side": "SELL",
-   "qty": 1181818.0,
-   "price": 240.01,
-   "value_cr": 28.36
+   "qty": 1120000.0,
+   "price": 245.96,
+   "value_cr": 27.55
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 1712272.0,
-   "price": 165.6,
-   "value_cr": 28.36
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 1712272.0,
-   "price": 165.49,
-   "value_cr": 28.34
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GOLDIAM",
-   "name": "Goldiam International Lim",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 876630.0,
-   "price": 307.89,
-   "value_cr": 26.99
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GOLDIAM",
-   "name": "Goldiam International Lim",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 872546.0,
-   "price": 306.74,
-   "value_cr": 26.76
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 2611104.0,
-   "price": 97.85,
-   "value_cr": 25.55
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 2611104.0,
-   "price": 97.78,
-   "value_cr": 25.53
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GOLDIAM",
-   "name": "Goldiam International Lim",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 761432.0,
-   "price": 307.8,
-   "value_cr": 23.44
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GOLDIAM",
-   "name": "Goldiam International Lim",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 761432.0,
-   "price": 307.9,
-   "value_cr": 23.44
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 1367222.0,
-   "price": 165.1,
-   "value_cr": 22.57
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RATNAVEER",
-   "name": "Ratnaveer Precision Eng L",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "SELL",
-   "qty": 435998.0,
-   "price": 514.16,
-   "value_cr": 22.42
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 1363913.0,
-   "price": 164.32,
-   "value_cr": 22.41
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RATNAVEER",
-   "name": "Ratnaveer Precision Eng L",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "BUY",
-   "qty": 435998.0,
-   "price": 512.72,
-   "value_cr": 22.35
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 163953.0,
-   "price": 1355.44,
-   "value_cr": 22.22
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 163953.0,
-   "price": 1354.68,
-   "value_cr": 22.21
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 159101.0,
-   "price": 1357.13,
-   "value_cr": 21.59
+   "qty": 590127.0,
+   "price": 456.73,
+   "value_cr": 26.95
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 159157.0,
-   "price": 1356.13,
-   "value_cr": 21.58
+   "qty": 589346.0,
+   "price": 456.56,
+   "value_cr": 26.91
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 1236974.0,
-   "price": 166.21,
-   "value_cr": 20.56
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "HUBTOWN",
+   "name": "Ackruti City Limited",
+   "client": "GOLDEN GOENKA MANAGEMENT CONSULTANCY SERVICES LLP",
    "side": "BUY",
-   "qty": 1236974.0,
-   "price": 166.14,
-   "value_cr": 20.55
+   "qty": 1100000.0,
+   "price": 242.32,
+   "value_cr": 26.66
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LCCPROJECT",
-   "name": "LCC Projects Limited",
-   "client": "KIRTAN MANEKLAL RUPARELIYA",
-   "side": "BUY",
-   "qty": 1612175.0,
-   "price": 121.0,
-   "value_cr": 19.51
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 1792708.0,
-   "price": 97.45,
-   "value_cr": 17.47
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 1792708.0,
-   "price": 97.37,
-   "value_cr": 17.46
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MANAKCOAT",
-   "name": "Man Coat Metal & Ind Ltd",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "BUY",
-   "qty": 878959.0,
-   "price": 195.58,
-   "value_cr": 17.19
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "ONIXSOLAR",
    "name": "Onix Solar Energy Ltd.",
    "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
    "side": "SELL",
-   "qty": 575000.0,
-   "price": 298.65,
-   "value_cr": 17.17
+   "qty": 867196.0,
+   "price": 300.45,
+   "value_cr": 26.05
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MANAKCOAT",
-   "name": "Man Coat Metal & Ind Ltd",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 871024.0,
-   "price": 195.37,
-   "value_cr": 17.02
+   "qty": 894068.0,
+   "price": 288.03,
+   "value_cr": 25.75
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 1736705.0,
-   "price": 97.35,
-   "value_cr": 16.91
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "ALGOCORE TRADING LLP",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 1736705.0,
-   "price": 97.27,
-   "value_cr": 16.89
+   "qty": 890637.0,
+   "price": 287.89,
+   "value_cr": 25.64
   },
   {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 401966.0,
-   "price": 404.57,
-   "value_cr": 16.26
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "kind": "block",
+   "date": "16-DEC-2026",
+   "symbol": "SANSERA",
+   "name": "Sansera Engineering Ltd",
+   "client": "NIPPON INDIA MUTUAL FUND",
    "side": "BUY",
-   "qty": 401168.0,
-   "price": 404.32,
-   "value_cr": 16.22
+   "qty": 46300.0,
+   "price": 5400.0,
+   "value_cr": 25.0
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": 749784.0,
+   "price": 322.59,
+   "value_cr": 24.19
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": 749784.0,
+   "price": 322.52,
+   "value_cr": 24.18
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "SELL",
+   "qty": 825911.0,
+   "price": 287.55,
+   "value_cr": 23.75
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "BUY",
+   "qty": 825911.0,
+   "price": 287.47,
+   "value_cr": 23.74
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": 778263.0,
+   "price": 286.71,
+   "value_cr": 22.31
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": 777249.0,
+   "price": 286.75,
+   "value_cr": 22.29
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HUBTOWN",
+   "name": "Ackruti City Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": 872140.0,
+   "price": 250.19,
+   "value_cr": 21.82
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": 671634.0,
+   "price": 322.06,
+   "value_cr": 21.63
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
    "client": "J4S FINANCIAL SOLUTIONS LLP",
    "side": "BUY",
-   "qty": 117937.0,
-   "price": 1355.91,
-   "value_cr": 15.99
+   "qty": 671634.0,
+   "price": 321.86,
+   "value_cr": 21.62
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": 670283.0,
+   "price": 320.23,
+   "value_cr": 21.46
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "BUY",
+   "qty": 733535.0,
+   "price": 291.97,
+   "value_cr": 21.42
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": 670870.0,
+   "price": 318.82,
+   "value_cr": 21.39
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HUBTOWN",
+   "name": "Ackruti City Limited",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": 848140.0,
+   "price": 249.77,
+   "value_cr": 21.18
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 655506.0,
+   "price": 321.96,
+   "value_cr": 21.1
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "AEROPLANE",
+   "name": "Amir Chand Jag Kum (E) L",
+   "client": "MANSUKH SECURITIES & FINANCE LIMITED",
+   "side": "SELL",
+   "qty": 764737.0,
+   "price": 275.92,
+   "value_cr": 21.1
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 653341.0,
+   "price": 322.15,
+   "value_cr": 21.05
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "SELL",
+   "qty": 2028425.0,
+   "price": 103.51,
+   "value_cr": 21.0
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": 733535.0,
+   "price": 285.69,
+   "value_cr": 20.96
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "QE SECURITIES LLP",
+   "side": "BUY",
+   "qty": 1977109.0,
+   "price": 103.45,
+   "value_cr": 20.45
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": 433907.0,
+   "price": 461.19,
+   "value_cr": 20.01
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": 433907.0,
+   "price": 460.92,
+   "value_cr": 20.0
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 1341364.0,
+   "price": 146.43,
+   "value_cr": 19.64
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "AEROPLANE",
+   "name": "Amir Chand Jag Kum (E) L",
+   "client": "NITIN KUMAR NIPUN KUMAR HUF",
+   "side": "SELL",
+   "qty": 708000.0,
+   "price": 275.02,
+   "value_cr": 19.47
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "BUY",
+   "qty": 395720.0,
+   "price": 458.34,
+   "value_cr": 18.14
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 236960.0,
+   "price": 759.22,
+   "value_cr": 17.99
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 236960.0,
+   "price": 758.64,
+   "value_cr": 17.98
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": 395720.0,
+   "price": 452.75,
+   "value_cr": 17.92
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 615393.0,
+   "price": 286.28,
+   "value_cr": 17.62
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 608141.0,
+   "price": 289.56,
+   "value_cr": 17.61
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 615393.0,
+   "price": 286.0,
+   "value_cr": 17.6
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 608141.0,
+   "price": 289.43,
+   "value_cr": 17.6
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "AEROPLANE",
+   "name": "Amir Chand Jag Kum (E) L",
+   "client": "RUDR AMIT JALAN",
+   "side": "BUY",
+   "qty": 637937.0,
+   "price": 275.53,
+   "value_cr": 17.58
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": 1607077.0,
+   "price": 103.59,
+   "value_cr": 16.65
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": 1607077.0,
+   "price": 103.63,
+   "value_cr": 16.65
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 499630.0,
+   "price": 323.48,
+   "value_cr": 16.16
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1555508.0,
+   "price": 103.68,
+   "value_cr": 16.13
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 1555508.0,
+   "price": 103.63,
+   "value_cr": 16.12
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "AEROPLANE",
+   "name": "Amir Chand Jag Kum (E) L",
+   "client": "MANSUKH SECURITIES & FINANCE LIMITED",
+   "side": "BUY",
+   "qty": 584013.0,
+   "price": 275.08,
+   "value_cr": 16.07
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 493148.0,
+   "price": 322.54,
+   "value_cr": 15.91
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 345482.0,
+   "price": 457.99,
+   "value_cr": 15.82
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 345482.0,
+   "price": 457.75,
+   "value_cr": 15.81
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "SELL",
+   "qty": 481371.0,
+   "price": 322.65,
+   "value_cr": 15.53
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "BUY",
+   "qty": 481371.0,
+   "price": 322.49,
+   "value_cr": 15.52
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
    "client": "J4S FINANCIAL SOLUTIONS LLP",
    "side": "SELL",
-   "qty": 117937.0,
-   "price": 1355.51,
-   "value_cr": 15.99
+   "qty": 540824.0,
+   "price": 286.9,
+   "value_cr": 15.52
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "TAC",
-   "name": "TAC Infosec Limited",
-   "client": "ANKIT VIJAY KEDIA",
-   "side": "SELL",
-   "qty": 490000.0,
-   "price": 316.03,
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": 540824.0,
+   "price": 286.7,
+   "value_cr": 15.51
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 342001.0,
+   "price": 453.04,
    "value_cr": 15.49
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SHALPAINTS",
-   "name": "Shalimar Paints Ltd",
-   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 1081885.0,
-   "price": 142.2,
-   "value_cr": 15.38
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "YATRA",
-   "name": "Yatra Online Limited",
-   "client": "ALPHA ALTERNATIVES FINANCIAL SERVICES PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 1500000.0,
-   "price": 102.46,
-   "value_cr": 15.37
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "SELL",
-   "qty": 926992.0,
-   "price": 163.96,
-   "value_cr": 15.2
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "BUY",
-   "qty": 926992.0,
-   "price": 163.86,
-   "value_cr": 15.19
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 922817.0,
-   "price": 164.21,
-   "value_cr": 15.15
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 921352.0,
-   "price": 164.07,
-   "value_cr": 15.12
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "CLT RESEARCH TECH PRIVATE LTD",
-   "side": "SELL",
-   "qty": 855525.0,
-   "price": 163.29,
-   "value_cr": 13.97
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VAIBHAVGBL",
-   "name": "Vaibhav Gems Limited",
-   "client": "CLT RESEARCH TECH PRIVATE LTD",
-   "side": "BUY",
-   "qty": 855525.0,
-   "price": 163.22,
-   "value_cr": 13.96
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 1431611.0,
-   "price": 97.43,
-   "value_cr": 13.95
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "RICOAUTO",
    "name": "Rico Auto Industries Ltd",
    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 1431611.0,
-   "price": 97.38,
-   "value_cr": 13.94
+   "qty": 1486209.0,
+   "price": 103.73,
+   "value_cr": 15.42
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MEHTAHITEC",
-   "name": "Mehta Hitech Industries L",
-   "client": "SUNRISE GILTS & SECURITIES PVT LTD",
-   "side": "BUY",
-   "qty": 512000.0,
-   "price": 270.0,
-   "value_cr": 13.82
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "ONIXSOLAR",
-   "name": "Onix Solar Energy Ltd.",
-   "client": "ONIX RENEWABLE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 459171.0,
-   "price": 298.24,
+   "qty": 475630.0,
+   "price": 324.18,
+   "value_cr": 15.42
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1486209.0,
+   "price": 103.78,
+   "value_cr": 15.42
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": 1474726.0,
+   "price": 103.66,
+   "value_cr": 15.29
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": 1474726.0,
+   "price": 103.7,
+   "value_cr": 15.29
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "DIPAN MEHTA COMMODITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 466779.0,
+   "price": 323.52,
+   "value_cr": 15.1
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 329875.0,
+   "price": 452.24,
+   "value_cr": 14.92
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "SELL",
+   "qty": 1764625.0,
+   "price": 83.94,
+   "value_cr": 14.81
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
+   "client": "ALGOCORE TRADING LLP",
+   "side": "BUY",
+   "qty": 1764625.0,
+   "price": 83.89,
+   "value_cr": 14.8
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": 490178.0,
+   "price": 287.87,
+   "value_cr": 14.11
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HUBTOWN",
+   "name": "Ackruti City Limited",
+   "client": "GOLDEN GOENKA MANAGEMENT CONSULTANCY SERVICES LLP",
+   "side": "SELL",
+   "qty": 540000.0,
+   "price": 253.47,
    "value_cr": 13.69
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "SELL",
-   "qty": 1402100.0,
-   "price": 97.63,
-   "value_cr": 13.69
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
    "side": "BUY",
-   "qty": 1402100.0,
-   "price": 97.57,
-   "value_cr": 13.68
+   "qty": 424516.0,
+   "price": 321.8,
+   "value_cr": 13.66
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": 424516.0,
+   "price": 321.1,
+   "value_cr": 13.63
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "DYCL",
+   "name": "Dynamic Cables Limited",
    "client": "MICROCURVES TRADING PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 360066.0,
-   "price": 372.92,
+   "qty": 383257.0,
+   "price": 353.57,
+   "value_cr": 13.55
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "DYCL",
+   "name": "Dynamic Cables Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 383257.0,
+   "price": 353.32,
+   "value_cr": 13.54
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1647535.0,
+   "price": 81.52,
    "value_cr": 13.43
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
    "client": "MICROCURVES TRADING PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 360066.0,
-   "price": 372.67,
+   "qty": 1647535.0,
+   "price": 81.46,
    "value_cr": 13.42
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SHALPAINTS",
-   "name": "Shalimar Paints Ltd",
-   "client": "FIELDKRAFT TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 904821.0,
-   "price": 141.23,
-   "value_cr": 12.78
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "IVALUE",
-   "name": "Ivalue Infosolutions Ltd",
-   "client": "HRTI PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 413625.0,
-   "price": 305.26,
-   "value_cr": 12.63
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "NELCAST",
-   "name": "Nelcast Limited",
-   "client": "HRTI PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 597908.0,
-   "price": 207.66,
-   "value_cr": 12.42
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "YATRA",
-   "name": "Yatra Online Limited",
-   "client": "ALPHA ALTERNATIVES EQUITY ABSOLUTE RETURN FUND",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 1200000.0,
-   "price": 103.28,
-   "value_cr": 12.39
+   "qty": 1581929.0,
+   "price": 83.87,
+   "value_cr": 13.27
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "NELCAST",
-   "name": "Nelcast Limited",
-   "client": "HRTI PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1575499.0,
+   "price": 83.91,
+   "value_cr": 13.22
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1579204.0,
+   "price": 83.35,
+   "value_cr": 13.16
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 592523.0,
-   "price": 206.61,
-   "value_cr": 12.24
+   "qty": 1579204.0,
+   "price": 83.25,
+   "value_cr": 13.15
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MANAKCOAT",
-   "name": "Man Coat Metal & Ind Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "MAHAVEER COMSTOCK TRADIND LLP",
+   "side": "BUY",
+   "qty": 457199.0,
+   "price": 284.72,
+   "value_cr": 13.02
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "MAHAVEER COMSTOCK TRADIND LLP",
+   "side": "SELL",
+   "qty": 457199.0,
+   "price": 284.74,
+   "value_cr": 13.02
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
    "client": "QE SECURITIES LLP",
    "side": "SELL",
-   "qty": 598170.0,
-   "price": 195.81,
-   "value_cr": 11.71
+   "qty": 1496357.0,
+   "price": 84.74,
+   "value_cr": 12.68
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SHALPAINTS",
-   "name": "Shalimar Paints Ltd",
-   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 825006.0,
-   "price": 141.81,
-   "value_cr": 11.7
+   "qty": 273500.0,
+   "price": 452.59,
+   "value_cr": 12.38
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SHALPAINTS",
-   "name": "Shalimar Paints Ltd",
-   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 825006.0,
-   "price": 141.83,
-   "value_cr": 11.7
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MANAKCOAT",
-   "name": "Man Coat Metal & Ind Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "INA",
+   "name": "Insolation Energy Limited",
    "client": "QE SECURITIES LLP",
    "side": "BUY",
-   "qty": 591380.0,
-   "price": 195.68,
-   "value_cr": 11.57
+   "qty": 1482046.0,
+   "price": 83.37,
+   "value_cr": 12.36
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "CHETANA BUGALIYA",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 382632.0,
+   "price": 322.71,
+   "value_cr": 12.35
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
    "side": "SELL",
-   "qty": 83841.0,
-   "price": 1372.49,
+   "qty": 157351.0,
+   "price": 753.49,
+   "value_cr": 11.86
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": 157351.0,
+   "price": 753.23,
+   "value_cr": 11.85
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 258969.0,
+   "price": 455.44,
+   "value_cr": 11.79
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
+   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 365452.0,
+   "price": 322.69,
+   "value_cr": 11.79
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "SELL",
+   "qty": 253994.0,
+   "price": 454.27,
+   "value_cr": 11.54
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 1111696.0,
+   "price": 103.58,
    "value_cr": 11.51
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "CHETANA BUGALIYA",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "IRAGE BROKING SERVICES LLP",
    "side": "BUY",
-   "qty": 83841.0,
-   "price": 1368.71,
-   "value_cr": 11.48
+   "qty": 399514.0,
+   "price": 287.96,
+   "value_cr": 11.5
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 306196.0,
-   "price": 373.51,
-   "value_cr": 11.44
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "IVALUE",
-   "name": "Ivalue Infosolutions Ltd",
-   "client": "HRTI PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 374444.0,
-   "price": 303.61,
-   "value_cr": 11.37
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 278365.0,
-   "price": 404.96,
-   "value_cr": 11.27
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 277525.0,
-   "price": 403.38,
-   "value_cr": 11.19
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 299386.0,
-   "price": 372.16,
-   "value_cr": 11.14
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "RICOAUTO",
    "name": "Rico Auto Industries Ltd",
-   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 1120404.0,
-   "price": 97.44,
-   "value_cr": 10.92
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 398062.0,
-   "price": 271.43,
-   "value_cr": 10.8
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
    "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 396524.0,
-   "price": 271.44,
-   "value_cr": 10.76
+   "qty": 1110259.0,
+   "price": 103.48,
+   "value_cr": 11.49
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "YATRA",
-   "name": "Yatra Online Limited",
-   "client": "HRTI PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "DYCL",
+   "name": "Dynamic Cables Limited",
+   "client": "ALGOCORE TRADING LLP",
    "side": "SELL",
-   "qty": 1046234.0,
-   "price": 102.52,
-   "value_cr": 10.73
+   "qty": 324289.0,
+   "price": 353.72,
+   "value_cr": 11.47
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "YATRA",
-   "name": "Yatra Online Limited",
-   "client": "HRTI PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "DYCL",
+   "name": "Dynamic Cables Limited",
+   "client": "ALGOCORE TRADING LLP",
    "side": "BUY",
-   "qty": 1035991.0,
-   "price": 102.5,
-   "value_cr": 10.62
+   "qty": 324289.0,
+   "price": 353.52,
+   "value_cr": 11.46
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "NELCAST",
-   "name": "Nelcast Limited",
-   "client": "QE SECURITIES LLP",
+   "date": "16-DEC-2026",
+   "symbol": "MVKAGRO",
+   "name": "M.V.K. Agro Food Prod Ltd",
+   "client": "ABHISHEK ASHVINBHAI KAMDAR HUF",
    "side": "SELL",
-   "qty": 508790.0,
-   "price": 207.85,
-   "value_cr": 10.58
+   "qty": 661500.0,
+   "price": 171.77,
+   "value_cr": 11.36
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "NELCAST",
-   "name": "Nelcast Limited",
-   "client": "QE SECURITIES LLP",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
    "side": "BUY",
-   "qty": 509610.0,
-   "price": 205.69,
-   "value_cr": 10.48
+   "qty": 147088.0,
+   "price": 759.92,
+   "value_cr": 11.18
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": 236850.0,
+   "price": 461.28,
+   "value_cr": 10.93
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": 236850.0,
+   "price": 460.81,
+   "value_cr": 10.91
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "IRAGE BROKING SERVICES LLP",
+   "side": "BUY",
+   "qty": 236562.0,
+   "price": 458.45,
+   "value_cr": 10.85
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "SELL",
+   "qty": 372931.0,
+   "price": 287.32,
+   "value_cr": 10.72
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "PLUTUS WEALTH MANAGEMENT LLP",
+   "side": "BUY",
+   "qty": 372931.0,
+   "price": 287.17,
+   "value_cr": 10.71
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 76444.0,
-   "price": 1369.25,
-   "value_cr": 10.47
+   "qty": 329062.0,
+   "price": 320.58,
+   "value_cr": 10.55
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "HPL",
+   "name": "HPL Electric & Power Ltd",
    "client": "NK SECURITIES RESEARCH PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 76444.0,
-   "price": 1368.4,
+   "qty": 329062.0,
+   "price": 320.41,
+   "value_cr": 10.54
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "MVKAGRO",
+   "name": "M.V.K. Agro Food Prod Ltd",
+   "client": "ONIX RENEWABLE LIMITED",
+   "side": "BUY",
+   "qty": 606900.0,
+   "price": 172.31,
    "value_cr": 10.46
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "QE SECURITIES LLP",
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
+   "client": "ALGOCORE TRADING LLP",
    "side": "SELL",
-   "qty": 1069700.0,
-   "price": 97.32,
-   "value_cr": 10.41
+   "qty": 1286398.0,
+   "price": 81.27,
+   "value_cr": 10.45
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
-   "side": "SELL",
-   "qty": 1053491.0,
-   "price": 97.59,
-   "value_cr": 10.28
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
+   "client": "ALGOCORE TRADING LLP",
    "side": "BUY",
-   "qty": 1053491.0,
-   "price": 97.53,
-   "value_cr": 10.27
+   "qty": 1286398.0,
+   "price": 81.19,
+   "value_cr": 10.44
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "QE SECURITIES LLP",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "AKKAR GROWELL LLP",
    "side": "BUY",
-   "qty": 1052796.0,
-   "price": 97.04,
-   "value_cr": 10.22
+   "qty": 690000.0,
+   "price": 145.93,
+   "value_cr": 10.07
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "IRAGE BROKING SERVICES LLP",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "AKKAR GROWELL LLP",
    "side": "SELL",
-   "qty": 375475.0,
-   "price": 272.32,
-   "value_cr": 10.22
+   "qty": 690000.0,
+   "price": 145.85,
+   "value_cr": 10.06
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 365924.0,
-   "price": 272.34,
+   "qty": 690000.0,
+   "price": 144.96,
+   "value_cr": 10.0
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 690500.0,
+   "price": 144.75,
+   "value_cr": 9.99
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 690500.0,
+   "price": 144.58,
+   "value_cr": 9.98
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "BULLPULSE MARKETEDGE PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 690000.0,
+   "price": 144.56,
    "value_cr": 9.97
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 365924.0,
-   "price": 272.13,
-   "value_cr": 9.96
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "SELL",
-   "qty": 363788.0,
-   "price": 272.13,
-   "value_cr": 9.9
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "BUY",
-   "qty": 363788.0,
-   "price": 271.92,
-   "value_cr": 9.89
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 243581.0,
-   "price": 404.75,
-   "value_cr": 9.86
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 243581.0,
-   "price": 404.95,
-   "value_cr": 9.86
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "IRAGE BROKING SERVICES LLP",
-   "side": "BUY",
-   "qty": 355885.0,
-   "price": 273.53,
-   "value_cr": 9.73
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "SELL",
-   "qty": 71168.0,
-   "price": 1356.87,
-   "value_cr": 9.66
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "BUY",
-   "qty": 71168.0,
-   "price": 1356.03,
-   "value_cr": 9.65
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "IRAGE BROKING SERVICES LLP",
-   "side": "BUY",
-   "qty": 69638.0,
-   "price": 1369.98,
-   "value_cr": 9.54
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "TAC",
-   "name": "TAC Infosec Limited",
-   "client": "VENUS INVESTMENTS VCC - VENUS STELLAR FUND",
-   "side": "BUY",
-   "qty": 287800.0,
-   "price": 327.18,
-   "value_cr": 9.42
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "SELL",
-   "qty": 69311.0,
-   "price": 1358.56,
-   "value_cr": 9.42
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "BUY",
-   "qty": 69311.0,
-   "price": 1358.11,
-   "value_cr": 9.41
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 248956.0,
-   "price": 372.34,
-   "value_cr": 9.27
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 248956.0,
-   "price": 372.43,
-   "value_cr": 9.27
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "NEO APEX SHARE BROKING SERVICES LLP",
-   "side": "SELL",
-   "qty": 335890.0,
-   "price": 274.52,
-   "value_cr": 9.22
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "HRTI PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 240340.0,
-   "price": 372.43,
-   "value_cr": 8.95
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 65960.0,
-   "price": 1356.04,
-   "value_cr": 8.94
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 329393.0,
-   "price": 270.63,
-   "value_cr": 8.91
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 329521.0,
-   "price": 270.3,
-   "value_cr": 8.91
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "HRTI PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 238801.0,
-   "price": 371.18,
-   "value_cr": 8.86
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 214793.0,
-   "price": 404.37,
-   "value_cr": 8.69
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 214055.0,
-   "price": 404.64,
-   "value_cr": 8.66
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "CLT RESEARCH TECH PRIVATE LTD",
-   "side": "BUY",
-   "qty": 310121.0,
-   "price": 271.25,
-   "value_cr": 8.41
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "QUICKHEAL",
-   "name": "Quick Heal Tech Ltd",
-   "client": "CLT RESEARCH TECH PRIVATE LTD",
-   "side": "SELL",
-   "qty": 310121.0,
-   "price": 271.33,
-   "value_cr": 8.41
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 61745.0,
-   "price": 1343.24,
-   "value_cr": 8.29
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "BUY",
-   "qty": 202475.0,
-   "price": 405.87,
-   "value_cr": 8.22
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "PLUTUS WEALTH MANAGEMENT LLP",
-   "side": "SELL",
-   "qty": 202475.0,
-   "price": 406.05,
-   "value_cr": 8.22
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "YATRA",
-   "name": "Yatra Online Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "BUY",
-   "qty": 794186.0,
-   "price": 102.36,
-   "value_cr": 8.13
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "YATRA",
-   "name": "Yatra Online Limited",
-   "client": "QE SECURITIES LLP",
-   "side": "SELL",
-   "qty": 789437.0,
-   "price": 102.53,
-   "value_cr": 8.09
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 822017.0,
-   "price": 98.01,
-   "value_cr": 8.06
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 822017.0,
-   "price": 97.93,
-   "value_cr": 8.05
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VIDYAWIRES",
-   "name": "Vidya Wires Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 1111520.0,
-   "price": 71.05,
-   "value_cr": 7.9
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "VIDYAWIRES",
-   "name": "Vidya Wires Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 1111520.0,
-   "price": 71.07,
-   "value_cr": 7.9
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "IMC INDIA SECURITIES PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 799865.0,
-   "price": 97.85,
-   "value_cr": 7.83
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 199288.0,
-   "price": 372.17,
-   "value_cr": 7.42
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 199251.0,
-   "price": 372.44,
-   "value_cr": 7.42
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GALAPREC",
-   "name": "Gala Precision Eng Ltd",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
    "client": "IRAGE BROKING SERVICES LLP",
    "side": "SELL",
-   "qty": 54370.0,
-   "price": 1364.19,
-   "value_cr": 7.42
+   "qty": 131052.0,
+   "price": 758.54,
+   "value_cr": 9.94
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "BAJAJHCARE",
-   "name": "Bajaj Healthcare Limited",
-   "client": "KEDIA SECURITIES PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
    "side": "BUY",
-   "qty": 179318.0,
-   "price": 390.24,
-   "value_cr": 7.0
+   "qty": 933631.0,
+   "price": 103.7,
+   "value_cr": 9.68
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "RICOAUTO",
    "name": "Rico Auto Industries Ltd",
    "client": "MARWADI SHARES AND FINANCE LTD.",
    "side": "SELL",
-   "qty": 691358.0,
-   "price": 97.42,
-   "value_cr": 6.74
+   "qty": 933631.0,
+   "price": 103.58,
+   "value_cr": 9.67
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "RICOAUTO",
-   "name": "Rico Auto Industries Ltd",
-   "client": "MARWADI SHARES AND FINANCE LTD.",
-   "side": "BUY",
-   "qty": 691358.0,
-   "price": 97.35,
-   "value_cr": 6.73
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
+   "client": "THE RAAVI SAMRIDDHI TRUST",
+   "side": "SELL",
+   "qty": 1230900.0,
+   "price": 75.1,
+   "value_cr": 9.24
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "QUICKHEAL",
    "name": "Quick Heal Tech Ltd",
-   "client": "NEO APEX SHARE BROKING SERVICES LLP",
-   "side": "BUY",
-   "qty": 222526.0,
-   "price": 273.95,
-   "value_cr": 6.1
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "MANAS KANTI SINHA",
-   "side": "BUY",
-   "qty": 156500.0,
-   "price": 372.53,
-   "value_cr": 5.83
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "APEX",
-   "name": "Apex Frozen Foods Limited",
-   "client": "MANAS KANTI SINHA",
-   "side": "SELL",
-   "qty": 156500.0,
-   "price": 369.31,
-   "value_cr": 5.78
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "TAC",
-   "name": "TAC Infosec Limited",
-   "client": "VIJAY KISHANLAL KEDIA",
-   "side": "SELL",
-   "qty": 167000.0,
-   "price": 329.5,
-   "value_cr": 5.5
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "HTEL",
-   "name": "Hy-Tech Engineers Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 678431.0,
-   "price": 75.16,
-   "value_cr": 5.1
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "HTEL",
-   "name": "Hy-Tech Engineers Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 678431.0,
-   "price": 75.09,
-   "value_cr": 5.09
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 137026.0,
-   "price": 364.85,
-   "value_cr": 5.0
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
-   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 137026.0,
-   "price": 365.1,
-   "value_cr": 5.0
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 136679.0,
-   "price": 364.38,
-   "value_cr": 4.98
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
-   "client": "MICROCURVES TRADING PRIVATE LIMITED",
-   "side": "SELL",
-   "qty": 136679.0,
-   "price": 364.61,
-   "value_cr": 4.98
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "BUY",
-   "qty": 130434.0,
-   "price": 365.6,
-   "value_cr": 4.77
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
-   "client": "ALGOCORE TRADING LLP",
-   "side": "SELL",
-   "qty": 130434.0,
-   "price": 365.76,
-   "value_cr": 4.77
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MEHTAHITEC",
-   "name": "Mehta Hitech Industries L",
-   "client": "SUNRISE INVESTMENT OPPORTUNITIES FUND",
-   "side": "BUY",
-   "qty": 174000.0,
-   "price": 270.0,
-   "value_cr": 4.7
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
    "client": "J4S FINANCIAL SOLUTIONS LLP",
    "side": "SELL",
-   "qty": 118044.0,
-   "price": 365.75,
-   "value_cr": 4.32
+   "qty": 317822.0,
+   "price": 288.01,
+   "value_cr": 9.15
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LOKESHMACH",
-   "name": "Lokesh Machines Limited",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
    "client": "J4S FINANCIAL SOLUTIONS LLP",
    "side": "BUY",
-   "qty": 118044.0,
-   "price": 365.4,
-   "value_cr": 4.31
+   "qty": 317822.0,
+   "price": 287.66,
+   "value_cr": 9.14
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MEHTAHITEC",
-   "name": "Mehta Hitech Industries L",
-   "client": "SHREE GAUTAM ENTERPRISE PRIVATE LIMITED",
-   "side": "BUY",
-   "qty": 135000.0,
-   "price": 269.38,
-   "value_cr": 3.64
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "TECHD",
-   "name": "TechD Cybersecurity Ltd",
-   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
    "side": "SELL",
-   "qty": 40800.0,
-   "price": 771.75,
-   "value_cr": 3.15
+   "qty": 847433.0,
+   "price": 103.71,
+   "value_cr": 8.79
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "TECHD",
-   "name": "TechD Cybersecurity Ltd",
-   "client": "MATALIA STOCK BROKING PRIVATE LIMITED",
+   "date": "16-DEC-2026",
+   "symbol": "RICOAUTO",
+   "name": "Rico Auto Industries Ltd",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
    "side": "BUY",
-   "qty": 40800.0,
-   "price": 770.57,
-   "value_cr": 3.14
+   "qty": 847433.0,
+   "price": 103.66,
+   "value_cr": 8.78
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MOS",
-   "name": "Mos Utility Limited",
-   "client": "PIYUSH VINODRAI PAREKH",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 3476000.0,
-   "price": 7.75,
-   "value_cr": 2.69
+   "qty": 190838.0,
+   "price": 454.97,
+   "value_cr": 8.68
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MARKOLINES",
-   "name": "Markolines Pavement Tec L",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "ALPHAGREP SECURITIES PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 190838.0,
+   "price": 455.0,
+   "value_cr": 8.68
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 111623.0,
+   "price": 758.62,
+   "value_cr": 8.47
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "JUNOMONETA FINSOL PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 111623.0,
+   "price": 757.85,
+   "value_cr": 8.46
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "NIKUNJ SHAH",
+   "side": "SELL",
+   "qty": 291336.0,
+   "price": 290.5,
+   "value_cr": 8.46
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "BUY",
+   "qty": 183426.0,
+   "price": 458.78,
+   "value_cr": 8.42
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "BAJAJHCARE",
+   "name": "Bajaj Healthcare Limited",
+   "client": "CLT RESEARCH TECH PRIVATE LTD",
+   "side": "SELL",
+   "qty": 183426.0,
+   "price": 458.92,
+   "value_cr": 8.42
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "side": "SELL",
+   "qty": 109917.0,
+   "price": 761.86,
+   "value_cr": 8.37
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "BLITZQUANT RESEARCH LLP",
+   "side": "BUY",
+   "qty": 109917.0,
+   "price": 760.95,
+   "value_cr": 8.36
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
+   "client": "PRASOON PANKAJ",
+   "side": "BUY",
+   "qty": 1107000.0,
+   "price": 75.01,
+   "value_cr": 8.3
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "QUICKHEAL",
+   "name": "Quick Heal Tech Ltd",
+   "client": "NIKUNJ SHAH",
+   "side": "BUY",
+   "qty": 280175.0,
+   "price": 294.56,
+   "value_cr": 8.25
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "SHALPAINTS",
+   "name": "Shalimar Paints Ltd",
+   "client": "HRTI PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 518376.0,
+   "price": 145.35,
+   "value_cr": 7.53
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 90042.0,
+   "price": 774.54,
+   "value_cr": 6.97
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "MICROCURVES TRADING PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 90042.0,
+   "price": 774.6,
+   "value_cr": 6.97
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "SELL",
+   "qty": 88638.0,
+   "price": 753.4,
+   "value_cr": 6.68
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "MARWADI SHARES AND FINANCE LTD.",
+   "side": "BUY",
+   "qty": 88638.0,
+   "price": 752.85,
+   "value_cr": 6.67
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 85048.0,
+   "price": 770.99,
+   "value_cr": 6.56
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "BUY",
+   "qty": 81410.0,
+   "price": 758.87,
+   "value_cr": 6.18
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "J4S FINANCIAL SOLUTIONS LLP",
+   "side": "SELL",
+   "qty": 81410.0,
+   "price": 759.5,
+   "value_cr": 6.18
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARROWGREEN",
+   "name": "Arrow Greentech Limited",
+   "client": "ELIXIR WEALTH MANAGEMENT PRIVATE LIMITED",
+   "side": "SELL",
+   "qty": 77926.0,
+   "price": 774.17,
+   "value_cr": 6.03
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARMEE",
+   "name": "ArMee Infotech Limited",
+   "client": "PAWAN KUMAR MITTAL",
+   "side": "BUY",
+   "qty": 169897.0,
+   "price": 312.58,
+   "value_cr": 5.31
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ARMEE",
+   "name": "ArMee Infotech Limited",
+   "client": "PAWAN KUMAR MITTAL",
+   "side": "SELL",
+   "qty": 169897.0,
+   "price": 310.51,
+   "value_cr": 5.28
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "MODIS",
+   "name": "Modis Navnirman Ltd",
+   "client": "F3 ADVISORS PRIVATE LIMITED",
+   "side": "BUY",
+   "qty": 100000.0,
+   "price": 435.0,
+   "value_cr": 4.35
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "VEEGALAND",
+   "name": "Veegaland Developers Ltd",
+   "client": "SWYOM INDIA ALPHA FUND",
+   "side": "SELL",
+   "qty": 287166.0,
+   "price": 141.68,
+   "value_cr": 4.07
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "MANOMAY",
+   "name": "Manomay Tex India Ltd",
+   "client": "PAWAN KUMAR MITTAL",
+   "side": "BUY",
+   "qty": 124808.0,
+   "price": 282.33,
+   "value_cr": 3.52
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "MANOMAY",
+   "name": "Manomay Tex India Ltd",
+   "client": "PAWAN KUMAR MITTAL",
+   "side": "SELL",
+   "qty": 124608.0,
+   "price": 280.31,
+   "value_cr": 3.49
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "GUJAPOLLO",
+   "name": "Gujarat Apollo Equip Ltd.",
+   "client": "PANKAJ PRASOON AND (HUF)",
+   "side": "BUY",
+   "qty": 109800.0,
+   "price": 306.05,
+   "value_cr": 3.36
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "MOMSBELIEF",
+   "name": "Rays of Belief Limited",
    "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
    "side": "BUY",
-   "qty": 143819.0,
-   "price": 165.75,
-   "value_cr": 2.38
+   "qty": 105000.0,
+   "price": 304.33,
+   "value_cr": 3.2
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "MARKOLINES",
-   "name": "Markolines Pavement Tec L",
+   "date": "16-DEC-2026",
+   "symbol": "MOMSBELIEF",
+   "name": "Rays of Belief Limited",
    "client": "VISTAAR TRADING SERVICE PRIVATE LIMITED",
    "side": "SELL",
-   "qty": 129655.0,
-   "price": 165.66,
-   "value_cr": 2.15
+   "qty": 105000.0,
+   "price": 304.57,
+   "value_cr": 3.2
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "AARNAV",
-   "name": "Aarnav Fashions Limited",
-   "client": "JASH SUMIT AGARWAL",
+   "date": "16-DEC-2026",
+   "symbol": "ACOL",
+   "name": "Aditya Creative Ornamnt L",
+   "client": "ASTROID FINSOL LLP",
    "side": "BUY",
-   "qty": 540000.0,
-   "price": 36.81,
-   "value_cr": 1.99
+   "qty": 301200.0,
+   "price": 105.9,
+   "value_cr": 3.19
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "ACETEC",
-   "name": "Acetech E-Commerce Ltd",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
-   "side": "SELL",
-   "qty": 144000.0,
-   "price": 134.0,
-   "value_cr": 1.93
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "AARNAV",
-   "name": "Aarnav Fashions Limited",
-   "client": "AGARWAL AARNAV SUMIT",
+   "date": "16-DEC-2026",
+   "symbol": "SAWALIYA",
+   "name": "Sawaliya Food Products L",
+   "client": "VARUN KRISHNAVTAR KABRA",
    "side": "BUY",
-   "qty": 508492.0,
-   "price": 36.79,
-   "value_cr": 1.87
+   "qty": 100200.0,
+   "price": 189.99,
+   "value_cr": 1.9
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SUPERHOUSE",
-   "name": "Superhouse Limited",
-   "client": "PRANAV CHETAN SHAH",
+   "date": "16-DEC-2026",
+   "symbol": "IBLFL",
+   "name": "IBL Finance Limited",
+   "client": "PIYUSH MANSUKHBHAI PATEL HUF",
    "side": "BUY",
-   "qty": 94973.0,
-   "price": 196.29,
-   "value_cr": 1.86
+   "qty": 278000.0,
+   "price": 58.47,
+   "value_cr": 1.63
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "ACETEC",
-   "name": "Acetech E-Commerce Ltd",
-   "client": "MERIDIAN ARK FUND",
+   "date": "16-DEC-2026",
+   "symbol": "CPS",
+   "name": "C P S Shapers Limited",
+   "client": "VIRTI ENTERPRISE",
+   "side": "SELL",
+   "qty": 15000.0,
+   "price": 900.0,
+   "value_cr": 1.35
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "IBLFL",
+   "name": "IBL Finance Limited",
+   "client": "MARKET-HUB STOCK BROKING PVT. LTD.",
+   "side": "SELL",
+   "qty": 206000.0,
+   "price": 58.07,
+   "value_cr": 1.2
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
+   "symbol": "ACOL",
+   "name": "Aditya Creative Ornamnt L",
+   "client": "NIRAJ RAJNIKANT SHAH",
    "side": "BUY",
-   "qty": 135600.0,
-   "price": 134.0,
-   "value_cr": 1.82
+   "qty": 100800.0,
+   "price": 106.0,
+   "value_cr": 1.07
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "SUPERHOUSE",
-   "name": "Superhouse Limited",
-   "client": "PRANAV CHETAN SHAH",
-   "side": "SELL",
-   "qty": 94973.0,
-   "price": 187.91,
-   "value_cr": 1.78
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "AARNAV",
-   "name": "Aarnav Fashions Limited",
-   "client": "AMAN RUCHIN JAIN",
-   "side": "SELL",
-   "qty": 300000.0,
-   "price": 36.85,
-   "value_cr": 1.11
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "AMBANIORGO",
-   "name": "AMBANI ORGOCHEM LIMITED",
-   "client": "U.K.VORA",
+   "date": "16-DEC-2026",
+   "symbol": "ACOL",
+   "name": "Aditya Creative Ornamnt L",
+   "client": "KISHOREKUMAR SUKHLAL JAIN",
    "side": "BUY",
-   "qty": 50000.0,
-   "price": 221.0,
-   "value_cr": 1.1
+   "qty": 93600.0,
+   "price": 105.9,
+   "value_cr": 0.99
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "AMBANIORGO",
-   "name": "AMBANI ORGOCHEM LIMITED",
-   "client": "SIDHACHAKRA ENTERPRISE LLP",
-   "side": "SELL",
-   "qty": 50000.0,
-   "price": 221.0,
-   "value_cr": 1.1
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "URAVIDEF",
-   "name": "URAVI DEFENCE & TECH LTD",
-   "client": "SHITALBEN SHAILESHKUMAR THAKKAR",
-   "side": "SELL",
-   "qty": 81506.0,
-   "price": 95.92,
-   "value_cr": 0.78
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "GATECH",
-   "name": "GACM Technologies Limited",
-   "client": "AKANKSHA SHARMA",
-   "side": "SELL",
-   "qty": 11000000.0,
-   "price": 0.49,
-   "value_cr": 0.54
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "PREMIUM",
-   "name": "Premium Plast Limited",
-   "client": "CATALYST NEW INDIA FUND",
-   "side": "SELL",
-   "qty": 111000.0,
-   "price": 44.0,
-   "value_cr": 0.49
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "DHARAN",
-   "name": "DHARAN INFRA-EPC LIMITED",
-   "client": "RAJ KUMAR AND SONS HUF",
+   "date": "16-DEC-2026",
+   "symbol": "DBSTOCKBRO",
+   "name": "DB (Int) Stock Brokers",
+   "client": "ADITI AGRAWAL",
    "side": "BUY",
-   "qty": 29263602.0,
-   "price": 0.06,
-   "value_cr": 0.18
+   "qty": 200000.0,
+   "price": 29.99,
+   "value_cr": 0.6
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "AMBANIORGO",
-   "name": "AMBANI ORGOCHEM LIMITED",
-   "client": "U.K.VORA",
-   "side": "SELL",
-   "qty": 6000.0,
-   "price": 228.67,
-   "value_cr": 0.14
+   "date": "16-DEC-2026",
+   "symbol": "GRMOVER",
+   "name": "GRM Overseas Limited",
+   "client": "THE RAAVI SAMRIDDHI TRUST",
+   "side": "BUY",
+   "qty": 30900.0,
+   "price": 75.82,
+   "value_cr": 0.23
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "LAXMICOT",
    "name": "Laxmi Cotspin Limited",
-   "client": "AMIT KUMAR JAIN",
-   "side": "SELL",
-   "qty": 98335.0,
-   "price": 14.62,
-   "value_cr": 0.14
+   "client": "MITTAL PUNEET",
+   "side": "BUY",
+   "qty": 161070.0,
+   "price": 13.47,
+   "value_cr": 0.22
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
+   "symbol": "LAXMICOT",
+   "name": "Laxmi Cotspin Limited",
+   "client": "MITTAL PUNEET",
+   "side": "SELL",
+   "qty": 152519.0,
+   "price": 13.88,
+   "value_cr": 0.21
+  },
+  {
+   "kind": "bulk",
+   "date": "16-DEC-2026",
    "symbol": "DHTL",
    "name": "Docmode Health Tech Ltd",
    "client": "GOUTHAMCHANDSIMPAL",
-   "side": "BUY",
-   "qty": 61600.0,
-   "price": 16.12,
-   "value_cr": 0.1
+   "side": "SELL",
+   "qty": 41600.0,
+   "price": 16.43,
+   "value_cr": 0.07
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "DHTL",
    "name": "Docmode Health Tech Ltd",
    "client": "RAMESH KUMAR JAIN",
-   "side": "SELL",
-   "qty": 60000.0,
-   "price": 16.12,
-   "value_cr": 0.1
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "DHTL",
-   "name": "Docmode Health Tech Ltd",
-   "client": "RAMESH JAIN HUF",
    "side": "BUY",
-   "qty": 28000.0,
-   "price": 17.0,
+   "qty": 29600.0,
+   "price": 16.5,
    "value_cr": 0.05
   },
   {
    "kind": "bulk",
-   "date": "15-DEC-2026",
+   "date": "16-DEC-2026",
    "symbol": "DHTL",
    "name": "Docmode Health Tech Ltd",
    "client": "GOUTHAMCHANDSIMPAL",
-   "side": "SELL",
-   "qty": 28000.0,
-   "price": 17.0,
-   "value_cr": 0.05
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "ACETEC",
-   "name": "Acetech E-Commerce Ltd",
-   "client": "ARIHANT CAPITAL MARKETS LIMITED",
    "side": "BUY",
-   "qty": 1200.0,
-   "price": 140.0,
-   "value_cr": 0.02
-  },
-  {
-   "kind": "bulk",
-   "date": "15-DEC-2026",
-   "symbol": "LAXMICOT",
-   "name": "Laxmi Cotspin Limited",
-   "client": "AMIT KUMAR JAIN",
-   "side": "BUY",
-   "qty": 35.0,
-   "price": 14.58,
-   "value_cr": 0.0
-  },
-  {
-   "kind": "block",
-   "date": "NO RECORDS",
-   "symbol": "",
-   "name": "",
-   "client": "",
-   "side": "",
-   "qty": null,
-   "price": null,
-   "value_cr": null
+   "qty": 5600.0,
+   "price": 16.2,
+   "value_cr": 0.01
   }
  ],
  "sast": [
